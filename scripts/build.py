@@ -34,17 +34,34 @@ def hz(nama, file):
     return (f"HaGeZi {nama}", HZ + file, "abp")
 
 
-ABPINDO = ("ABPindo", "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt", "abp")
-ISEKAI = ("EazyWhale Isekai Wall", "https://raw.githubusercontent.com/lonion-1/EazyWeb/blocker/EazyBlock.txt", "abp")
-PHISHING_ARMY = ("Phishing Army", "https://phishing.army/download/phishing_army_blocklist.txt", "domains")
+ABPINDO = (
+    "ABPindo",
+    "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
+    "abp",
+)
+ISEKAI = (
+    "EazyWhale Isekai Wall",
+    "https://raw.githubusercontent.com/lonion-1/EazyWeb/blocker/EazyBlock.txt",
+    "abp",
+)
+PHISHING_ARMY = (
+    "Phishing Army",
+    "https://phishing.army/download/phishing_army_blocklist.txt",
+    "domains",
+)
 URLHAUS = ("URLhaus", "https://urlhaus.abuse.ch/downloads/hostfile/", "hosts")
-STEVENBLACK_SOCIAL = ("StevenBlack Social", "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social-only/hosts", "hosts")
+STEVENBLACK_SOCIAL = (
+    "StevenBlack Social",
+    "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social-only/hosts",
+    "hosts",
+)
 
 PRESETS = {
     "EazyLife Core": [hz("Pro", "pro.txt"), hz("Pop-Up Ads", "popupads.txt"), ABPINDO],
     "EazyLife Security": [hz("Fake", "fake.txt"), PHISHING_ARMY, URLHAUS],
     "EazyLife Router & TV": [
-        hz("Light", "light.txt"), ABPINDO,
+        hz("Light", "light.txt"),
+        ABPINDO,
         hz("Native Samsung", "native.samsung.txt"),
         hz("Native LG webOS", "native.lgwebos.txt"),
         hz("Native Xiaomi", "native.xiaomi.txt"),
@@ -52,15 +69,21 @@ PRESETS = {
         hz("Native Amazon", "native.amazon.txt"),
     ],
     "EazyLife Family": [
-        hz("Light", "light.txt"), ABPINDO, hz("Fake", "fake.txt"),
-        PHISHING_ARMY, URLHAUS,
-        hz("Gambling", "gambling.txt"), hz("NSFW", "nsfw.txt"),
+        hz("Light", "light.txt"),
+        ABPINDO,
+        hz("Fake", "fake.txt"),
+        PHISHING_ARMY,
+        URLHAUS,
+        hz("Gambling", "gambling.txt"),
+        hz("NSFW", "nsfw.txt"),
         ISEKAI,
     ],
     "EazyLife Anti-Bypass": [hz("DoH/VPN/Proxy Bypass", "doh-vpn-proxy-bypass.txt")],
     "EazyLife Max": [
-        hz("Pro++", "pro.plus.txt"), hz("Pop-Up Ads", "popupads.txt"),
-        ABPINDO, hz("Threat Intelligence Feeds", "tif.txt"),
+        hz("Pro++", "pro.plus.txt"),
+        hz("Pop-Up Ads", "popupads.txt"),
+        ABPINDO,
+        hz("Threat Intelligence Feeds", "tif.txt"),
     ],
     "EazyLife Focus": [STEVENBLACK_SOCIAL],
     "EazyLife Isekai Wall": [ISEKAI, hz("Gambling", "gambling.txt")],
@@ -147,17 +170,21 @@ BRANDS = [
     ("Roku", "native.roku.txt", "Roku Streaming"),
 ]
 for stem, src, label in BRANDS:
-    ROOT_TARGETS.append({
-        "file": f"brands/{stem}.txt",
-        "title": f"EazyLife Brand - {label} Native Telemetry Blocker",
-        "min_domains": 10,
-        "sources": [hz(f"Native {label}", src)],
-    })
+    ROOT_TARGETS.append(
+        {
+            "file": f"brands/{stem}.txt",
+            "title": f"EazyLife Brand - {label} Native Telemetry Blocker",
+            "min_domains": 10,
+            "sources": [hz(f"Native {label}", src)],
+        }
+    )
 
 # ---------- PARSER ----------
 OPSI_AMAN = {"third-party", "3p", "important", "all", "popup"}
 
-RE_DOMAIN = re.compile(r"^(?=.{4,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+(?:xn--[a-z0-9-]{1,59}|[a-z]{2,63})$")
+RE_DOMAIN = re.compile(
+    r"^(?=.{4,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+(?:xn--[a-z0-9-]{1,59}|[a-z]{2,63})$"
+)
 RE_ABP = re.compile(r"^\|\|([a-z0-9.-]+)\^(?:\$([a-z0-9,~=-]+))?$")
 RE_HOSTS = re.compile(r"^(?:0\.0\.0\.0|127\.0\.0\.1|::1?)\s+([^\s#]+)")
 
@@ -214,7 +241,9 @@ def fetch(url, tries=3):
     hasil = None
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "EazyLife-Builder/5.2"})
+            req = urllib.request.Request(
+                url, headers={"User-Agent": "EazyLife-Builder/5.2"}
+            )
             with urllib.request.urlopen(req, timeout=60) as r:
                 hasil = r.read().decode("utf-8", errors="ignore").splitlines()
             break
@@ -276,7 +305,11 @@ def save_deletelist_records(path, records):
 def baca_aturan(path, komentar):
     if not path.exists():
         return []
-    return [l for l in path.read_text(encoding="utf-8").splitlines() if l and not l.startswith(komentar)]
+    return [
+        l
+        for l in path.read_text(encoding="utf-8").splitlines()
+        if l and not l.startswith(komentar)
+    ]
 
 
 def simpan(path, header, baris, komentar):
@@ -317,7 +350,9 @@ def recipe_to_target(slug, recipe):
         sources.append((f"External ({host})", url, "auto"))
 
     desc = recipe.get("description", "").strip()
-    title = f"EazyLife Custom ({slug}) - {desc}" if desc else f"EazyLife Custom - {slug}"
+    title = (
+        f"EazyLife Custom ({slug}) - {desc}" if desc else f"EazyLife Custom - {slug}"
+    )
     return {
         "file": f"custom/{slug}.txt",
         "title": title,
@@ -363,7 +398,9 @@ def build_target(target, izin):
     domains = {d for d in domains if not is_covered_by_set(d, izin)}
 
     if not berhasil or len(domains) < target["min_domains"]:
-        print(f"  GAGAL {nama_file}: hanya {len(domains)} domain dari {len(berhasil)} sumber.\n")
+        print(
+            f"  GAGAL {nama_file}: hanya {len(domains)} domain dari {len(berhasil)} sumber.\n"
+        )
         return None
 
     # Eliminasi subdomain jika domain induk sudah ada
@@ -374,18 +411,28 @@ def build_target(target, izin):
             continue
         hasil.append(d)
 
-    lama_list = [l[2:-1] for l in baca_aturan(out_path, "!") if l.startswith("||") and l.endswith("^")]
+    lama_list = [
+        l[2:-1]
+        for l in baca_aturan(out_path, "!")
+        if l.startswith("||") and l.endswith("^")
+    ]
     lama_set = set(lama_list)
 
     # Pengaman anjlok drastis (hanya untuk list bawaan yang sudah ada sebelumnya)
     if not target.get("is_custom"):
         if lama_set and len(hasil) < len(lama_set) * MIN_RATIO:
-            print(f"  GAGAL {nama_file}: anjlok dari {len(lama_set)} ke {len(hasil)} domain.\n")
+            print(
+                f"  GAGAL {nama_file}: anjlok dari {len(lama_set)} ke {len(hasil)} domain.\n"
+            )
             return None
 
     # Deteksi domain yang dihapus oleh sumber hulu (hanya jika 100% sumber berhasil diunduh)
     dihapus_hulu = set()
-    if not target.get("is_custom") and lama_set and len(berhasil) == len(target["sources"]):
+    if (
+        not target.get("is_custom")
+        and lama_set
+        and len(berhasil) == len(target["sources"])
+    ):
         hasil_set = set(hasil)
         for d_lama in lama_set:
             if is_covered_by_set(d_lama, izin):
@@ -422,7 +469,9 @@ def build_target(target, izin):
     ubah_dns = simpan(DNSFILTER_DIR / nama_file, header_dns, baris_dns, "#")
 
     status = "diperbarui" if (ubah_abp or ubah_dns) else "tidak ada perubahan"
-    print(f"  Selesai {nama_file}: {len(hasil)} domain dari {len(berhasil)} sumber ({status}).\n")
+    print(
+        f"  Selesai {nama_file}: {len(hasil)} domain dari {len(berhasil)} sumber ({status}).\n"
+    )
     return {
         "count": len(hasil),
         "size": fmt_ukuran(out_path.stat().st_size),
@@ -444,9 +493,15 @@ def update_root_readme(all_targets):
         f_out = Path(target["file"])
         if not f_out.exists():
             continue
-        jml = sum(1 for l in f_out.read_text(encoding="utf-8").splitlines() if l.startswith("||"))
+        jml = sum(
+            1
+            for l in f_out.read_text(encoding="utf-8").splitlines()
+            if l.startswith("||")
+        )
         teks_readme = isi_tag(teks_readme, "COUNT", target["file"], fmt_angka(jml))
-        teks_readme = isi_tag(teks_readme, "SIZE", target["file"], fmt_ukuran(f_out.stat().st_size))
+        teks_readme = isi_tag(
+            teks_readme, "SIZE", target["file"], fmt_ukuran(f_out.stat().st_size)
+        )
     if teks_readme != teks_awal:
         readme_path.write_text(teks_readme, encoding="utf-8")
     print("README.md utama: statistik diperiksa.")
@@ -466,17 +521,21 @@ def update_custom_readme(recipes):
     ]
 
     if not recipes:
-        lines.extend([
-            "*Belum ada daftar custom yang dibuat. Silakan ajukan lewat tautan di atas!*",
-            "",
-        ])
+        lines.extend(
+            [
+                "*Belum ada daftar custom yang dibuat. Silakan ajukan lewat tautan di atas!*",
+                "",
+            ]
+        )
     else:
-        lines.extend([
-            "## 📦 Daftar File Custom Tersedia",
-            "",
-            "| File Custom | Deskripsi & Komposisi | Domain | Ukuran | Raw URL (Adblock) | Wildcard URL (`personalDNSfilter`) |",
-            "| :--- | :--- | :--- | :--- | :--- | :--- |",
-        ])
+        lines.extend(
+            [
+                "## 📦 Daftar File Custom Tersedia",
+                "",
+                "| File Custom | Deskripsi & Komposisi | Domain | Ukuran | Raw URL (Adblock) | Wildcard URL (`personalDNSfilter`) |",
+                "| :--- | :--- | :--- | :--- | :--- | :--- |",
+            ]
+        )
 
         details = [
             "",
@@ -490,7 +549,11 @@ def update_custom_readme(recipes):
             info = recipes[slug]
             f_path = CUSTOM_DIR / f"{slug}.txt"
             if f_path.exists():
-                jml = sum(1 for l in f_path.read_text(encoding="utf-8").splitlines() if l.startswith("||"))
+                jml = sum(
+                    1
+                    for l in f_path.read_text(encoding="utf-8").splitlines()
+                    if l.startswith("||")
+                )
                 jml_str = fmt_angka(jml)
                 size_str = fmt_ukuran(f_path.stat().st_size)
             else:
@@ -517,13 +580,19 @@ def update_custom_readme(recipes):
 
             req_by = info.get("requested_by", "unknown")
             issue_num = info.get("issue_number")
-            issue_ref = f"([#{issue_num}]({REPO_URL}/issues/{issue_num}))" if issue_num else ""
+            issue_ref = (
+                f"([#{issue_num}]({REPO_URL}/issues/{issue_num}))" if issue_num else ""
+            )
 
             details.append("<details>")
-            details.append(f"<summary><b><code>custom/{slug}.txt</code></b> — {desc} {issue_ref}</summary>")
+            details.append(
+                f"<summary><b><code>custom/{slug}.txt</code></b> — {desc} {issue_ref}</summary>"
+            )
             details.append("<br>\n")
             details.append(f"* **Diminta oleh:** `@{req_by}` {issue_ref}")
-            details.append(f"* **Daftar Bawaan ({len(presets)}):** {', '.join(f'`{p}`' for p in presets) if presets else '*Tidak ada*'}")
+            details.append(
+                f"* **Daftar Bawaan ({len(presets)}):** {', '.join(f'`{p}`' for p in presets) if presets else '*Tidak ada*'}"
+            )
             if ext_urls:
                 details.append(f"* **URL Eksternal ({len(ext_urls)}):**")
                 for u in ext_urls:
@@ -541,7 +610,9 @@ def update_custom_readme(recipes):
 
 def main():
     parser = argparse.ArgumentParser(description="EazyLife Blocklist Builder")
-    parser.add_argument("--only-custom", help="Bangun hanya 1 file custom berdasarkan slug")
+    parser.add_argument(
+        "--only-custom", help="Bangun hanya 1 file custom berdasarkan slug"
+    )
     args = parser.parse_args()
 
     izin = load_allowlist(ALLOW)
@@ -569,7 +640,9 @@ def main():
     delete_changed = False
 
     sukses, gagal = [], []
-    custom_targets = [recipe_to_target(slug, recipes[slug]) for slug in sorted(recipes.keys())]
+    custom_targets = [
+        recipe_to_target(slug, recipes[slug]) for slug in sorted(recipes.keys())
+    ]
     semua_target = ROOT_TARGETS + custom_targets
 
     for target in semua_target:
@@ -584,7 +657,9 @@ def main():
 
     if delete_changed or not DELETE.exists():
         if save_deletelist_records(DELETE, delete_records):
-            print(f"Deletelist.txt: diperbarui ({len(delete_records)} total catatan domain dihapus hulu).")
+            print(
+                f"Deletelist.txt: diperbarui ({len(delete_records)} total catatan domain dihapus hulu)."
+            )
 
     update_root_readme(ROOT_TARGETS)
     update_custom_readme(recipes)
