@@ -44,3 +44,13 @@ jobs:
             sleep 5
           done
           exit 1
+
+      - name: Update badge status
+        if: always()
+        run: |
+          if [ "${{ job.status }}" == "success" ]; then
+            echo '{"schemaVersion":1,"label":"Build EazyLife","message":"passing","color":"brightgreen"}' > status.json
+          else
+            echo '{"schemaVersion":1,"label":"Build EazyLife","message":"failing","color":"red"}' > status.json
+          fi
+    
