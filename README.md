@@ -4,7 +4,7 @@
 
 **Koleksi *DNS blocklist* terkurasi, ringan, dan bebas duplikasi (*Zero Redundancy*) untuk perlindungan iklan, pelacak, dan ancaman siber di seluruh perangkat.**
 
-[![Build EazyLife](https://img.shields.io/github/actions/workflow/status/lonion-1/WhaleList/eazylife-zero-redudancy.yml?branch=main&label=Build%20EazyLife&style=flat)](https://github.com/lonion-1/WhaleList/actions/workflows/eazylife-zero-redudancy.yml) ![Last Commit](https://img.shields.io/github/last-commit/lonion-1/WhaleList?label=Last%20Update&style=flat&color=success)
+[![Build EazyLife](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/lonion-1/WhaleList/main/status.json&style=flat)](https://github.com/lonion-1/WhaleList/actions/workflows/eazylife-zero-redudancy.yml) ![Last Commit](https://img.shields.io/github/last-commit/lonion-1/WhaleList?label=Last%20Update&style=flat&color=success)
 ![Update Schedule](https://img.shields.io/badge/Update-Harian%20(04%3A23%20WIB)-blue?style=flat)
 ![Syntax](https://img.shields.io/badge/Format-Adblock%20(%7C%7Cdomain%5E)-success?style=flat)
 
