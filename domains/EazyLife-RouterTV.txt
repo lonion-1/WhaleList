@@ -1,6 +1,6 @@
 # Title: EazyLife Router & Smart TV - Lightweight & Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.30.2123
-# Count: 81071
+# Version: 2026.12.01.0745
+# Count: 81070
 # Sources: HaGeZi Light, ABPindo, HaGeZi Native Samsung, HaGeZi Native LG webOS, HaGeZi Native Xiaomi, HaGeZi Native Roku, HaGeZi Native Amazon
 
 0--d.com
@@ -6955,6 +6955,8 @@ a.hit360.tech
 *.a.hit360.tech
 a.hl.mi.com
 *.a.hl.mi.com
+a.hobres.xyz
+*.a.hobres.xyz
 a.imput.net
 *.a.imput.net
 a.ipinfo.io
@@ -7053,8 +7055,6 @@ a.usea01.idio.episerver.net
 *.a.usea01.idio.episerver.net
 a.userscript.zone
 *.a.userscript.zone
-a.ussp.io
-*.a.ussp.io
 a.vfgth.com
 *.a.vfgth.com
 a.visme.co
@@ -14587,6 +14587,8 @@ adsurve.com
 *.adsurve.com
 adsushi.de
 *.adsushi.de
+adsveliodev.net
+*.adsveliodev.net
 adsventure.de
 *.adsventure.de
 adsvert.com
@@ -37043,6 +37045,8 @@ botcheszest.com
 *.botcheszest.com
 botchssu.cyou
 *.botchssu.cyou
+botedidymia.cfd
+*.botedidymia.cfd
 botfaqtor.ru
 *.botfaqtor.ru
 bothnichardtop.cfd
@@ -42177,6 +42181,8 @@ cheerfulridge.com
 *.cheerfulridge.com
 cheersperuviangrill.com
 *.cheersperuviangrill.com
+cheerysad.pro
+*.cheerysad.pro
 cheeseoverlordsaline.com
 *.cheeseoverlordsaline.com
 cheetahmoss.info
@@ -50123,8 +50129,6 @@ dealcurrent.com
 *.dealcurrent.com
 dealdotcom.com
 *.dealdotcom.com
-deals.innocode.no
-*.deals.innocode.no
 dealshamza.cyou
 *.dealshamza.cyou
 dealshik.com
@@ -68043,8 +68047,6 @@ hdvhrz-launches.appsflyersdk.com
 *.hdvhrz-launches.appsflyersdk.com
 hdvhrz-register.appsflyersdk.com
 *.hdvhrz-register.appsflyersdk.com
-hdwolnsltku.com
-*.hdwolnsltku.com
 he2m66-cdn-settings.appsflyersdk.com
 *.he2m66-cdn-settings.appsflyersdk.com
 he2m66-launches.appsflyersdk.com
@@ -97629,6 +97631,8 @@ n7pzxj-launches.appsflyersdk.com
 *.n7pzxj-launches.appsflyersdk.com
 n91hg.com
 *.n91hg.com
+n9tihlxc2p12zc.cfd
+*.n9tihlxc2p12zc.cfd
 na-ad-lgsmartad-com.aws-prd.net
 *.na-ad-lgsmartad-com.aws-prd.net
 na-info-lgsmartad-com.aws-prd.net
@@ -98531,8 +98535,6 @@ neumskhulda.com
 *.neumskhulda.com
 neurorehabtraining.com
 *.neurorehabtraining.com
-neuwo.ai
-*.neuwo.ai
 nevepxziiishx.website
 *.nevepxziiishx.website
 neverhill.goatcounter.com
@@ -98715,6 +98717,8 @@ nexus.firecrown.com
 *.nexus.firecrown.com
 nexusbytes.com
 *.nexusbytes.com
+nexuswebshop.com
+*.nexuswebshop.com
 nexverse.akadns.net
 *.nexverse.akadns.net
 nexx360.io
@@ -108779,8 +108783,6 @@ pliki.audiostereo.pl
 *.pliki.audiostereo.pl
 plinksplanet.com
 *.plinksplanet.com
-plinswjabkgql.com
-*.plinswjabkgql.com
 plissetox.com
 *.plissetox.com
 plista.com
@@ -119121,8 +119123,6 @@ salchowarbutin.cfd
 *.salchowarbutin.cfd
 saldfnivenpgl.site
 *.saldfnivenpgl.site
-salecycle.com
-*.salecycle.com
 salehasafdarglobalconsulting.com
 *.salehasafdarglobalconsulting.com
 salehomesnearme.com
@@ -135743,8 +135743,6 @@ stipesmidship.click
 *.stipesmidship.click
 stippleit.com
 *.stippleit.com
-stisoehfehdlnv.com
-*.stisoehfehdlnv.com
 stitcherads.com
 *.stitcherads.com
 stiwa-test-de-cddc.at-o.net
@@ -136295,8 +136293,6 @@ sulfaboartzymome.cyou
 *.sulfaboartzymome.cyou
 sulfatesoluble.com
 *.sulfatesoluble.com
-suljrkzq.com
-*.suljrkzq.com
 sulkycook.com
 *.sulkycook.com
 sullanwashaki.com
@@ -136917,8 +136913,6 @@ sx.galleonentopic.com
 *.sx.galleonentopic.com
 sx.naotokendos.com
 *.sx.naotokendos.com
-sxdxdxezkc.com
-*.sxdxdxezkc.com
 sxe.jp
 *.sxe.jp
 sxfovviemdmcf.space
@@ -141689,8 +141683,6 @@ thymelebuskersroker.cfd
 *.thymelebuskersroker.cfd
 thymes.com.102.122.2o7.net
 *.thymes.com.102.122.2o7.net
-thyorctdsailep.com
-*.thyorctdsailep.com
 thyriswh.cyou
 *.thyriswh.cyou
 thyrolin.pl
@@ -145061,6 +145053,8 @@ tracking.wallpapers.com
 *.tracking.wallpapers.com
 tracking.weiterbildung-mv.de
 *.tracking.weiterbildung-mv.de
+tracking.wellhub.com
+*.tracking.wellhub.com
 tracking.wibnet.nl
 *.tracking.wibnet.nl
 tracking.wien.info
@@ -150149,6 +150143,8 @@ usrwxr-launches.appsflyersdk.com
 *.usrwxr-launches.appsflyersdk.com
 uss-pid.lenovomm.com
 *.uss-pid.lenovomm.com
+ussp.io
+*.ussp.io
 ust-ad.com
 *.ust-ad.com
 ustat.info
@@ -152627,6 +152623,8 @@ vmm9n4-register.appsflyersdk.com
 *.vmm9n4-register.appsflyersdk.com
 vmmcdn.com
 *.vmmcdn.com
+vmmpxl.com
+*.vmmpxl.com
 vmmzu3-cdn-settings.appsflyersdk.com
 *.vmmzu3-cdn-settings.appsflyersdk.com
 vmmzu3-conversions.appsflyersdk.com
