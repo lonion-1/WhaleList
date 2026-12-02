@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.02.1651
+! Version: 2026.12.02.2123
 ! Expires: 1 day
-! Total Unique Domains: 16421
+! Total Unique Domains: 16422
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -4129,6 +4129,7 @@
 ||datatech.icu^
 ||datatowers.net^
 ||dated.cc^
+||datumproxy.com^
 ||daverotaquio.net^
 ||dawninternet.com^
 ||day.dresus.org^
@@ -4237,6 +4238,7 @@
 ||dev.e.cool.qzz.io.cdn.cloudflare.net^
 ||dev.gonnadive.com^
 ||dev.vetka.rest^
+||devbyproxy.com^
 ||devpn.org^
 ||dewassh.net^
 ||deweerd.loseyourip.com^
@@ -7437,6 +7439,7 @@
 ||gfwoff.org^
 ||gfwvip.com^
 ||gfwvpn.com^
+||gglawvpn.com^
 ||ggsd.easterndns.com^
 ||ghadrboland.ir^
 ||ghdysd.xyz^
@@ -7891,6 +7894,7 @@
 ||help-with-homework.org^
 ||help.vantagestrategy.com.au^
 ||helphideme.com^
+||helpmecheckthisout.help^
 ||helpmecheckthisout.help.cdn.cloudflare.net^
 ||helpmehide.net^
 ||helsh0ru5.mooo.com^
@@ -8971,7 +8975,6 @@
 ||joltloom.com^
 ||joltmason.com^
 ||jonathanaugusto.freeddns.org^
-||jongserver.xyz^
 ||jonzalvo.duckdns.org^
 ||jooy.cc^
 ||jopidf.ipv64.net^
@@ -10672,7 +10675,6 @@
 ||nash-vps.com^
 ||nashvpc.com^
 ||nashvpn.app^
-||nashvpn.biz^
 ||nashvpn.io^
 ||nashvpn.mom^
 ||nashvpn.net^
@@ -11964,6 +11966,7 @@
 ||proxy5.startpage.com^
 ||proxy62.com^
 ||proxyadult.org^
+||proxyagent.xyz^
 ||proxyan.net^
 ||proxyapi.pot8o.dev^
 ||proxyarab.com^
@@ -12322,6 +12325,7 @@
 ||qwpien.com^
 ||qwq-kuailian.com.cn^
 ||qwruo.com^
+||qxydy.baby^
 ||qya97ge69i2loo.com^
 ||qyov.top^
 ||qytvipaff.cc^
@@ -14251,7 +14255,6 @@
 ||turbossh.com^
 ||turbovpn.co^
 ||turbovpn.com^
-||turbovpn.mom^
 ||turbovpnapp.net^
 ||turkmenvibe.ru^
 ||turmericrecipes.com^
@@ -15171,7 +15174,6 @@
 ||vpnline.info^
 ||vpnlite.net^
 ||vpnlux.cc^
-||vpnly-ru.com^
 ||vpnly-ru.net^
 ||vpnly-rus.com^
 ||vpnly-rus.net^
@@ -16132,7 +16134,6 @@
 ||youtu6.shop^
 ||youtu7.shop^
 ||youtube-unblocker.com^
-||youtube.imagetemplate.net^
 ||youtubefreeproxy.net^
 ||youtubemitainaa.easterndns.com^
 ||youtubeunblocked.live^

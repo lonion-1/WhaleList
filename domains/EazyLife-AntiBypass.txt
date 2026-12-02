@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.02.1651
-# Count: 16421
+# Version: 2026.12.02.2123
+# Count: 16422
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -8247,6 +8247,8 @@ datatowers.net
 *.datatowers.net
 dated.cc
 *.dated.cc
+datumproxy.com
+*.datumproxy.com
 daverotaquio.net
 *.daverotaquio.net
 dawninternet.com
@@ -8463,6 +8465,8 @@ dev.gonnadive.com
 *.dev.gonnadive.com
 dev.vetka.rest
 *.dev.vetka.rest
+devbyproxy.com
+*.devbyproxy.com
 devpn.org
 *.devpn.org
 dewassh.net
@@ -14863,6 +14867,8 @@ gfwvip.com
 *.gfwvip.com
 gfwvpn.com
 *.gfwvpn.com
+gglawvpn.com
+*.gglawvpn.com
 ggsd.easterndns.com
 *.ggsd.easterndns.com
 ghadrboland.ir
@@ -15771,6 +15777,8 @@ help.vantagestrategy.com.au
 *.help.vantagestrategy.com.au
 helphideme.com
 *.helphideme.com
+helpmecheckthisout.help
+*.helpmecheckthisout.help
 helpmecheckthisout.help.cdn.cloudflare.net
 *.helpmecheckthisout.help.cdn.cloudflare.net
 helpmehide.net
@@ -17931,8 +17939,6 @@ joltmason.com
 *.joltmason.com
 jonathanaugusto.freeddns.org
 *.jonathanaugusto.freeddns.org
-jongserver.xyz
-*.jongserver.xyz
 jonzalvo.duckdns.org
 *.jonzalvo.duckdns.org
 jooy.cc
@@ -21333,8 +21339,6 @@ nashvpc.com
 *.nashvpc.com
 nashvpn.app
 *.nashvpn.app
-nashvpn.biz
-*.nashvpn.biz
 nashvpn.io
 *.nashvpn.io
 nashvpn.mom
@@ -23917,6 +23921,8 @@ proxy62.com
 *.proxy62.com
 proxyadult.org
 *.proxyadult.org
+proxyagent.xyz
+*.proxyagent.xyz
 proxyan.net
 *.proxyan.net
 proxyapi.pot8o.dev
@@ -24633,6 +24639,8 @@ qwq-kuailian.com.cn
 *.qwq-kuailian.com.cn
 qwruo.com
 *.qwruo.com
+qxydy.baby
+*.qxydy.baby
 qya97ge69i2loo.com
 *.qya97ge69i2loo.com
 qyov.top
@@ -28491,8 +28499,6 @@ turbovpn.co
 *.turbovpn.co
 turbovpn.com
 *.turbovpn.com
-turbovpn.mom
-*.turbovpn.mom
 turbovpnapp.net
 *.turbovpnapp.net
 turkmenvibe.ru
@@ -30331,8 +30337,6 @@ vpnlite.net
 *.vpnlite.net
 vpnlux.cc
 *.vpnlux.cc
-vpnly-ru.com
-*.vpnly-ru.com
 vpnly-ru.net
 *.vpnly-ru.net
 vpnly-rus.com
@@ -32253,8 +32257,6 @@ youtu7.shop
 *.youtu7.shop
 youtube-unblocker.com
 *.youtube-unblocker.com
-youtube.imagetemplate.net
-*.youtube.imagetemplate.net
 youtubefreeproxy.net
 *.youtubefreeproxy.net
 youtubemitainaa.easterndns.com
