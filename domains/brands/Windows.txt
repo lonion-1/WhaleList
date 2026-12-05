@@ -1,8 +1,10 @@
 # Title: EazyLife Brand - Windows & Office Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.28.0321
-# Count: 411
+# Version: 2026.12.05.0256
+# Count: 406
 # Sources: HaGeZi Native Windows & Office
 
+75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
+*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 a-ring-fallback.msedge.net
 *.a-ring-fallback.msedge.net
 a-ring.msedge.net
@@ -51,8 +53,6 @@ adstore.response.gcp.eastus.trafficmanager.net
 *.adstore.response.gcp.eastus.trafficmanager.net
 adsyndication.msn.com
 *.adsyndication.msn.com
-adsyndication.msn.com.nsatc.net
-*.adsyndication.msn.com.nsatc.net
 advertising.jp.msn.com
 *.advertising.jp.msn.com
 advertising.microsoft.com
@@ -205,8 +205,6 @@ c.za.msn.com
 *.c.za.msn.com
 c1.microsoft.com
 *.c1.microsoft.com
-c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
-*.c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 cac-visio-telemetry.officeapps.live.com
 *.cac-visio-telemetry.officeapps.live.com
 cache.datamart.windows.com
@@ -261,8 +259,6 @@ commerce.bing.com
 *.commerce.bing.com
 confiant.msn.com
 *.confiant.msn.com
-config.fp.measure.office.com.homeonair.net
-*.config.fp.measure.office.com.homeonair.net
 dc.applicationinsights.azure.cn
 *.dc.applicationinsights.azure.cn
 dc.applicationinsights.azure.us
@@ -283,10 +279,6 @@ eaus2watcab01.blob.core.windows.net
 *.eaus2watcab01.blob.core.windows.net
 eaus2watcab02.blob.core.windows.net
 *.eaus2watcab02.blob.core.windows.net
-ecs.nel.measure.office.net.edf.fr
-*.ecs.nel.measure.office.net.edf.fr
-ecs.nel.measure.office.net.grt.edf.fr
-*.ecs.nel.measure.office.net.grt.edf.fr
 ecs.nel.measure.office.net.homeonair.net
 *.ecs.nel.measure.office.net.homeonair.net
 esc-visio-telemetry.officeapps.live.com
@@ -335,8 +327,6 @@ excel-telemetry.wac.trafficmanager.net
 *.excel-telemetry.wac.trafficmanager.net
 excelonline.nel.measure.office.net.homeonair.net
 *.excelonline.nel.measure.office.net.homeonair.net
-exo.nel.measure.office.net.homeonair.net
-*.exo.nel.measure.office.net.homeonair.net
 feedback.search.microsoft.com
 *.feedback.search.microsoft.com
 ffc-excel-telemetry.officeapps.live.com
@@ -381,6 +371,8 @@ identity.nel.measure.office.net.intern.schreinereistumpf.de
 *.identity.nel.measure.office.net.intern.schreinereistumpf.de
 ieonline.microsoft.com
 *.ieonline.microsoft.com
+in-asimov-leafs-events-data.trafficmanager.net
+*.in-asimov-leafs-events-data.trafficmanager.net
 in.appcenter.ms
 *.in.appcenter.ms
 in.applicationinsights.azure.cn
@@ -411,8 +403,6 @@ js.cdn.applicationinsights.io
 *.js.cdn.applicationinsights.io
 js.monitor.azure.com
 *.js.monitor.azure.com
-js.monitor.azure.com.homeonair.net
-*.js.monitor.azure.com.homeonair.net
 js0.cdn.applicationinsights.io
 *.js0.cdn.applicationinsights.io
 js0.tst.applicationinsights.io
@@ -499,12 +489,16 @@ partnerfraudevents.trafficmanager.net
 *.partnerfraudevents.trafficmanager.net
 pgtbr1-excel-telemetry-vip.officeapps.live.com
 *.pgtbr1-excel-telemetry-vip.officeapps.live.com
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
+*.pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 pgtbr2-excel-telemetry-vip.officeapps.live.com
 *.pgtbr2-excel-telemetry-vip.officeapps.live.com
 pgtbr2-word-telemetry-vip.officeapps.live.com
 *.pgtbr2-word-telemetry-vip.officeapps.live.com
 pgtca1-excel-telemetry-vip.officeapps.live.com
 *.pgtca1-excel-telemetry-vip.officeapps.live.com
+pgtca1-word-telemetry-vip.officeapps.live.com
+*.pgtca1-word-telemetry-vip.officeapps.live.com
 pgteu1-excel-telemetry-vip.officeapps.live.com
 *.pgteu1-excel-telemetry-vip.officeapps.live.com
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
@@ -707,6 +701,8 @@ stjjp.msn.com
 *.stjjp.msn.com
 swiftanalyticsprod.servicebus.windows.net
 *.swiftanalyticsprod.servicebus.windows.net
+t-ring-fallback-s2.msedge.net
+*.t-ring-fallback-s2.msedge.net
 t-ring-fallback.msedge.net
 *.t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net
@@ -763,12 +759,6 @@ ukc-onenote-telemetry.officeapps.live.com
 *.ukc-onenote-telemetry.officeapps.live.com
 ukc-visio-telemetry.officeapps.live.com
 *.ukc-visio-telemetry.officeapps.live.com
-upload.fp.measure.office.com.homeonair.net
-*.upload.fp.measure.office.com.homeonair.net
-upload2.fp.measure.office.com.homeonair.net
-*.upload2.fp.measure.office.com.homeonair.net
-us-mesh-events-data-leafs.trafficmanager.net
-*.us-mesh-events-data-leafs.trafficmanager.net
 us1-excel-telemetry.officeapps.live.com
 *.us1-excel-telemetry.officeapps.live.com
 us1-powerpoint-telemetry.officeapps.live.com

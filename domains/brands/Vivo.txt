@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Vivo Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.28.0321
-# Count: 304
+# Version: 2026.12.05.0256
+# Count: 305
 # Sources: HaGeZi Native Vivo
 
 adlog.vivo.com
@@ -315,6 +315,10 @@ in-prt-stsdk.vivoglobal.com
 *.in-prt-stsdk.vivoglobal.com
 in-rt-stsdk.vivoglobal.com
 *.in-rt-stsdk.vivoglobal.com
+in-st-exappupgrade.vivoglobal.com
+*.in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
+*.in-stsdk.vivoglobal.com
 in-third-appstore.vivoglobal.com
 *.in-third-appstore.vivoglobal.com
 in-timesync.vivoglobal.com
@@ -487,8 +491,6 @@ ru-prt-stsdk.vivoglobal.com
 *.ru-prt-stsdk.vivoglobal.com
 ru-romsp-unifyconfig.vivoglobal.com
 *.ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
-*.ru-rt-stsdk.vivoglobal.com
 ru-st-exappupgrade.vivoglobal.com
 *.ru-st-exappupgrade.vivoglobal.com
 ru-st-sl.vivoglobal.com

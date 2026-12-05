@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Samsung Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.28.0321
-# Count: 200
+# Version: 2026.12.05.0256
+# Count: 199
 # Sources: HaGeZi Native Samsung
 
 acr-au-prd.samsungcloud.tv
@@ -385,8 +385,6 @@ upu.samsungelectronics.com
 *.upu.samsungelectronics.com
 ureca.samsungapps.com
 *.ureca.samsungapps.com
-us-report.gras.samsungdm.com
-*.us-report.gras.samsungdm.com
 xpu.samsungelectronics.com
 *.xpu.samsungelectronics.com
 ypu.samsungelectronics.com

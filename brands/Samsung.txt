@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - Samsung Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.11.28.0321
+! Version: 2026.12.05.0256
 ! Expires: 1 day
-! Total Unique Domains: 200
+! Total Unique Domains: 199
 ! Sources: HaGeZi Native Samsung
 ! --------------------------------------------------
 
@@ -198,7 +198,6 @@
 ||tracking.smartbusiness.samsung.com^
 ||upu.samsungelectronics.com^
 ||ureca.samsungapps.com^
-||us-report.gras.samsungdm.com^
 ||xpu.samsungelectronics.com^
 ||ypu.samsungelectronics.com^
 ||zn8qwjgdslpyjq5n3-samsungcustomerboard.siteintercept.qualtrics.com^
