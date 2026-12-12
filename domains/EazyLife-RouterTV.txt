@@ -1,6 +1,6 @@
 # Title: EazyLife Router & Smart TV - Lightweight & Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.12.1115
-# Count: 91768
+# Version: 2026.12.12.2123
+# Count: 91745
 # Sources: HaGeZi Light, ABPindo, HaGeZi Native Samsung, HaGeZi Native LG webOS, HaGeZi Native Xiaomi, HaGeZi Native Roku, HaGeZi Native Amazon
 
 0--d.com
@@ -11661,6 +11661,8 @@ admedia.com
 *.admedia.com
 admedia.ro
 *.admedia.ro
+admediacore.com
+*.admediacore.com
 admediasales.com
 *.admediasales.com
 admediatex.net
@@ -34161,8 +34163,6 @@ arenajudi.com
 *.arenajudi.com
 arenouskaraism.com
 *.arenouskaraism.com
-aresultra.com
-*.aresultra.com
 aretteauxil.qpon
 *.aretteauxil.qpon
 areuxlnjiswdo.site
@@ -42271,8 +42271,6 @@ bqyxcqnjdnvrs.site
 *.bqyxcqnjdnvrs.site
 br-ad-lgsmartad-com.aws-prd.net
 *.br-ad-lgsmartad-com.aws-prd.net
-br-icloud.com.br
-*.br-icloud.com.br
 br-info-lgsmartad-com.aws-prd.net
 *.br-info-lgsmartad-com.aws-prd.net
 br-miuilog.sms.intl.xiaomi.com
@@ -42953,8 +42951,6 @@ browsermine.com
 *.browsermine.com
 browsertdidticket.m.qq.com
 *.browsertdidticket.m.qq.com
-browserwise.com
-*.browserwise.com
 browseteriyaki.com
 *.browseteriyaki.com
 browsiprod.com
@@ -43527,8 +43523,6 @@ buqnocco62uwbnvxho7r6z8r1f5g41.cyou
 *.buqnocco62uwbnvxho7r6z8r1f5g41.cyou
 buqpacewtgrle.site
 *.buqpacewtgrle.site
-buram.xyz
-*.buram.xyz
 burancasino.fr
 *.burancasino.fr
 burantawnily.com
@@ -46113,8 +46107,6 @@ ccnzqkuhybvua.site
 *.ccnzqkuhybvua.site
 ccopyright.org
 *.ccopyright.org
-ccorriere.it
-*.ccorriere.it
 ccp-pakistan.org.pk
 *.ccp-pakistan.org.pk
 ccpd.jet2.com
@@ -49453,8 +49445,6 @@ clk-m.joybuy.com
 *.clk-m.joybuy.com
 clk.offershields.com
 *.clk.offershields.com
-clk.ourdream.ai
-*.clk.ourdream.ai
 clk1005.com
 *.clk1005.com
 clkads.com
@@ -49713,6 +49703,8 @@ clumsy.xhamster.com
 *.clumsy.xhamster.com
 clumsybuttonbristle.com
 *.clumsybuttonbristle.com
+clumsyhelpfulsophia.com
+*.clumsyhelpfulsophia.com
 clunkyentirelinked.com
 *.clunkyentirelinked.com
 clusiavacuo.qpon
@@ -51929,8 +51921,6 @@ contentiq.com
 *.contentiq.com
 contentlink.co.kr
 *.contentlink.co.kr
-contentmatch.net
-*.contentmatch.net
 contentmayinterest.com
 *.contentmayinterest.com
 contents-search-windows.com
@@ -61443,8 +61433,6 @@ dirlink.net
 *.dirlink.net
 dirtgrab.com
 *.dirtgrab.com
-dirtinessbeastpotatoes.com
-*.dirtinessbeastpotatoes.com
 dirtypineappleprints.com
 *.dirtypineappleprints.com
 dirtyrocknroll.com
@@ -63505,8 +63493,6 @@ drive-v2.zvw.de
 *.drive-v2.zvw.de
 driveby-koeln.de
 *.driveby-koeln.de
-drivecleaner.com
-*.drivecleaner.com
 driveniq.com
 *.driveniq.com
 drivenmove.com
@@ -64911,6 +64897,8 @@ e-referrer.com
 *.e-referrer.com
 e-serviceparts.info
 *.e-serviceparts.info
+e-tabs.com
+*.e-tabs.com
 e-taekwang.com
 *.e-taekwang.com
 e-traffix.de
@@ -74223,8 +74211,6 @@ fqtag.com
 *.fqtag.com
 fqtmywyncpzwl.space
 *.fqtmywyncpzwl.space
-fqtnrtpqlks.com
-*.fqtnrtpqlks.com
 fqtvrcurgrstr.online
 *.fqtvrcurgrstr.online
 fqunwatxsrhbs.space
@@ -76217,6 +76203,8 @@ gamesitestop100.com
 *.gamesitestop100.com
 gameskeys.info
 *.gameskeys.info
+gamesprite.me
+*.gamesprite.me
 gamesrevenue.com
 *.gamesrevenue.com
 gametrics.techtarget.com
@@ -81703,8 +81691,6 @@ h4tmdz92jq.com
 *.h4tmdz92jq.com
 h4z2ko7lb.com
 *.h4z2ko7lb.com
-h5.isnssdk.com
-*.h5.isnssdk.com
 h5.tv.mi.com
 *.h5.tv.mi.com
 h516.thereporteronline.com
@@ -86289,8 +86275,6 @@ i.im8health.com
 *.i.im8health.com
 i.insideweather.com
 *.i.insideweather.com
-i.isnssdk.com
-*.i.isnssdk.com
 i.jaxxon.com
 *.i.jaxxon.com
 i.jonesroadbeauty.com
@@ -86379,8 +86363,6 @@ i1.go2yd.com
 *.i1.go2yd.com
 i138.keski-hame.fi
 *.i138.keski-hame.fi
-i16-tb.isnssdk.com
-*.i16-tb.isnssdk.com
 i2.fsastore.com
 *.i2.fsastore.com
 i2019.jp
@@ -86811,8 +86793,6 @@ icg-in.info
 *.icg-in.info
 icgirls.com
 *.icgirls.com
-ichannel.isnssdk.com
-*.ichannel.isnssdk.com
 ichef.com.au
 *.ichef.com.au
 ichemia.pl
@@ -90637,6 +90617,8 @@ ismyagiosdiodont.cyou
 *.ismyagiosdiodont.cyou
 isn.nl
 *.isn.nl
+isnssdk.com
+*.isnssdk.com
 iso100.ru
 *.iso100.ru
 isoamylhagbuts.com
@@ -93147,6 +93129,8 @@ jouteetu.net
 *.jouteetu.net
 jouwaikekaivep.net
 *.jouwaikekaivep.net
+jovial-currency.pro
+*.jovial-currency.pro
 jovialcadence.com
 *.jovialcadence.com
 jovkar.com
@@ -94155,8 +94139,6 @@ jyqckbryepksj.site
 *.jyqckbryepksj.site
 jyqoncmjnooia.online
 *.jyqoncmjnooia.online
-jyqyjnov.theshepherdofthehills.com
-*.jyqyjnov.theshepherdofthehills.com
 jyrich.com
 *.jyrich.com
 jyrkylmqqqpla.space
@@ -96087,8 +96069,6 @@ kmdjdu5cc.com
 *.kmdjdu5cc.com
 kmetheughs.cfd
 *.kmetheughs.cfd
-kmfpbvvenjmd.com
-*.kmfpbvvenjmd.com
 kmfqivcurfuku.site
 *.kmfqivcurfuku.site
 kmgr-shop.com
@@ -96503,8 +96483,6 @@ kortfilmfestivalen.no
 *.kortfilmfestivalen.no
 koryarmorer.qpon
 *.koryarmorer.qpon
-kosher-replacement.com
-*.kosher-replacement.com
 kososearthed.com
 *.kososearthed.com
 kost.tv
@@ -98239,6 +98217,8 @@ lb-matomo-1328854537.ca-central-1.elb.amazonaws.com
 *.lb-matomo-1328854537.ca-central-1.elb.amazonaws.com
 lb-matomo-service-224191394.eu-central-1.elb.amazonaws.com
 *.lb-matomo-service-224191394.eu-central-1.elb.amazonaws.com
+lb-nur-1.6474cae71531e20001ef0e9f.click
+*.lb-nur-1.6474cae71531e20001ef0e9f.click
 lb-nur-1.66828277f745d20001130366.click
 *.lb-nur-1.66828277f745d20001130366.click
 lb-nur-1.68f82797bfbea7353c504803.click
@@ -99113,8 +99093,6 @@ lfacebook.za.pl
 *.lfacebook.za.pl
 lfatwater.com
 *.lfatwater.com
-lfbuzdkksweri.com
-*.lfbuzdkksweri.com
 lfcraft.com
 *.lfcraft.com
 lfdepfhvoeygp.site
@@ -100705,8 +100683,6 @@ lodhissmliqjs.website
 *.lodhissmliqjs.website
 loessfraised.com
 *.loessfraised.com
-loflersd.com
-*.loflersd.com
 lofnbkftlranu.site
 *.lofnbkftlranu.site
 loft-analytics.gtmcapital.com.br
@@ -100831,8 +100807,6 @@ log-lq.snssdk.com
 *.log-lq.snssdk.com
 log-mediation.easemobi.net
 *.log-mediation.easemobi.net
-log-mva.isnssdk.com
-*.log-mva.isnssdk.com
 log-nontt.bytegsdk.com
 *.log-nontt.bytegsdk.com
 log-operate-1.eye4.cn
@@ -101071,8 +101045,6 @@ log.internetat.tv
 *.log.internetat.tv
 log.ireader.com
 *.log.ireader.com
-log.isnssdk.com
-*.log.isnssdk.com
 log.iypkb6.com
 *.log.iypkb6.com
 log.jackpotfriendsslots.com
@@ -116103,8 +116075,6 @@ mon.byteoversea.com
 *.mon.byteoversea.com
 mon.capcutapi.us
 *.mon.capcutapi.us
-mon.isnssdk.com
-*.mon.isnssdk.com
 mon.snssdk.com
 *.mon.snssdk.com
 mon.tiktokv.com
@@ -118957,8 +118927,6 @@ nertjokrhivep.site
 *.nertjokrhivep.site
 nervosafaculty.com
 *.nervosafaculty.com
-nervous-hell.pro
-*.nervous-hell.pro
 nervous-tell.com
 *.nervous-tell.com
 nervousamount.com
@@ -121721,8 +121689,6 @@ oddball-fat.pro
 *.oddball-fat.pro
 oddballmastageacidize.cfd
 *.oddballmastageacidize.cfd
-oddballreference.pro
-*.oddballreference.pro
 oddgate.com
 *.oddgate.com
 oddlystudent.com
@@ -124165,6 +124131,8 @@ ouraltis.de
 *.ouraltis.de
 ouraxgpmmjzvb.website
 *.ouraxgpmmjzvb.website
+ourdream.ai
+*.ourdream.ai
 ourdreamersai1.com
 *.ourdreamersai1.com
 ourgez.firebaseapp.com
@@ -125403,8 +125371,6 @@ pangolin-sdk-toutiao1.com
 *.pangolin-sdk-toutiao1.com
 pangolin.snssdk.com
 *.pangolin.snssdk.com
-pangolin16.isnssdk.com
-*.pangolin16.isnssdk.com
 pangolin16.sgsnssdk.com
 *.pangolin16.sgsnssdk.com
 pangsymmory.com
@@ -137339,6 +137305,8 @@ retcode.taobao.com
 *.retcode.taobao.com
 retdpoddy.rest
 *.retdpoddy.rest
+retellsveeps.com
+*.retellsveeps.com
 retentionscience.com
 *.retentionscience.com
 retestscortin.rest
@@ -138603,6 +138571,8 @@ rotondaetherin.com
 *.rotondaetherin.com
 rotoruacentralbackpackers.co.nz
 *.rotoruacentralbackpackers.co.nz
+rottenmidnight.pro
+*.rottenmidnight.pro
 rottentomatoes.112.2o7.net
 *.rottentomatoes.112.2o7.net
 rotunda.ncsl.org
@@ -157331,8 +157301,6 @@ stats.toensing.com
 *.stats.toensing.com
 stats.townnews.com
 *.stats.townnews.com
-stats.traffective.cloud
-*.stats.traffective.cloud
 stats.treppen.de
 *.stats.treppen.de
 stats.troyshelpdesk.com
@@ -162933,8 +162901,6 @@ telpherjunebud.qpon
 *.telpherjunebud.qpon
 telstra.com.102.122.2o7.net
 *.telstra.com.102.122.2o7.net
-telstrasupprort.weebly.com
-*.telstrasupprort.weebly.com
 teltrix.in
 *.teltrix.in
 telugunocence.click
@@ -164943,8 +164909,6 @@ tnc0-normal-useast1a.tiktokv.com
 *.tnc0-normal-useast1a.tiktokv.com
 tnc16-alisg.byteoversea.com
 *.tnc16-alisg.byteoversea.com
-tnc16-alisg.isnssdk.com
-*.tnc16-alisg.isnssdk.com
 tnc16-normal-no1a.tiktokv.eu
 *.tnc16-normal-no1a.tiktokv.eu
 tnc16-normal-us-ttp.capcutapi.us
@@ -164967,8 +164931,6 @@ tnc16-sg.hypic.com
 *.tnc16-sg.hypic.com
 tnc16-useast1a.byteoversea.com
 *.tnc16-useast1a.byteoversea.com
-tnc16-useast1a.isnssdk.com
-*.tnc16-useast1a.isnssdk.com
 tnc19-normal-no1a.tiktokv.eu
 *.tnc19-normal-no1a.tiktokv.eu
 tnc19-normal-useast5.tiktokv.us
@@ -166609,8 +166571,6 @@ track.uppromote.com
 *.track.uppromote.com
 track.us.org
 *.track.us.org
-track.velle.bio
-*.track.velle.bio
 track.vio.edu.vn
 *.track.vio.edu.vn
 track.wattpad.com
@@ -167755,6 +167715,8 @@ traffclick.me
 *.traffclick.me
 traffdaq.com
 *.traffdaq.com
+traffective.cloud
+*.traffective.cloud
 traffer.biz
 *.traffer.biz
 traffer.net
@@ -176227,8 +176189,6 @@ vuptarazma.in
 *.vuptarazma.in
 vupulse.com
 *.vupulse.com
-vurafsquzd.in
-*.vurafsquzd.in
 vural-electronic.com
 *.vural-electronic.com
 vutufqlkwoenw.site
@@ -179147,8 +179107,6 @@ wmmusic.co.uk
 *.wmmusic.co.uk
 wmnozidurlrin.online
 *.wmnozidurlrin.online
-wmpeeumxqws.com
-*.wmpeeumxqws.com
 wmpjftsjjmsps.space
 *.wmpjftsjjmsps.space
 wmptcd.com
@@ -179811,8 +179769,6 @@ wtbevents.pricespider.com
 *.wtbevents.pricespider.com
 wtbevents.wayvia.com
 *.wtbevents.wayvia.com
-wtbismfbo.com
-*.wtbismfbo.com
 wtdjaquuyfeae.space
 *.wtdjaquuyfeae.space
 wtfjksjpifgnr.site
@@ -182543,8 +182499,6 @@ z492.ctinsider.com
 *.z492.ctinsider.com
 z5.cnzz.com
 *.z5.cnzz.com
-z568zimbra.weebly.com
-*.z568zimbra.weebly.com
 z5jtn5i7c5ivu1x3n5jm692bhqoonkb.cfd
 *.z5jtn5i7c5ivu1x3n5jm692bhqoonkb.cfd
 z5x.net
