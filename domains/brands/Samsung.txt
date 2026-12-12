@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Samsung Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.05.0256
-# Count: 199
+# Version: 2026.12.12.1115
+# Count: 194
 # Sources: HaGeZi Native Samsung
 
 acr-au-prd.samsungcloud.tv
@@ -39,10 +39,6 @@ analytics.samsungedo.com
 *.analytics.samsungedo.com
 analytics.samsungknox.com
 *.analytics.samsungknox.com
-api-analytics-qa.samsungknox.com
-*.api-analytics-qa.samsungknox.com
-api-samsung.swypeconnect.com
-*.api-samsung.swypeconnect.com
 api.runestone.samsung.com
 *.api.runestone.samsung.com
 apu.samsungelectronics.com
@@ -119,8 +115,6 @@ invitation.samsungiotcloud.com
 *.invitation.samsungiotcloud.com
 kpu.samsungelectronics.com
 *.kpu.samsungelectronics.com
-lbs-samsung.swypeconnect.com
-*.lbs-samsung.swypeconnect.com
 lp.americas.business.samsung.com
 *.lp.americas.business.samsung.com
 lp.apac.business.samsung.com
@@ -131,8 +125,6 @@ lp.smartbusiness.samsung.com
 *.lp.smartbusiness.samsung.com
 matomo.samsungsdibs.at
 *.matomo.samsungsdibs.at
-metric.account-samsung.com
-*.metric.account-samsung.com
 moai-dev-samsung.com
 *.moai-dev-samsung.com
 nmetrics.samsung.com
@@ -201,8 +193,6 @@ samsungafrica.demdex.net
 *.samsungafrica.demdex.net
 samsungafrica.tt.omtrdc.net
 *.samsungafrica.tt.omtrdc.net
-samsungallstore.com
-*.samsungallstore.com
 samsungau.api.useinsider.com
 *.samsungau.api.useinsider.com
 samsungau.demdex.net

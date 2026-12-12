@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Amazon & Fire TV Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.28.0321
-# Count: 381
+# Version: 2026.12.12.1115
+# Count: 375
 # Sources: HaGeZi Native Amazon & Fire TV
 
 3px.axp.amazon-adsystem.com
@@ -567,16 +567,12 @@ sponsored-ads-fe.amazon-adsystem.com
 *.sponsored-ads-fe.amazon-adsystem.com
 sponsored-ads-na.amazon-adsystem.com
 *.sponsored-ads-na.amazon-adsystem.com
-sponsored-ads.amazon.ae
-*.sponsored-ads.amazon.ae
 sponsored-ads.amazon.ca
 *.sponsored-ads.amazon.ca
 sponsored-ads.amazon.co.jp
 *.sponsored-ads.amazon.co.jp
 sponsored-ads.amazon.co.uk
 *.sponsored-ads.amazon.co.uk
-sponsored-ads.amazon.co.za
-*.sponsored-ads.amazon.co.za
 sponsored-ads.amazon.com
 *.sponsored-ads.amazon.com
 sponsored-ads.amazon.com.au
@@ -585,12 +581,6 @@ sponsored-ads.amazon.com.br
 *.sponsored-ads.amazon.com.br
 sponsored-ads.amazon.com.mx
 *.sponsored-ads.amazon.com.mx
-sponsored-ads.amazon.com.tr
-*.sponsored-ads.amazon.com.tr
-sponsored-ads.amazon.de
-*.sponsored-ads.amazon.de
-sponsored-ads.amazon.eg
-*.sponsored-ads.amazon.eg
 sponsored-ads.amazon.es
 *.sponsored-ads.amazon.es
 sponsored-ads.amazon.fr
@@ -599,8 +589,6 @@ sponsored-ads.amazon.in
 *.sponsored-ads.amazon.in
 sponsored-ads.amazon.it
 *.sponsored-ads.amazon.it
-sponsored-ads.amazon.sa
-*.sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
 *.sponsored-ads.amazon.sg
 sq-tungsten-ts-eu.amazon-adsystem.com

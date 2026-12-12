@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Roku Streaming Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.11.28.0321
-# Count: 61
+# Version: 2026.12.12.1115
+# Count: 54
 # Sources: HaGeZi Native Roku Streaming
 
 acr.roku.com
@@ -9,16 +9,6 @@ ad-eng.prod.rpay.int.roku.com
 *.ad-eng.prod.rpay.int.roku.com
 ad-eng.staging.rpay.int.roku.com
 *.ad-eng.staging.rpay.int.roku.com
-adeng-identity-prod3.bdp.roku.com
-*.adeng-identity-prod3.bdp.roku.com
-adeng-looker-bi-oneview-prod-1001.bdp.roku.com
-*.adeng-looker-bi-oneview-prod-1001.bdp.roku.com
-adeng-looker-dev-1001.bdp.roku.com
-*.adeng-looker-dev-1001.bdp.roku.com
-adeng-looker-dev-1003.bdp.roku.com
-*.adeng-looker-dev-1003.bdp.roku.com
-adi-airflow.bdp.roku.com
-*.adi-airflow.bdp.roku.com
 ads-aka-us-east-1.delivery.roku.com
 *.ads-aka-us-east-1.delivery.roku.com
 ads-aka-us-west-2.delivery.roku.com
@@ -83,20 +73,16 @@ cloudservices.roku.com
 *.cloudservices.roku.com
 customer-feedbacks.web.roku.com
 *.customer-feedbacks.web.roku.com
-giga.logs.staging.roku.com
-*.giga.logs.staging.roku.com
 h4g3z1-native-roku.web.app
 *.h4g3z1-native-roku.web.app
 item-tracking.dev.sr.roku.com
 *.item-tracking.dev.sr.roku.com
-logs.dev.sr.roku.com
-*.logs.dev.sr.roku.com
 logs.prod.ap.int.roku.com
 *.logs.prod.ap.int.roku.com
 logs.roku.com
 *.logs.roku.com
-logs.sr.roku.com
-*.logs.sr.roku.com
+logs.staging.roku.com
+*.logs.staging.roku.com
 pixel.staging.web.roku.com
 *.pixel.staging.web.roku.com
 pixel.web.roku.com

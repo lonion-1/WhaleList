@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - LG webOS Smart TV Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.11.28.2123
+! Version: 2026.12.12.1115
 ! Expires: 1 day
-! Total Unique Domains: 462
+! Total Unique Domains: 463
 ! Sources: HaGeZi Native LG webOS Smart TV
 ! --------------------------------------------------
 
@@ -244,6 +244,7 @@
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
 ||kh-rdx2-lgtvsdp-com.aws-prd.net^
