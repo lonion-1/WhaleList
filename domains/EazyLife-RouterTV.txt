@@ -1,6 +1,6 @@
 # Title: EazyLife Router & Smart TV - Lightweight & Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.13.2123
-# Count: 91917
+# Version: 2026.12.14.0933
+# Count: 91926
 # Sources: HaGeZi Light, ABPindo, HaGeZi Native Samsung, HaGeZi Native LG webOS, HaGeZi Native Xiaomi, HaGeZi Native Roku, HaGeZi Native Amazon
 
 0--d.com
@@ -13,6 +13,8 @@
 *.0-energy.com
 0-tox.com
 *.0-tox.com
+0.07c225f3.online
+*.0.07c225f3.online
 0.myikas.com
 *.0.myikas.com
 0.to
@@ -363,8 +365,6 @@
 *.07353.com
 07972d3a-6pusefyf.cname.ebis.ne.jp
 *.07972d3a-6pusefyf.cname.ebis.ne.jp
-07c225f3.online
-*.07c225f3.online
 07e3965bbd.com
 *.07e3965bbd.com
 07sketches.com
@@ -4049,8 +4049,6 @@
 *.4171ea7508.com
 41972138-ra2ftqzp.cname.ebis.ne.jp
 *.41972138-ra2ftqzp.cname.ebis.ne.jp
-41y6xq3e4i.com
-*.41y6xq3e4i.com
 41yrolo837ewwb72un48.cfd
 *.41yrolo837ewwb72un48.cfd
 420cf751fb.com
@@ -5863,8 +5861,6 @@
 *.7kqn7qz4g4.com
 7krp8kcn-analytics.convkit.com
 *.7krp8kcn-analytics.convkit.com
-7kyqz7yew.com
-*.7kyqz7yew.com
 7lavkpncj.com
 *.7lavkpncj.com
 7lgva3-cdn-settings.appsflyersdk.com
@@ -6587,6 +6583,8 @@
 *.8ybghd4zn.com
 8zqpw2lj8n.com
 *.8zqpw2lj8n.com
+9.07c225f3.online
+*.9.07c225f3.online
 90-music.com
 *.90-music.com
 900bets10.com
@@ -8577,8 +8575,6 @@ accustomedpronounced.com
 *.accustomedpronounced.com
 accustomedspoonscarf.com
 *.accustomedspoonscarf.com
-accustomjumper.com
-*.accustomjumper.com
 acdcin-cdn-settings.appsflyersdk.com
 *.acdcin-cdn-settings.appsflyersdk.com
 acdcin-gcdsdk.appsflyersdk.com
@@ -15559,6 +15555,8 @@ adsexo.com
 *.adsexo.com
 adseye.com
 *.adseye.com
+adsfac.eu
+*.adsfac.eu
 adsfac.net
 *.adsfac.net
 adsfall.com
@@ -18105,8 +18103,6 @@ ahfzarmewfrwz.space
 *.ahfzarmewfrwz.space
 ahgrlvcedusvr.site
 *.ahgrlvcedusvr.site
-ahhptiosx.in
-*.ahhptiosx.in
 ahimsaslatrate.com
 *.ahimsaslatrate.com
 ahingenieriasa.com
@@ -33671,6 +33667,8 @@ apple-track-location.hereweb.com
 *.apple-track-location.hereweb.com
 apple.analnoe24.com
 *.apple.analnoe24.com
+apple13.tattoo
+*.apple13.tattoo
 appleapp.istore.pt
 *.appleapp.istore.pt
 appleapp.istyle.bg
@@ -38021,8 +38019,6 @@ basaltshelldog.com
 *.basaltshelldog.com
 basculegybed.com
 *.basculegybed.com
-base.shop
-*.base.shop
 baseballoutlet.pl
 *.baseballoutlet.pl
 baseballsavings.com.102.122.2o7.net
@@ -41225,6 +41221,8 @@ bludgeentraps.com
 *.bludgeentraps.com
 bludomain7.net
 *.bludomain7.net
+blue-lake.pro
+*.blue-lake.pro
 blue-ribbonmacadamizeprovide.com
 *.blue-ribbonmacadamizeprovide.com
 blue.nbc4i.com
@@ -45919,8 +45917,6 @@ catawbacalling.com
 *.catawbacalling.com
 catchedegyptcoccyx.cyou
 *.catchedegyptcoccyx.cyou
-catchingupwithkate.com
-*.catchingupwithkate.com
 catchow.com.102.122.2o7.net
 *.catchow.com.102.122.2o7.net
 catchvideo.net
@@ -49065,6 +49061,8 @@ clerusotiose.click
 *.clerusotiose.click
 cletkgeeyjqsu.space
 *.cletkgeeyjqsu.space
+clever-black.pro
+*.clever-black.pro
 clever-ibis.cloudvent.net
 *.clever-ibis.cloudvent.net
 cleverads.vn
@@ -49583,8 +49581,6 @@ clk-m.joybuy.com
 *.clk-m.joybuy.com
 clk.offershields.com
 *.clk.offershields.com
-clk.ourdream.ai
-*.clk.ourdream.ai
 clk1005.com
 *.clk1005.com
 clkads.com
@@ -62595,6 +62591,8 @@ doathair.com
 *.doathair.com
 dobbymuggily.com
 *.dobbymuggily.com
+dobidoist.com
+*.dobidoist.com
 dobra-bramka-sms.pl
 *.dobra-bramka-sms.pl
 dobrezrodla.com
@@ -63831,8 +63829,6 @@ drwkodaraalca.online
 *.drwkodaraalca.online
 drwps.com
 *.drwps.com
-dry-contact.com
-*.dry-contact.com
 dryazilim.com
 *.dryazilim.com
 drycoaldevovekenai.cfd
@@ -64171,8 +64167,6 @@ dtdn.cn
 *.dtdn.cn
 dtdsjoevwjldh.online
 *.dtdsjoevwjldh.online
-dtdwizneu.com
-*.dtdwizneu.com
 dtenteties.com
 *.dtenteties.com
 dtepaxbmu.in
@@ -67133,8 +67127,6 @@ embankmentinscriptioneventful.com
 *.embankmentinscriptioneventful.com
 embarks.fra-01.braze.eu
 *.embarks.fra-01.braze.eu
-embarrassed-bridge.com
-*.embarrassed-bridge.com
 embed-analytics.ddhq.io
 *.embed-analytics.ddhq.io
 embed.contentverticals.de
@@ -75479,6 +75471,8 @@ funnyreign.com
 *.funnyreign.com
 funoriskimo.cfd
 *.funoriskimo.cfd
+funpageexchange.com
+*.funpageexchange.com
 funsdata.com
 *.funsdata.com
 funstage.com
@@ -81923,6 +81917,8 @@ h4tmdz92jq.com
 *.h4tmdz92jq.com
 h4z2ko7lb.com
 *.h4z2ko7lb.com
+h5.isnssdk.com
+*.h5.isnssdk.com
 h5.tv.mi.com
 *.h5.tv.mi.com
 h516.thereporteronline.com
@@ -85003,6 +84999,8 @@ hot4k.org
 *.hot4k.org
 hotadultcontent.com
 *.hotadultcontent.com
+hotapi-va.isnssdk.com
+*.hotapi-va.isnssdk.com
 hotbbuvifu.cc
 *.hotbbuvifu.cc
 hotbcivuya.today
@@ -86505,6 +86503,8 @@ i.im8health.com
 *.i.im8health.com
 i.insideweather.com
 *.i.insideweather.com
+i.isnssdk.com
+*.i.isnssdk.com
 i.jaxxon.com
 *.i.jaxxon.com
 i.jonesroadbeauty.com
@@ -86593,6 +86593,8 @@ i1.go2yd.com
 *.i1.go2yd.com
 i138.keski-hame.fi
 *.i138.keski-hame.fi
+i16-tb.isnssdk.com
+*.i16-tb.isnssdk.com
 i2.fsastore.com
 *.i2.fsastore.com
 i2019.jp
@@ -87029,6 +87031,8 @@ icg-in.info
 *.icg-in.info
 icgirls.com
 *.icgirls.com
+ichannel.isnssdk.com
+*.ichannel.isnssdk.com
 ichef.com.au
 *.ichef.com.au
 ichemia.pl
@@ -87589,8 +87593,6 @@ iggfwsbqonyyw.online
 *.iggfwsbqonyyw.online
 iggroup.com.102.122.2o7.net
 *.iggroup.com.102.122.2o7.net
-ighogaish.com
-*.ighogaish.com
 igidx20u6.com
 *.igidx20u6.com
 iginimhtppjum.website
@@ -90841,8 +90843,6 @@ ismyagiosdiodont.cyou
 *.ismyagiosdiodont.cyou
 isn.nl
 *.isn.nl
-isnssdk.com
-*.isnssdk.com
 iso100.ru
 *.iso100.ru
 isoamylhagbuts.com
@@ -101063,6 +101063,8 @@ log-lq.snssdk.com
 *.log-lq.snssdk.com
 log-mediation.easemobi.net
 *.log-mediation.easemobi.net
+log-mva.isnssdk.com
+*.log-mva.isnssdk.com
 log-nontt.bytegsdk.com
 *.log-nontt.bytegsdk.com
 log-operate-1.eye4.cn
@@ -101301,6 +101303,8 @@ log.internetat.tv
 *.log.internetat.tv
 log.ireader.com
 *.log.ireader.com
+log.isnssdk.com
+*.log.isnssdk.com
 log.iypkb6.com
 *.log.iypkb6.com
 log.jackpotfriendsslots.com
@@ -116347,6 +116351,8 @@ mon.byteoversea.com
 *.mon.byteoversea.com
 mon.capcutapi.us
 *.mon.capcutapi.us
+mon.isnssdk.com
+*.mon.isnssdk.com
 mon.snssdk.com
 *.mon.snssdk.com
 mon.tiktokv.com
@@ -121601,8 +121607,6 @@ obosnovano.su
 *.obosnovano.su
 obqadqmi.in
 *.obqadqmi.in
-obqmapjusdty.in
-*.obqmapjusdty.in
 obs.com.cn
 *.obs.com.cn
 obs.du89buildings.com
@@ -124407,6 +124411,8 @@ ouraltis.de
 *.ouraltis.de
 ouraxgpmmjzvb.website
 *.ouraxgpmmjzvb.website
+ourdream.ai
+*.ourdream.ai
 ourdreamersai1.com
 *.ourdreamersai1.com
 ourgez.firebaseapp.com
@@ -125647,6 +125653,8 @@ pangolin-sdk-toutiao1.com
 *.pangolin-sdk-toutiao1.com
 pangolin.snssdk.com
 *.pangolin.snssdk.com
+pangolin16.isnssdk.com
+*.pangolin16.isnssdk.com
 pangolin16.sgsnssdk.com
 *.pangolin16.sgsnssdk.com
 pangsymmory.com
@@ -151287,6 +151295,8 @@ spoolermoy.com
 *.spoolermoy.com
 spoolspelage.com
 *.spoolspelage.com
+spoonfulzine.com
+*.spoonfulzine.com
 spoor-api.ft.com
 *.spoor-api.ft.com
 sportalmk.com
@@ -155557,6 +155567,8 @@ sstpm.proffsmagasinet.se
 *.sstpm.proffsmagasinet.se
 sstrk.auvieuxcampeur.fr
 *.sstrk.auvieuxcampeur.fr
+sstrk.printemps.com
+*.sstrk.printemps.com
 sstrk.qobuz.com
 *.sstrk.qobuz.com
 ssts.westcoasthifi.com.au
@@ -157099,6 +157111,8 @@ stats.epayworldwide.com
 *.stats.epayworldwide.com
 stats.epic.com
 *.stats.epic.com
+stats.eprice.fi
+*.stats.eprice.fi
 stats.esecured.net
 *.stats.esecured.net
 stats.estrema.it
@@ -161317,6 +161331,8 @@ tanburcornily.cfd
 *.tanburcornily.cfd
 tanecarbora.cfd
 *.tanecarbora.cfd
+tanetzc.com
+*.tanetzc.com
 tangentskags.cyou
 *.tangentskags.cyou
 tanger.com.br
@@ -165213,6 +165229,8 @@ tnc0-normal-useast1a.tiktokv.com
 *.tnc0-normal-useast1a.tiktokv.com
 tnc16-alisg.byteoversea.com
 *.tnc16-alisg.byteoversea.com
+tnc16-alisg.isnssdk.com
+*.tnc16-alisg.isnssdk.com
 tnc16-normal-no1a.tiktokv.eu
 *.tnc16-normal-no1a.tiktokv.eu
 tnc16-normal-us-ttp.capcutapi.us
@@ -165235,6 +165253,8 @@ tnc16-sg.hypic.com
 *.tnc16-sg.hypic.com
 tnc16-useast1a.byteoversea.com
 *.tnc16-useast1a.byteoversea.com
+tnc16-useast1a.isnssdk.com
+*.tnc16-useast1a.isnssdk.com
 tnc19-normal-no1a.tiktokv.eu
 *.tnc19-normal-no1a.tiktokv.eu
 tnc19-normal-useast5.tiktokv.us
@@ -165997,6 +166017,8 @@ tourn.se
 *.tourn.se
 tourspicker.com
 *.tourspicker.com
+tousesabbr.cyou
+*.tousesabbr.cyou
 toushibao.com
 *.toushibao.com
 tousingazotous.qpon
@@ -168607,6 +168629,8 @@ trk.aviationweek.com
 *.trk.aviationweek.com
 trk.crozdesk.com
 *.trk.crozdesk.com
+trk.cultura.com
+*.trk.cultura.com
 trk.cytelligence.io
 *.trk.cytelligence.io
 trk.dbrand.com
@@ -172365,8 +172389,6 @@ unnoisyinvoked.com
 *.unnoisyinvoked.com
 unoadsrv.com
 *.unoadsrv.com
-unobwhijcfzyb.website
-*.unobwhijcfzyb.website
 unodepurreic.rest
 *.unodepurreic.rest
 unownedswipes.cyou
@@ -178413,6 +178435,8 @@ weoclk.com
 *.weoclk.com
 wep.wf
 *.wep.wf
+weplayer.cc
+*.weplayer.cc
 werbeflut.net
 *.werbeflut.net
 werbung.meteoxpress.com
@@ -180791,8 +180815,6 @@ xceehglvudviv.space
 *.xceehglvudviv.space
 xcelsiusadserver.com
 *.xcelsiusadserver.com
-xcgytoiykzxml.website
-*.xcgytoiykzxml.website
 xchange.ro
 *.xchange.ro
 xchjfjdfvagmb.online
@@ -183239,8 +183261,6 @@ zg122m-inapps.appsflyersdk.com
 *.zg122m-inapps.appsflyersdk.com
 zg122m-launches.appsflyersdk.com
 *.zg122m-launches.appsflyersdk.com
-zgdprefibbfuc.com
-*.zgdprefibbfuc.com
 zgdshoes.com
 *.zgdshoes.com
 zggxkj.com.cn
@@ -183281,8 +183301,6 @@ zhqpnhfgadjdo.space
 *.zhqpnhfgadjdo.space
 zhuangxiu567.com
 *.zhuangxiu567.com
-zhuawghhnfipe.com
-*.zhuawghhnfipe.com
 zhugeapi.net
 *.zhugeapi.net
 zhugeio.com

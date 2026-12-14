@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.13.2123
+! Version: 2026.12.14.0933
 ! Expires: 1 day
-! Total Unique Domains: 15861
+! Total Unique Domains: 15876
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -18,6 +18,7 @@
 ||05sul24v.com^
 ||0815cloud.de^
 ||084899.cn^
+||0867.ir.meli-n13.info^
 ||098th189h98fh892.online^
 ||09gn1v92.com^
 ||09vpn.com^
@@ -27,10 +28,10 @@
 ||0ms.dev^
 ||0x3d.lu^
 ||1.0rz.space^
+||1.1.1.1.forwarding-co.site^
 ||1.11i.eu^
 ||1.baumgardner.us^
 ||1.dns.noridev.moe^
-||1.fixprice.online^
 ||1.hotelne.com^
 ||1.rdnls.ru^
 ||1.rock-review.ru^
@@ -119,6 +120,7 @@
 ||114.ip-158-69-222.net^
 ||1142797333.rsc.cdn77.org^
 ||1145145.com^
+||115.masi.ir.he6fhd.ru^
 ||1153865737.rsc.cdn77.org^
 ||1154634071.rsc.cdn77.org^
 ||1154637584.rsc.cdn77.org^
@@ -611,7 +613,6 @@
 ||432321.xyz^
 ||4398t9384ht873hq8.live^
 ||43btlxit.com^
-||44.cactostel.site^
 ||443888.xyz^
 ||45-33-113-218.ip.linodeusercontent.com^
 ||46.theartieschaffer.com^
@@ -678,6 +679,7 @@
 ||5656io.easterndns.com^
 ||56rah0pl8g.execute-api.us-east-1.amazonaws.com^
 ||57-188-496.57.bujanoci.net^
+||571.ir.ir.ir.meli-n12.info^
 ||57824.com^
 ||581w8y1y.com^
 ||583838.xyz^
@@ -767,7 +769,6 @@
 ||777schoolutilities.website^
 ||777surfer.info^
 ||77ae7237c8a5270448b037ab7c41c8a4.top^
-||77z.telehelp.top^
 ||784ertysdfghjklvnm-l-8dk-4rydfghvbn.vercel.app^
 ||789jiasulinktools.com^
 ||789vpnapp.com^
@@ -1674,7 +1675,6 @@
 ||an81dns.ru^
 ||ananas-ns2.duckdns.org^
 ||anatanishadow.easterndns.com^
-||anchor.heronglade.space^
 ||anchorfree.net^
 ||ancv.sytes.net^
 ||andprbc0tc-20c12.kxcdn.com^
@@ -1786,6 +1786,7 @@
 ||api.bcsdny.com.de^
 ||api.black.riseup.net^
 ||api.cloudflareclient.com^
+||api.com.mur-mur.cv^
 ||api.du-just-link.com^
 ||api.fatibara.com^
 ||api.get-just-api.com^
@@ -1971,6 +1972,7 @@
 ||authenticityvpn.xyz^
 ||autobilly.com^
 ||autumnbreeze.co^
+||autumnpolar.kelpmoor.xyz^
 ||auu.homes^
 ||auu.mom^
 ||auxometer.biretta.cloud-ip.cc^
@@ -2030,6 +2032,7 @@
 ||azirevpn.com^
 ||azirevpn.net^
 ||azuracast.ajh.boats.cdn.cloudflare.net^
+||azure.ashwren.xyz^
 ||azure.kelpmoor.xyz^
 ||azure.razor1911.xyz^
 ||azuredental.co^
@@ -2108,6 +2111,7 @@
 ||baybeacon.kelpmoor.xyz^
 ||bazooki-infra.dev^
 ||bbbbb.men^
+||bbl.lbry.ru^
 ||bcloudv.com^
 ||bcohqwqmvyioqg.xyz^
 ||bd-assets.com^
@@ -2486,6 +2490,7 @@
 ||bigmoney.cc^
 ||bigquerycdn.com^
 ||bikeshopthe.org^
+||bimeh.my-moon.co.uk^
 ||bingojiasu.com^
 ||binhexsolutions.co.uk^
 ||bio.info.north-kazakhstan.su.cdn.cloudflare.net^
@@ -2569,7 +2574,6 @@
 ||blockziziidesu.f5.si^
 ||blog.artweb.website.cdn.cloudflare.net^
 ||blog.kimiblock.top^
-||blog.net.rotinwest.com^
 ||blog2.amlegion.org^
 ||blokada.org^
 ||blokuj.ujwie.co^
@@ -2594,6 +2598,7 @@
 ||bmqan2static.b-cdn.net^
 ||bn0dghrx.com^
 ||bnj0d3r2.com^
+||bo0ji.co.uk^
 ||bobr.netphoenix.ru^
 ||bobra.bid^
 ||bobrikdobrik.duckdns.org^
@@ -2975,8 +2980,6 @@
 ||cdncave.top^
 ||cdnchangjinglu.top^
 ||cdnchunqiu.top^
-||cdncove.com^
-||cdncrest.org^
 ||cdndotu.top^
 ||cdnexpress.art^
 ||cdnexpress.live^
@@ -2986,6 +2989,8 @@
 ||cdnfotiaoqiang.top^
 ||cdnjiying.top^
 ||cdnkuaiqiangshou.top^
+||cdnlagoon.com^
+||cdnmarina.com^
 ||cdnmarslink.top^
 ||cdnmdss.top^
 ||cdnnaiu.top^
@@ -3208,7 +3213,6 @@
 ||cloudupco.com^
 ||cloudvpn.ai^
 ||cloudvpnode.space^
-||clovercherry.sorrelbay.xyz^
 ||cluster-0.gac.edu^
 ||cluster-1.gac.edu^
 ||clusters.run^
@@ -4090,8 +4094,6 @@
 ||dehb.ru^
 ||delgombe.be^
 ||deli-canzone.com^
-||delta.sorrelbay.xyz^
-||deltapalm.kelpmoor.xyz^
 ||demon.azurewebsites.net^
 ||demonzero.xyz^
 ||demy.name^
@@ -5083,6 +5085,7 @@
 ||dns.sneakypanda.org^
 ||dns.sogemoge.art^
 ||dns.soldier.terumi.club^
+||dns.speed-benz.co.uk^
 ||dns.spil.co.id^
 ||dns.spirio.fr^
 ||dns.srinivasrao.co.in^
@@ -5692,6 +5695,7 @@
 ||dominecraft.com^
 ||domogu.com^
 ||donburi99.ipv64.net^
+||done.fastprx.co.uk^
 ||doneverdrop.com^
 ||donextapp.net^
 ||doniuniu.com^
@@ -5746,7 +5750,6 @@
 ||dot.cox.net^
 ||dot.pub^
 ||dot.quickline.ch^
-||dot.reytech.web.id^
 ||dot.sb^
 ||dot.seby.io^
 ||dot.tooli.ca^
@@ -5838,7 +5841,7 @@
 ||dressnano.com^
 ||drgd.accesscam.org^
 ||drgdtk6726lp4.cloudfront.net^
-||drift.velvetwindow.cc^
+||driftorbit.silkgalaxy.click^
 ||driftvibe.cfd^
 ||driftwoodroasters.coffee^
 ||drinksnucleus.com^
@@ -5889,6 +5892,7 @@
 ||dunemarshes.com^
 ||dunemason.com^
 ||duneotter.com^
+||dunequill.ashwren.xyz^
 ||dunevelvet.com^
 ||duoigy6eo1pg6.cloudfront.net^
 ||durev-connect.online^
@@ -6400,7 +6404,6 @@
 ||f4ckdns.dl4mt.dev^
 ||f4f.es^
 ||f79dd6h67fbj.ir.meli-n13.info^
-||fable.ashwren.xyz^
 ||facade.myaddr.dev^
 ||facomunit.ddns.net^
 ||fairfieldps.org^
@@ -6730,7 +6733,6 @@
 ||fern.best^
 ||fern.r4ash.work.gd^
 ||fern.ub.phuri.cc^
-||ferngem.heronglade.space^
 ||fernrecatquestionmark.shop^
 ||ferns.and.leaves.spacejamhd.com^
 ||fernwoodvet.com^
@@ -6837,7 +6839,6 @@
 ||flintlark.heronglade.space^
 ||flipoat.com^
 ||floppydata.com^
-||flora.kelpmoor.xyz^
 ||flowercloudjc.com^
 ||flowmediaworks.com^
 ||flowvpn.com^
@@ -7617,6 +7618,7 @@
 ||haita.link^
 ||haita.org^
 ||haita.us^
+||hajmohsen.ertasf.co.uk^
 ||hakoda.wtf^
 ||halal-vpn.com^
 ||hallowedhot.com^
@@ -7652,7 +7654,6 @@
 ||hashemis1.duckdns.org^
 ||hat.global.ssl.fastly.net^
 ||hauxcore.de^
-||haven.heronglade.space^
 ||hawkacid.com^
 ||hax.co.id^
 ||haydenssite.roshanraj.com.np^
@@ -8083,6 +8084,7 @@
 ||holehale.com^
 ||holidayphoto.xyz^
 ||hollow-mint.com^
+||holonli2.cactostel.site^
 ||holyunblocker.imsorryeveryfollowme.com^
 ||holyunblocker.org^
 ||home-server.store^
@@ -8186,7 +8188,6 @@
 ||hsselite.com^
 ||hsu.plus^
 ||hsy.t767.cn^
-||hsym5.acerhost.com^
 ||hsyun.cloud^
 ||hsyun.io^
 ||ht-123.xyz^
@@ -8551,6 +8552,7 @@
 ||isityet.net^
 ||isoclinal.zelator.cloud-ip.cc^
 ||isolacje.homeip.net^
+||isp.mrdatac.ir^
 ||ispcapi.mcafee.com^
 ||isuckedthetipofiteverybodyknows.netlify.app^
 ||it-works4u.com^
@@ -9400,7 +9402,6 @@
 ||latiaocloud.net^
 ||latswdyx3.com^
 ||launchjoint.com^
-||lavender.sorrelbay.xyz^
 ||lavishlylearning.com^
 ||lavortai.online^
 ||lavortai.shop^
@@ -9524,6 +9525,7 @@
 ||lifeisa.live^
 ||liftproxy.xyz^
 ||light.registration.abrdns.com^
+||lightmeadow.ashwren.xyz^
 ||lightningxvpn.com^
 ||lightsped.duckdns.org^
 ||lightspeed.lat^
@@ -9561,6 +9563,7 @@
 ||link-three.ibewlocalzero.com^
 ||link-two.ibewlocalzero.com^
 ||link.altapo.ru^
+||link1.vpncontrol.online^
 ||linkearnos.com^
 ||linkfkey.space^
 ||linkideo.com^
@@ -9651,6 +9654,7 @@
 ||longss.xyz^
 ||lonmq6.xyz^
 ||look.xshentx.org^
+||lookingfora-job.com.bostoncareercounselor.com^
 ||loomjolt.com^
 ||looseforbid.com^
 ||lopana.com^
@@ -9770,6 +9774,7 @@
 ||maintainbrain.us^
 ||majimekun.dynipv6.de^
 ||mak-na.ru^
+||makako.keremlino.lifestyle^
 ||makomako.easterndns.com^
 ||malanser.ru^
 ||maleyu.org^
@@ -9792,7 +9797,6 @@
 ||mapspublications.us^
 ||maqgie.xyz^
 ||maradns.org^
-||marble.sorrelbay.xyz^
 ||marcusvpn.com^
 ||marcusvpn.xyz^
 ||marjifx.club^
@@ -9854,7 +9858,7 @@
 ||mathworkforreal.lbry.ru^
 ||matorian.pro^
 ||matrixvpn.net^
-||matrixxx.wtf^
+||matrixxx.vip^
 ||mavalleenumerique.hopto.org^
 ||mavotek.xyz^
 ||max.kimt.click^
@@ -9892,6 +9896,7 @@
 ||mduyd.cn^
 ||me-when-i-lie.eaglercraft.cc^
 ||meadowcedar.kelpmoor.xyz^
+||meadowsnow.sorrelbay.xyz^
 ||meatproxymovie.com^
 ||mechanicalvpn.xyz^
 ||mechanikdns.kozow.com^
@@ -9965,7 +9970,6 @@
 ||miaona.xyz^
 ||mickedi.isgood.host^
 ||micro.alloxr.info^
-||microsoft.com.net.rotinwest.com^
 ||microvpn.com^
 ||midgard.asguardian.de^
 ||mifengjsd.com^
@@ -10025,6 +10029,8 @@
 ||mlst-prom-static.b-cdn.net^
 ||mlst-static.b-cdn.net^
 ||mm.unstop.cloudns.ch^
+||mmd.mci.abrdns.com^
+||mmd2.mci.abrdns.com^
 ||mnqwscym.com^
 ||mnsvless.ikwb.com^
 ||moacity.com^
@@ -10111,6 +10117,7 @@
 ||mogujiasu.net^
 ||moguvpn.net^
 ||mohamedadel.cfd^
+||mohsen.mci.abrdns.com^
 ||moidns.hopto.org^
 ||moise-et-maurice-gardent-la-maison.schneiderus.org^
 ||moist.vercel.app^
@@ -10340,7 +10347,6 @@
 ||n7vh8i2u.com^
 ||n872988.lumenpost.top^
 ||n8z7zwivjg.execute-api.us-east-1.amazonaws.com^
-||nab.goooalir.co.uk^
 ||nahidontneed.help^
 ||naichacloud.net^
 ||naichayun.net^
@@ -10467,6 +10473,7 @@
 ||newlockdoor.com^
 ||newproxylist.net^
 ||newtpeak.com^
+||newvorod.cactostel.site^
 ||newvpn.cc^
 ||newvpn.help^
 ||newwaggish.com^
@@ -10687,7 +10694,6 @@
 ||noturmotherlol.worksheetsforteachers.org^
 ||notvpn.io^
 ||notvpn.net^
-||nova.sorrelbay.xyz^
 ||novatech.fun^
 ||novayjr9g.info^
 ||novproxy.com^
@@ -10797,10 +10803,9 @@
 ||o1.lt^
 ||o1cjxjqe.com^
 ||o2comm-prd.norton.com^
-||o3.doge.motorcycles^
 ||oakdenet.com^
 ||oapahs.ipv64.net^
-||oasisprairie.heronglade.space^
+||oasisspark.sorrelbay.xyz^
 ||oasisxvpn.com^
 ||obedientsoft.com^
 ||obereza.ru^
@@ -10869,7 +10874,6 @@
 ||omorkovka.ru^
 ||onards.am^
 ||onconnect.info^
-||one.horizon555.co.uk^
 ||one.one.one.one^
 ||onecat.cloud^
 ||onecat01-ltya8xek.top^
@@ -10990,6 +10994,7 @@
 ||oszx.co^
 ||otmwumj6qw5em0zb.me^
 ||otniscool.com^
+||otterglow.sorrelbay.xyz^
 ||ouer.cc^
 ||ourip.info^
 ||oury.privado.ovh^
@@ -11350,6 +11355,7 @@
 ||plppay.com^
 ||plugnearn.com^
 ||plugvex.com^
+||pluhh.bostoncareercounselor.com^
 ||plusonevpn.com^
 ||plyxaro.ru^
 ||pm7051-br.xyz^
@@ -11428,6 +11434,7 @@
 ||pq7hdf.com^
 ||pqh.ddns.net^
 ||pqov.top^
+||pr.sincevidaokthen.co.uk^
 ||pr0xy.com^
 ||prairievistamiddle.org^
 ||praxelio.ru^
@@ -11581,6 +11588,7 @@
 ||proxy.e2encrypted.com^
 ||proxy.extension.vn^
 ||proxy.facil.wtf^
+||proxy.foriran.co.uk^
 ||proxy.forkbomb.xyz^
 ||proxy.gamecove.net^
 ||proxy.gd^
@@ -11637,6 +11645,7 @@
 ||proxycloyd.com^
 ||proxycompass.com^
 ||proxycreator-shadowbrowser.f5.si^
+||proxycroxy.site^
 ||proxycroxyid.id^
 ||proxydb.net^
 ||proxydetect.online^
@@ -12095,7 +12104,6 @@
 ||redshieldvpn.live^
 ||redshieldvpn.online^
 ||redvpn.uk^
-||reedviolet.heronglade.space^
 ||reenreen.easterndns.com^
 ||reflect4.me^
 ||refvpntype.com^
@@ -12466,11 +12474,13 @@
 ||schooxy.com^
 ||schulhelfer-mathe-deutsch.de^
 ||sci.enceislife.bostoncareercounselor.com^
+||scie.nceislife.bostoncareercounselor.com^
 ||science.mathforkids.buzz.cdn.cloudflare.net^
 ||science.sillygoose12.org^
 ||science.vincenzodimaro.it^
 ||science.vincenzodimaro.it.cdn.cloudflare.net^
 ||science.wikidelia.net^
+||scienceislife.bostoncareercounselor.com^
 ||sciencenews.cc^
 ||sciences.run^
 ||sciencevictory.com^
@@ -12716,6 +12726,7 @@
 ||shinevpn.org^
 ||shitblocker.com^
 ||shiyongvpn.com^
+||sholi.cactostel.site^
 ||shoopit.com^
 ||shop-books-school.vercel.app^
 ||shop.aeroantenna.com^
@@ -12755,6 +12766,7 @@
 ||silkquorum.com^
 ||sillygaming.org^
 ||siltwarp.com^
+||silver.kelpmoor.xyz^
 ||silversurf.info^
 ||simple-education.xyz^
 ||simpleandai.com^
@@ -12880,7 +12892,6 @@
 ||snipermixer.com^
 ||snookerwood.org^
 ||snowfinchlodge.com^
-||snowhollow.sorrelbay.xyz^
 ||snowproxy.com^
 ||soax.com^
 ||socchanpxy.f5.si^
@@ -12903,6 +12914,7 @@
 ||soheil.goooalir.co.uk^
 ||sohex.xyz^
 ||soho-vpn.org^
+||solarprism.heronglade.space^
 ||solarsie.com^
 ||solaxy.live^
 ||soldermox.com^
@@ -12939,6 +12951,7 @@
 ||spaceiscool.is-not.cool^
 ||spaceiscool.is-not.cool.cdn.cloudflare.net^
 ||spacevpn.io^
+||spark.paperteapot.com^
 ||sparklejoys.com^
 ||sparkproxy.io^
 ||spbyjzu.cn^
@@ -12993,7 +13006,6 @@
 ||spotty-hope.surge.sh^
 ||sprague.is.best.spacejamhd.com^
 ||spread-the-gospel.aitask.me^
-||spring.heronglade.space^
 ||sproxyway.com^
 ||sputnikproxy.com^
 ||spyderproxy.com^
@@ -13332,6 +13344,7 @@
 ||tailnet.ru^
 ||tailscale.com^
 ||taishan.pro^
+||take.fastprx.co.uk^
 ||takeshinoshadow.easterndns.com^
 ||takevpn.xyz^
 ||takhtakh.domyah.net^
@@ -13505,6 +13518,7 @@
 ||threeproxy.net^
 ||thuis.familiethomassen.nl^
 ||thunder-projectv1.netlify.app^
+||thunder.ashwren.xyz^
 ||thundervpnwin.com^
 ||thxvv.ru^
 ||tianhang.lol^
@@ -13514,6 +13528,7 @@
 ||tiar.app^
 ||tiarap.org^
 ||tickets.blackbearshow.com^
+||tide.kelpmoor.xyz^
 ||tienpham.id.vn^
 ||tierbase3.fra1.cdn.digitaloceanspaces.com^
 ||tierbase4.s3.amazonaws.com^
@@ -13649,6 +13664,7 @@
 ||torguard.org^
 ||torguard.uk^
 ||torguardvpnaccess.com^
+||torobchesho.co.uk^
 ||torproject.com^
 ||torproject.net^
 ||torproject.org^
@@ -13770,6 +13786,7 @@
 ||tujenasnaszato.xyz^
 ||tukinos.ru^
 ||tuktukvpnpromo.com^
+||tulip.ashwren.xyz^
 ||tundracanyon.com^
 ||tungdnsne.duckdns.org^
 ||tungstenhorizon.com^
@@ -14344,6 +14361,7 @@
 ||victorytechnologypro.com^
 ||videocollage.us^
 ||videomy.online^
+||videonew.online^
 ||videoplayerviewer.com^
 ||videoproxy.site^
 ||videounblocked.com^
@@ -14354,7 +14372,6 @@
 ||vikingvpn.com^
 ||villalazza.stream^
 ||villi.shurakenas.ru^
-||ving.mozitop.co.uk^
 ||vinny-stinks-like-dudu.com^
 ||vipdownloadmena.xyz^
 ||vipfive.xyz^
@@ -14898,6 +14915,7 @@
 ||waguri.nappod.com^
 ||waitfree.us^
 ||waiwangjiasu.net^
+||wakevpn.com^
 ||wakou-engineering-univ.site^
 ||waladunit.com^
 ||walhalla.freemyip.com^
@@ -14958,7 +14976,6 @@
 ||web-letsvpn.org^
 ||web-proxy.site^
 ||web.artweb.website.cdn.cloudflare.net^
-||web.eldoradou.living^
 ||web.net.rotinwest.com^
 ||web.unstop.cloudns.ch^
 ||web3jsq.com^
@@ -15196,7 +15213,6 @@
 ||www-proxy.gelaxiz.xyz^
 ||www-proxy.huorbx.com^
 ||www-proxy.jakemarco.xyz^
-||www-proxy.konstl01.xyz^
 ||www-proxy.pyxelworld.com^
 ||www-proxy.sayed.page^
 ||www-proxy.spin.rip^
@@ -15559,7 +15575,6 @@
 ||yj-20.net^
 ||yjfmrev.cn^
 ||ykdnrpe.com^
-||ykima.davay.click^
 ||yksjmwjf.com^
 ||ylink.info^
 ||ylkirc.com^
