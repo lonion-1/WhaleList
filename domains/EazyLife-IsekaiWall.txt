@@ -1,6 +1,6 @@
 # Title: EazyWhale Isekai Wall - Anti-Gambling Blocklist (personalDNSfilter Wildcard)
-# Version: 2026.12.16.2123
-# Count: 715568
+# Version: 2026.12.17.0149
+# Count: 715318
 # Sources: HaGeZi Gambling
 
 0-10-7.casino
@@ -1863,8 +1863,6 @@
 *.015win.app
 015win.com
 *.015win.com
-016006.com
-*.016006.com
 016066.com
 *.016066.com
 016079.cc
@@ -3861,8 +3859,6 @@
 *.060366.com
 0605.casino
 *.0605.casino
-0605x.com
-*.0605x.com
 0606.casino
 *.0606.casino
 06061006.com
@@ -7133,8 +7129,6 @@
 *.1-win.games
 1-win.in
 *.1-win.in
-1-win.ink
-*.1-win.ink
 1-win.lol
 *.1-win.lol
 1-win.ng
@@ -7645,8 +7639,6 @@
 *.10012283.com
 10016best10.com
 *.10016best10.com
-1001bets.app
-*.1001bets.app
 1001bets.net
 *.1001bets.net
 1001casino.de
@@ -7885,6 +7877,8 @@
 *.10050701.com
 10050717.com
 *.10050717.com
+10050719.com
+*.10050719.com
 10050722.com
 *.10050722.com
 10050724.com
@@ -8245,8 +8239,6 @@
 *.1014grandbeting.com
 1014ky.com
 *.1014ky.com
-10156bets10.com
-*.10156bets10.com
 1015b.vip
 *.1015b.vip
 1015c.vip
@@ -14541,6 +14533,8 @@
 *.1237truvabet.com
 123802.com
 *.123802.com
+123814.com
+*.123814.com
 123819.com
 *.123819.com
 123819k.com
@@ -15541,8 +15535,6 @@
 *.126356.com
 1263ky.com
 *.1263ky.com
-1263mariobet.cam
-*.1263mariobet.cam
 1263truvabet.com
 *.1263truvabet.com
 1263v.com
@@ -15835,8 +15827,6 @@
 *.1287mariobet.com
 1287n.com
 *.1287n.com
-1287t.com
-*.1287t.com
 1287truvabet.com
 *.1287truvabet.com
 12885.casino
@@ -17563,8 +17553,6 @@
 *.13588209.com
 1358ky.com
 *.1358ky.com
-1358x.com
-*.1358x.com
 1359ky.com
 *.1359ky.com
 1359n.com
@@ -19263,10 +19251,6 @@
 *.1496.casino
 1496688b.com
 *.1496688b.com
-1496688h.com
-*.1496688h.com
-1496688k.com
-*.1496688k.com
 1496688x.com
 *.1496688x.com
 1496ky.com
@@ -19593,6 +19577,8 @@
 *.150grandbetting.com
 150ky.com
 *.150ky.com
+150slottica.com
+*.150slottica.com
 150truvabet.com
 *.150truvabet.com
 151-bet.com
@@ -22303,6 +22289,8 @@
 *.168indo.xyz
 168jogoslots.com
 *.168jogoslots.com
+168k-bigwin.live
+*.168k-bigwin.live
 168k-casino.com
 *.168k-casino.com
 168k.casino
@@ -23483,8 +23471,6 @@
 *.1763.casino
 1763ky.com
 *.1763ky.com
-1763s.com
-*.1763s.com
 1764-casino.buzz
 *.1764-casino.buzz
 176411.cc
@@ -23731,6 +23717,8 @@
 *.1779bets10girisi.com
 1779ky.com
 *.1779ky.com
+1779t.com
+*.1779t.com
 177bat.casino
 *.177bat.casino
 177bet-apk.org
@@ -27865,8 +27853,6 @@
 *.19betitall1.com
 19betrj.com
 *.19betrj.com
-19bets.app
-*.19bets.app
 19betsenso.com
 *.19betsenso.com
 19betvnd.com
@@ -29603,8 +29589,6 @@
 *.1iv.casino
 1j18qlfo.com
 *.1j18qlfo.com
-1j963.com
-*.1j963.com
 1jackbit.com
 *.1jackbit.com
 1jackpotjillaucasino.org
@@ -30565,8 +30549,6 @@
 *.1st-musangwin.com
 1st-musangwincom.online
 *.1st-musangwincom.online
-1st-onlinecasino.com
-*.1st-onlinecasino.com
 1st-slots.com
 *.1st-slots.com
 1st-ufabet.online
@@ -39587,8 +39569,6 @@
 *.1win-slots-x.cyou
 1win-slots.cc
 *.1win-slots.cc
-1win-slots.com
-*.1win-slots.com
 1win-slots.cyou
 *.1win-slots.cyou
 1win-slots.site
@@ -43971,6 +43951,8 @@
 *.1xbet-088k.cfd
 1xbet-08f.cfd
 *.1xbet-08f.cfd
+1xbet-09.online
+*.1xbet-09.online
 1xbet-093qe.xyz
 *.1xbet-093qe.xyz
 1xbet-094v.cfd
@@ -62313,6 +62295,8 @@
 *.1xbet-dep9.top
 1xbet-deposit.cyou
 *.1xbet-deposit.cyou
+1xbet-deposit.lat
+*.1xbet-deposit.lat
 1xbet-deposit.org
 *.1xbet-deposit.org
 1xbet-deposit.ru
@@ -67497,8 +67481,6 @@
 *.1xbet-fdsr.top
 1xbet-fdst.top
 *.1xbet-fdst.top
-1xbet-fdsv.top
-*.1xbet-fdsv.top
 1xbet-fdsx.top
 *.1xbet-fdsx.top
 1xbet-fdt87.cfd
@@ -68981,8 +68963,6 @@
 *.1xbet-fss71.sbs
 1xbet-fsssz.cyou
 *.1xbet-fsssz.cyou
-1xbet-fst.top
-*.1xbet-fst.top
 1xbet-fsu27.top
 *.1xbet-fsu27.top
 1xbet-fsu77.top
@@ -83183,6 +83163,8 @@
 *.1xbet-link.asia
 1xbet-link.click
 *.1xbet-link.click
+1xbet-link.club
+*.1xbet-link.club
 1xbet-link.cyou
 *.1xbet-link.cyou
 1xbet-link.net
@@ -86471,8 +86453,6 @@
 *.1xbet-mlk23.sbs
 1xbet-mlk94.cam
 *.1xbet-mlk94.cam
-1xbet-mlka.top
-*.1xbet-mlka.top
 1xbet-mlmd.top
 *.1xbet-mlmd.top
 1xbet-mln86.cam
@@ -91315,6 +91295,8 @@
 *.1xbet-officialsite.vip
 1xbet-officialsite.xyz
 *.1xbet-officialsite.xyz
+1xbet-officialsite12.top
+*.1xbet-officialsite12.top
 1xbet-officialsite13.top
 *.1xbet-officialsite13.top
 1xbet-officialsite15.top
@@ -101287,6 +101269,8 @@
 *.1xbet-rum3.top
 1xbet-rum4.top
 *.1xbet-rum4.top
+1xbet-run.top
+*.1xbet-run.top
 1xbet-ruo23.top
 *.1xbet-ruo23.top
 1xbet-ruoh.top
@@ -104851,6 +104835,8 @@
 *.1xbet-svaf.top
 1xbet-svaz.top
 *.1xbet-svaz.top
+1xbet-svb.top
+*.1xbet-svb.top
 1xbet-svb35.cfd
 *.1xbet-svb35.cfd
 1xbet-svb68.cam
@@ -104863,6 +104849,8 @@
 *.1xbet-svd83.sbs
 1xbet-svez.top
 *.1xbet-svez.top
+1xbet-svf.top
+*.1xbet-svf.top
 1xbet-svgn.top
 *.1xbet-svgn.top
 1xbet-svjqi.top
@@ -123473,8 +123461,6 @@
 *.1xbet222.ru
 1xbet223.com
 *.1xbet223.com
-1xbet224.casino
-*.1xbet224.casino
 1xbet225.com
 *.1xbet225.com
 1xbet225.lol
@@ -134533,6 +134519,8 @@
 *.1xlite-36090.com
 1xlite-36379035.com
 *.1xlite-36379035.com
+1xlite-36490.today
+*.1xlite-36490.today
 1xlite-36682.top
 *.1xlite-36682.top
 1xlite-36814.world
@@ -134635,6 +134623,8 @@
 *.1xlite-46213.world
 1xlite-46239.com
 *.1xlite-46239.com
+1xlite-46326.today
+*.1xlite-46326.today
 1xlite-46358.today
 *.1xlite-46358.today
 1xlite-4650.com
@@ -134711,6 +134701,8 @@
 *.1xlite-51951.pro
 1xlite-5227452.bar
 *.1xlite-5227452.bar
+1xlite-52278.today
+*.1xlite-52278.today
 1xlite-52313.com
 *.1xlite-52313.com
 1xlite-52335.pro
@@ -135137,6 +135129,8 @@
 *.1xlite-88850.today
 1xlite-89044.today
 *.1xlite-89044.today
+1xlite-89292.today
+*.1xlite-89292.today
 1xlite-89424.world
 *.1xlite-89424.world
 1xlite-89545.pro
@@ -142507,12 +142501,8 @@
 *.20933.casino
 209393.vet
 *.209393.vet
-2093jj.com
-*.2093jj.com
 2093ky.com
 *.2093ky.com
-2093uu.com
-*.2093uu.com
 209405.com
 *.209405.com
 209406.com
@@ -143143,8 +143133,6 @@
 *.20win-bet.com
 20win.casino
 *.20win.casino
-20wincasino.com
-*.20wincasino.com
 20windiggers.club
 *.20windiggers.club
 20winlp.com
@@ -144669,8 +144657,6 @@
 *.21bets.pro
 21bets.sbs
 *.21bets.sbs
-21bets.vin
-*.21bets.vin
 21betscasino-uk.com
 *.21betscasino-uk.com
 21betscasino.bet
@@ -148867,8 +148853,6 @@
 *.22bets-online.com
 22bets.app
 *.22bets.app
-22bets.bar
-*.22bets.bar
 22bets.com
 *.22bets.com
 22bets.in
@@ -148903,8 +148887,6 @@
 *.22betsfun.com
 22betshop.org
 *.22betshop.org
-22betslot.app
-*.22betslot.app
 22betslot.com
 *.22betslot.com
 22betsn-local.link
@@ -154775,6 +154757,8 @@
 *.26494.casino
 2649ky.com
 *.2649ky.com
+264casinoelit.com
+*.264casinoelit.com
 264grandbetting.com
 *.264grandbetting.com
 264k.vip
@@ -155403,6 +155387,8 @@
 *.26romancasino.com
 26sihoki.xyz
 *.26sihoki.xyz
+26slottyway.com
+*.26slottyway.com
 26sporcasino.com
 *.26sporcasino.com
 26superph.com
@@ -155641,8 +155627,6 @@
 *.271bet28.com
 271bet29.com
 *.271bet29.com
-271bets.online
-*.271bets.online
 271games.com
 *.271games.com
 271grandbetting.com
@@ -156457,8 +156441,6 @@
 *.27bets10.com
 27betsorte.com
 *.27betsorte.com
-27betstore.com
-*.27betstore.com
 27bgame.casino
 *.27bgame.casino
 27bvip.com
@@ -156739,8 +156721,6 @@
 *.2815-casino.buzz
 28152.casino
 *.28152.casino
-281588.com
-*.281588.com
 2815ky.com
 *.2815ky.com
 2815t.com
@@ -159159,8 +159139,6 @@
 *.29casino-7.buzz
 29casino.fun
 *.29casino.fun
-29casino.net
-*.29casino.net
 29casino.team
 *.29casino.team
 29casinobeton.com
@@ -160599,8 +160577,6 @@
 *.300-percents-casino-bonus.com
 3000-casino.buzz
 *.3000-casino.buzz
-30000tyc.com
-*.30000tyc.com
 30004066.com
 *.30004066.com
 30008532.com
@@ -161767,16 +161743,10 @@
 *.30bet-casino.online
 30bet-casino1-nl.com
 *.30bet-casino1-nl.com
-30bet-casino1.com
-*.30bet-casino1.com
 30bet-casino1.net
 *.30bet-casino1.net
-30bet-casino2.com
-*.30bet-casino2.com
 30bet-casino2.net
 *.30bet-casino2.net
-30bet-casino3.com
-*.30bet-casino3.com
 30bet-casino4u.com
 *.30bet-casino4u.com
 30bet-cryptocasinopayout.live
@@ -165757,8 +165727,6 @@
 *.333bets.pro
 333bets10.com
 *.333bets10.com
-333betsaque.com
-*.333betsaque.com
 333betsd.com
 *.333betsd.com
 333bey.casino
@@ -168385,6 +168353,8 @@
 *.350988a.com
 350988b.com
 *.350988b.com
+350988c.com
+*.350988c.com
 350bets10.com
 *.350bets10.com
 350brionis292.casino
@@ -169027,6 +168997,8 @@
 *.35833s.com
 35842700.com
 *.35842700.com
+35851.cn
+*.35851.cn
 35856a.com
 *.35856a.com
 35856c.com
@@ -171083,8 +171055,6 @@
 *.368-betvn.com
 368-betvn.online
 *.368-betvn.online
-3681n.com
-*.3681n.com
 36848a.com
 *.36848a.com
 36848b.com
@@ -172521,8 +172491,6 @@
 *.38438yy.com
 3844.vip
 *.3844.vip
-384444.app
-*.384444.app
 38447.com
 *.38447.com
 3846.casino
@@ -172631,8 +172599,6 @@
 *.385556.cc
 38565.com
 *.38565.com
-3857x.com
-*.3857x.com
 3858-casino.buzz
 *.3858-casino.buzz
 3858.casino
@@ -172747,8 +172713,6 @@
 *.386grandbetting.com
 386kingbetting.com
 *.386kingbetting.com
-386mariobet.com
-*.386mariobet.com
 386p.com
 *.386p.com
 386slotin.com
@@ -173053,8 +173017,6 @@
 *.3881a.com
 3881n.com
 *.3881n.com
-3881slots.com
-*.3881slots.com
 38824.casino
 *.38824.casino
 38829.com
@@ -173347,14 +173309,8 @@
 *.389620.com
 38986.vip
 *.38986.vip
-3898907.com
-*.3898907.com
-3898910.com
-*.3898910.com
 38989222.com
 *.38989222.com
-38989888.com
-*.38989888.com
 38989cc.com
 *.38989cc.com
 38989e.com
@@ -173847,6 +173803,8 @@
 *.390805.com
 390810.com
 *.390810.com
+3908111.com
+*.3908111.com
 390813.com
 *.390813.com
 390815.com
@@ -175905,8 +175863,6 @@
 *.3gasing777.com
 3gcasino.com
 *.3gcasino.com
-3gemscasino.com
-*.3gemscasino.com
 3gestopg.com
 *.3gestopg.com
 3gj.casino
@@ -177511,8 +177467,6 @@
 *.4090-casino.buzz
 4091155.com
 *.4091155.com
-4091888.com
-*.4091888.com
 40933.casino
 *.40933.casino
 40937.casino
@@ -178247,6 +178201,8 @@
 *.41rejekislots.com
 41romancasino.com
 *.41romancasino.com
+41slottyway.com
+*.41slottyway.com
 41sporcasino.com
 *.41sporcasino.com
 41vave81.com
@@ -178999,8 +178955,6 @@
 *.432casino.fun
 432casinobeton.com
 *.432casinobeton.com
-432mariobet.com
-*.432mariobet.com
 432truvabet.com
 *.432truvabet.com
 433-casino.com
@@ -179253,8 +179207,6 @@
 *.43864024.com
 4387-casino.buzz
 *.4387-casino.buzz
-438750.com
-*.438750.com
 43886.vip
 *.43886.vip
 4388n.com
@@ -189927,8 +189879,6 @@
 *.52bet999.bet
 52bet999.fun
 *.52bet999.fun
-52bets.app
-*.52bets.app
 52bets10.com
 *.52bets10.com
 52betslots.com
@@ -190701,8 +190651,6 @@
 *.538234.cc
 5382v.com
 *.5382v.com
-5385p.com
-*.5385p.com
 5385s.com
 *.5385s.com
 5386k.com
@@ -193113,8 +193061,6 @@
 *.555slots.app
 555slots.bet
 *.555slots.bet
-555slots.vin
-*.555slots.vin
 555sodo.com
 *.555sodo.com
 555star.com
@@ -194953,8 +194899,6 @@
 *.55959.casino
 5596.net
 *.5596.net
-55965566.com
-*.55965566.com
 55965v.com
 *.55965v.com
 559670.cc
@@ -195591,6 +195535,8 @@
 *.55pp50.com
 55ppslots.com
 *.55ppslots.com
+55q.casino
+*.55q.casino
 55qh88.com
 *.55qh88.com
 55qq1.com
@@ -197737,12 +197683,18 @@
 *.57v11.com
 57v111.com
 *.57v111.com
+57v1111.com
+*.57v1111.com
 57v12.com
 *.57v12.com
 57v22.com
 *.57v22.com
+57v2222.com
+*.57v2222.com
 57v33.com
 *.57v33.com
+57v3333.com
+*.57v3333.com
 57v55.com
 *.57v55.com
 57v57v.com
@@ -198551,6 +198503,8 @@
 *.58brunocasino21.com
 58d.casino
 *.58d.casino
+58dl10.vip
+*.58dl10.vip
 58e.casino
 *.58e.casino
 58ff-bet-br.com
@@ -201551,8 +201505,6 @@
 *.60-win.org
 600000.com
 *.600000.com
-6000035.com
-*.6000035.com
 6000042.com
 *.6000042.com
 6000046.com
@@ -202453,8 +202405,6 @@
 *.61070.com
 61077.com
 *.61077.com
-6107t.com
-*.6107t.com
 610866.com
 *.610866.com
 610grandbetting.com
@@ -208243,6 +208193,8 @@
 *.6686bet.com
 6686buzz.xim.tv
 *.6686buzz.xim.tv
+6686c1.app
+*.6686c1.app
 6686c1.com
 *.6686c1.com
 6686c2.com
@@ -208259,6 +208211,8 @@
 *.6686c8.app
 6686c8.com
 *.6686c8.com
+6686c9.app
+*.6686c9.app
 6686c9.com
 *.6686c9.com
 6686casinobet.com
@@ -208395,6 +208349,8 @@
 *.6686x2.com
 6686x3.com
 *.6686x3.com
+6686x5.app
+*.6686x5.app
 6686x5.com
 *.6686x5.com
 6686x6.com
@@ -208593,8 +208549,6 @@
 *.668fun.com
 668grandbetting.com
 *.668grandbetting.com
-668jbox.com
-*.668jbox.com
 668jilicasinoph.com
 *.668jilicasinoph.com
 668jiligcashcasino.com
@@ -209657,6 +209611,8 @@
 *.66k.live
 66k.mobi
 *.66k.mobi
+66k365.com
+*.66k365.com
 66kappw.com
 *.66kappw.com
 66kbeq.top
@@ -215355,8 +215311,6 @@
 *.6tybet-main.com
 6tybet-th.com
 *.6tybet-th.com
-6u67f.com
-*.6u67f.com
 6u97f.com
 *.6u97f.com
 6uh.casino
@@ -216759,8 +216713,6 @@
 *.70bet999.fun
 70bets777.com
 *.70bets777.com
-70betsaca.com
-*.70betsaca.com
 70betsorte.com
 *.70betsorte.com
 70brionis852.casino
@@ -218071,20 +218023,6 @@
 *.72677722.com
 72677a.com
 *.72677a.com
-72678800.com
-*.72678800.com
-72678811.com
-*.72678811.com
-72678844.com
-*.72678844.com
-72679900.com
-*.72679900.com
-72679922.com
-*.72679922.com
-72679977.com
-*.72679977.com
-72679988.com
-*.72679988.com
 7267aa.com
 *.7267aa.com
 7267bb.com
@@ -221303,8 +221241,6 @@
 *.7686.net
 768634.cc
 *.768634.cc
-76872.vip
-*.76872.vip
 768868.app
 *.768868.app
 7688n.com
@@ -224601,8 +224537,6 @@
 *.777betsesport.top
 777betsite.com
 *.777betsite.com
-777betslot.app
-*.777betslot.app
 777betslot.co
 *.777betslot.co
 777betslots.net
@@ -225303,8 +225237,6 @@
 *.777jslots.com
 777k-baji.casino
 *.777k-baji.casino
-777k.poker
-*.777k.poker
 777kaixuan.com
 *.777kaixuan.com
 777kbet.com
@@ -227735,6 +227667,8 @@
 *.7806.casino
 7806x.com
 *.7806x.com
+7807666.com
+*.7807666.com
 780777.com
 *.780777.com
 780bet.casino
@@ -233625,8 +233559,6 @@
 *.7gearslots.com
 7geme.casino
 *.7geme.casino
-7gemscasino.com
-*.7gemscasino.com
 7gg-bestbitcoincasino.app
 *.7gg-bestbitcoincasino.app
 7gk402.com
@@ -240381,6 +240313,8 @@
 *.7v7v22.com
 7v7v222.com
 *.7v7v222.com
+7v7v2222.com
+*.7v7v2222.com
 7v7v33.com
 *.7v7v33.com
 7v7v333.com
@@ -243977,6 +243911,8 @@
 *.8336s.com
 8336v.com
 *.8336v.com
+8336w.com
+*.8336w.com
 8337.casino
 *.8337.casino
 8337503.com
@@ -249709,8 +249645,6 @@
 *.888bets.xyz
 888bets88.com
 *.888bets88.com
-888betsapp.app
-*.888betsapp.app
 888betsaviator-mz.top
 *.888betsaviator-mz.top
 888betsaviator.mw
@@ -249735,8 +249669,6 @@
 *.888betsport.xyz
 888betspromocoes.live
 *.888betspromocoes.live
-888betsvip.app
-*.888betsvip.app
 888betsweet.com
 *.888betsweet.com
 888bettethercasino.club
@@ -254551,8 +254483,6 @@
 *.8bets.casino
 8bets.info
 *.8bets.info
-8bets.live
-*.8bets.live
 8bets.net
 *.8bets.net
 8bets.org
@@ -268513,8 +268443,6 @@
 *.947955.xyz
 947bets10.com
 *.947bets10.com
-947grandbetting.com
-*.947grandbetting.com
 947truvabet.com
 *.947truvabet.com
 9481-casino.buzz
@@ -268837,8 +268765,6 @@
 *.9518121.com
 951bet.casino
 *.951bet.casino
-951grandbetting.com
-*.951grandbetting.com
 951mm.com
 *.951mm.com
 951truvabet.com
@@ -270273,8 +270199,6 @@
 *.973bet03.com
 973bets10.com
 *.973bets10.com
-973grandbetting.com
-*.973grandbetting.com
 973truvabet.com
 *.973truvabet.com
 973vulkanvegas5.com
@@ -270751,8 +270675,6 @@
 *.978bet99.com
 978betcasino.vip
 *.978betcasino.vip
-978betsite.com
-*.978betsite.com
 978betslot.com
 *.978betslot.com
 978bingo.casa
@@ -271185,8 +271107,6 @@
 *.979bet83.com
 979bet86.com
 *.979bet86.com
-979grandbetting.com
-*.979grandbetting.com
 979truvabet.com
 *.979truvabet.com
 97a6.casino
@@ -272573,8 +272493,6 @@
 *.98bet-bangla.com
 98bet-jit.com
 *.98bet-jit.com
-98bet.poker
-*.98bet.poker
 98bet0015.com
 *.98bet0015.com
 98bet11.com
@@ -279245,10 +279163,6 @@ aaajili7app.com
 *.aaajili7app.com
 aaajili7bet.com
 *.aaajili7bet.com
-aaajili7com.com
-*.aaajili7com.com
-aaajili7ph.com
-*.aaajili7ph.com
 aaajili7vip.com
 *.aaajili7vip.com
 aaajili8.com
@@ -279413,8 +279327,6 @@ aaajililogin1.com
 *.aaajililogin1.com
 aaajililoginlink.com
 *.aaajililoginlink.com
-aaajililoginph.com
-*.aaajililoginph.com
 aaajililoginreg.com
 *.aaajililoginreg.com
 aaajililoginvip.com
@@ -279423,8 +279335,6 @@ aaajililotto.com
 *.aaajililotto.com
 aaajilimaya.com
 *.aaajilimaya.com
-aaajilime.com
-*.aaajilime.com
 aaajilinet.com
 *.aaajilinet.com
 aaajilinet.net
@@ -281839,6 +281749,8 @@ acengfs.life
 *.acengfs.life
 acengtoto.net
 *.acengtoto.net
+acenin.xyz
+*.acenin.xyz
 acenxry.life
 *.acenxry.life
 aceocus.com
@@ -283677,8 +283589,6 @@ adresi-holiganbet.icu
 *.adresi-holiganbet.icu
 adresi-jojobet.com
 *.adresi-jojobet.com
-adresi-jojobetgiris.com
-*.adresi-jojobetgiris.com
 adresim-jojobet.com
 *.adresim-jojobet.com
 adresimajbet.icu
@@ -289551,8 +289461,6 @@ alampriangan.com
 *.alampriangan.com
 alamsawit188.com
 *.alamsawit188.com
-alan03slots.com
-*.alan03slots.com
 alanbase.com
 *.alanbase.com
 alandin88.com
@@ -289563,8 +289471,6 @@ alanfriedmanmd.com
 *.alanfriedmanmd.com
 alano-3slots.xyz
 *.alano-3slots.xyz
-alano3slots.app
-*.alano3slots.app
 alano666.com
 *.alano666.com
 alanobet-mx.com
@@ -289579,8 +289485,6 @@ alanoslots.casino
 *.alanoslots.casino
 alanoslots.net
 *.alanoslots.net
-alanosslots.com
-*.alanosslots.com
 alanticcitycasino.com
 *.alanticcitycasino.com
 alanyaescort.site
@@ -292423,6 +292327,8 @@ allincasino-it.com
 *.allincasino-it.com
 allindianewssite.com
 *.allindianewssite.com
+allinlot.xyz
+*.allinlot.xyz
 allinncasino.app
 *.allinncasino.app
 allinnumbertwo.xyz
@@ -292837,6 +292743,8 @@ allslots.vu
 *.allslots.vu
 allslots.xyz
 *.allslots.xyz
+allslots168.com
+*.allslots168.com
 allslots5.com
 *.allslots5.com
 allslots555.xyz
@@ -295047,8 +294955,6 @@ am859.com
 *.am859.com
 am877.com
 *.am877.com
-am878.com
-*.am878.com
 am885.com
 *.am885.com
 am8899m.com
@@ -295385,8 +295291,6 @@ amazon303.net
 *.amazon303.net
 amazonbet-au.com
 *.amazonbet-au.com
-amazonbets.net
-*.amazonbets.net
 amazoncasino-ca.com
 *.amazoncasino-ca.com
 amazoncasino-canada.bet
@@ -299811,6 +299715,8 @@ antimo69.org
 *.antimo69.org
 anting.site
 *.anting.site
+antipipe.xyz
+*.antipipe.xyz
 antiribet-vip788.one
 *.antiribet-vip788.one
 antirungkad.click
@@ -302605,8 +302511,6 @@ apostabet-online.com
 *.apostabet-online.com
 apostabet.net
 *.apostabet.net
-apostabets.app
-*.apostabets.app
 apostabrasil.bet
 *.apostabrasil.bet
 apostad.com
@@ -308275,6 +308179,8 @@ asherclub-bet.com
 *.asherclub-bet.com
 asherclub-win.com
 *.asherclub-win.com
+asherfit.xyz
+*.asherfit.xyz
 ashevillehalfmarathon.com
 *.ashevillehalfmarathon.com
 ashford-beer-festival.co.uk
@@ -311937,8 +311843,6 @@ au-lolajackcasinos.com
 *.au-lolajackcasinos.com
 au-lott-win.site
 *.au-lott-win.site
-au-lott-winer.site
-*.au-lott-winer.site
 au-lucky-hills-casino.com
 *.au-lucky-hills-casino.com
 au-lucky-ones-casino.com
@@ -321233,8 +321137,6 @@ b29-betv.online
 *.b29-betv.online
 b29.bet
 *.b29.bet
-b29.casino
-*.b29.casino
 b29.media
 *.b29.media
 b29.pub
@@ -324501,8 +324403,6 @@ bahiscasino359.com
 *.bahiscasino359.com
 bahiscasino361.com
 *.bahiscasino361.com
-bahiscasino364.com
-*.bahiscasino364.com
 bahiscasino368.com
 *.bahiscasino368.com
 bahiscasino374.com
@@ -326079,6 +325979,8 @@ balloon-casino-game.net
 *.balloon-casino-game.net
 balloon-casino.com
 *.balloon-casino.com
+balloon-kazakhstan.casino
+*.balloon-kazakhstan.casino
 balloon-slot.com
 *.balloon-slot.com
 balloon777.com
@@ -326265,8 +326167,6 @@ baloo-casino-it.vip
 *.baloo-casino-it.vip
 baloo-casino-italy.top
 *.baloo-casino-italy.top
-baloo-casino-netherlands.nl
-*.baloo-casino-netherlands.nl
 baloo-casino-nl.com
 *.baloo-casino-nl.com
 baloo-casino-nl.sbs
@@ -327435,6 +327335,8 @@ banda-casino546.cyou
 *.banda-casino546.cyou
 banda-casino8010.buzz
 *.banda-casino8010.buzz
+banda-casino8013.buzz
+*.banda-casino8013.buzz
 banda-casino821.cyou
 *.banda-casino821.cyou
 banda-casinoruz.buzz
@@ -327611,6 +327513,8 @@ bandacasino239.buzz
 *.bandacasino239.buzz
 bandacasino24.fun
 *.bandacasino24.fun
+bandacasino25.site
+*.bandacasino25.site
 bandacasino30.mom
 *.bandacasino30.mom
 bandacasino365.top
@@ -329509,8 +329413,6 @@ bantenbazaar.com
 *.bantenbazaar.com
 bantencahaya.com
 *.bantencahaya.com
-bantencasino.nl
-*.bantencasino.nl
 banteng-merah.xyz
 *.banteng-merah.xyz
 banteng-slot.shop
@@ -331311,12 +331213,8 @@ batery-bet.club
 *.batery-bet.club
 batery-bet.download
 *.batery-bet.download
-batery-bet.info
-*.batery-bet.info
 batery-bet.ink
 *.batery-bet.ink
-batery-bet.pro
-*.batery-bet.pro
 batery-bet.xyz
 *.batery-bet.xyz
 batery-bet2027.com
@@ -343311,6 +343209,8 @@ best-payout-casinos.com
 *.best-payout-casinos.com
 best-payout-online-casino-australia-777.com
 *.best-payout-online-casino-australia-777.com
+best-payout-online-casino-australia.com
+*.best-payout-online-casino-australia.com
 best-payout-online-casino.com
 *.best-payout-online-casino.com
 best-payout-online-casino.top
@@ -351987,8 +351887,6 @@ bet02365.com
 *.bet02365.com
 bet03-top.com
 *.bet03-top.com
-bet03.bet
-*.bet03.bet
 bet03000.com
 *.bet03000.com
 bet0365.com
@@ -352397,8 +352295,6 @@ bet213slotsgames.com
 *.bet213slotsgames.com
 bet21casino.co
 *.bet21casino.co
-bet21casino.com
-*.bet21casino.com
 bet22-baji.com
 *.bet22-baji.com
 bet22-casino.com
@@ -352455,8 +352351,6 @@ bet2292slots.com
 *.bet2292slots.com
 bet22casino.info
 *.bet22casino.info
-bet22casino.net
-*.bet22casino.net
 bet23-onlinebr.com
 *.bet23-onlinebr.com
 bet233.casino
@@ -357593,8 +357487,6 @@ betandreas.io
 *.betandreas.io
 betandreas3.com
 *.betandreas3.com
-betandreasadres.com
-*.betandreasadres.com
 betandreasbd.com
 *.betandreasbd.com
 betandreascasino-azerbaijan.com
@@ -359823,8 +359715,6 @@ betbalinacasinoamp.com
 *.betbalinacasinoamp.com
 betball90-official.com
 *.betball90-official.com
-betballer.com
-*.betballer.com
 betbananas12.com
 *.betbananas12.com
 betbananas7.com
@@ -360551,8 +360441,6 @@ betboomacizle22.com
 *.betboomacizle22.com
 betboombet-cryptocasinodeposit.vip
 *.betboombet-cryptocasinodeposit.vip
-betboombets.com
-*.betboombets.com
 betboombono.com
 *.betboombono.com
 betboomcasino-mex.com
@@ -366523,8 +366411,6 @@ betin-win.app
 *.betin-win.app
 betin-win.net
 *.betin-win.net
-betin.poker
-*.betin.poker
 betin1.com
 *.betin1.com
 betin36.com
@@ -368647,6 +368533,10 @@ betlima500.com
 *.betlima500.com
 betlima502.com
 *.betlima502.com
+betlima503.com
+*.betlima503.com
+betlima504.com
+*.betlima504.com
 betlima505.com
 *.betlima505.com
 betlima508.com
@@ -369169,6 +369059,8 @@ betmarino700.com
 *.betmarino700.com
 betmarino701.com
 *.betmarino701.com
+betmarino702.com
+*.betmarino702.com
 betmarino705.com
 *.betmarino705.com
 betmarino706.com
@@ -371785,6 +371677,8 @@ betoffice755.com
 *.betoffice755.com
 betoffice756.com
 *.betoffice756.com
+betoffice759.com
+*.betoffice759.com
 betoffice762.com
 *.betoffice762.com
 betoffice764.com
@@ -378009,8 +377903,6 @@ bets-match-casino.com
 *.bets-match-casino.com
 bets-match-casinos.com
 *.bets-match-casinos.com
-bets-match-hu.com
-*.bets-match-hu.com
 bets-match-hungary.com
 *.bets-match-hungary.com
 bets-matches-casino.com
@@ -378921,8 +378813,6 @@ bets24-switzerland.ch
 *.bets24-switzerland.ch
 bets24-switzerland.com
 *.bets24-switzerland.com
-bets24.app
-*.bets24.app
 bets24.io
 *.bets24.io
 bets246.io
@@ -379017,8 +378907,6 @@ bets365bet.net
 *.bets365bet.net
 bets365bitcoincasinogames.win
 *.bets365bitcoincasinogames.win
-bets365br.app
-*.bets365br.app
 bets365brk.com
 *.bets365brk.com
 bets365brt.com
@@ -379795,8 +379683,6 @@ betsapi.xyz
 *.betsapi.xyz
 betsaposta.net
 *.betsaposta.net
-betsapostas.app
-*.betsapostas.app
 betsapt.xyz
 *.betsapt.xyz
 betsapu.com
@@ -381085,8 +380971,6 @@ betscoin.bet
 *.betscoin.bet
 betscoins.xyz
 *.betscoins.xyz
-betscom.app
-*.betscom.app
 betscommesse-calcio.com
 *.betscommesse-calcio.com
 betsconduit.xyz
@@ -381799,12 +381683,8 @@ betserver.xyz
 *.betserver.xyz
 betserz.com
 *.betserz.com
-betsesporte.app
-*.betsesporte.app
 betsesportes.net
 *.betsesportes.net
-betsesports.app
-*.betsesports.app
 betsestrela.net
 *.betsestrela.net
 betset.bet
@@ -382315,8 +382195,6 @@ betsikayetleri.org
 *.betsikayetleri.org
 betsiks.com
 *.betsiks.com
-betsilegais.com
-*.betsilegais.com
 betsilin-2026girislinki.icu
 *.betsilin-2026girislinki.icu
 betsilin-2026guncellink.icu
@@ -383523,8 +383401,6 @@ betsl2.xyz
 *.betsl2.xyz
 betslabcorps.us
 *.betslabcorps.us
-betslance.app
-*.betslance.app
 betslance.net
 *.betslance.net
 betsland.org
@@ -383537,6 +383413,8 @@ betslavy.xyz
 *.betslavy.xyz
 betsledger.com
 *.betsledger.com
+betsleep.xyz
+*.betsleep.xyz
 betsleeva.net
 *.betsleeva.net
 betsleo430.com
@@ -383617,8 +383495,6 @@ betsloco.net
 *.betsloco.net
 betslog.xyz
 *.betslog.xyz
-betslogin.app
-*.betslogin.app
 betslogo.xyz
 *.betslogo.xyz
 betslot-777.com
@@ -384683,8 +384559,6 @@ betsno.com.br
 *.betsno.com.br
 betsno.win
 *.betsno.win
-betsno.world
-*.betsno.world
 betsnoapp.com
 *.betsnoapp.com
 betsnochain.xyz
@@ -385041,6 +384915,8 @@ betsonn.net
 *.betsonn.net
 betsons.net
 *.betsons.net
+betsonus.com
+*.betsonus.com
 betsoo.club
 *.betsoo.club
 betsoo.one
@@ -385063,8 +384939,6 @@ betsordinals.xyz
 *.betsordinals.xyz
 betsoren.com
 *.betsoren.com
-betsorte.app
-*.betsorte.app
 betsorte.top
 *.betsorte.top
 betsorted.com
@@ -386063,8 +385937,6 @@ betssononlinechile.com
 *.betssononlinechile.com
 betssonopiniones.info
 *.betssonopiniones.info
-betssonpaga.com
-*.betssonpaga.com
 betssonpbaappdescargar.com
 *.betssonpbaappdescargar.com
 betssonperu.bet
@@ -386141,8 +386013,6 @@ betssportes.top
 *.betssportes.top
 betssporting.net
 *.betssporting.net
-betssports.app
-*.betssports.app
 betssportx.website
 *.betssportx.website
 betsss.asia
@@ -386327,8 +386197,6 @@ betstar247.com
 *.betstar247.com
 betstar360.com
 *.betstar360.com
-betstar365.app
-*.betstar365.app
 betstar365.com
 *.betstar365.com
 betstar676.com
@@ -386499,8 +386367,6 @@ betston.xyz
 *.betston.xyz
 betstools.com
 *.betstools.com
-betstop.app
-*.betstop.app
 betstorages.xyz
 *.betstorages.xyz
 betstore-email.com
@@ -386961,8 +386827,6 @@ betsuperapp.xyz
 *.betsuperapp.xyz
 betsuperbaji.com
 *.betsuperbaji.com
-betsuperbet.app
-*.betsuperbet.app
 betsuperbot.com
 *.betsuperbot.com
 betsuperbr.org
@@ -398497,8 +398361,6 @@ bigfafa.com
 *.bigfafa.com
 bigfatstick.com
 *.bigfatstick.com
-bigfish-casino.com
-*.bigfish-casino.com
 bigfish-casino.com.pl
 *.bigfish-casino.com.pl
 bigfish-casino.online
@@ -398939,8 +398801,6 @@ bigo234.cloud
 *.bigo234.cloud
 bigo234c.top
 *.bigo234c.top
-bigo234us.lol
-*.bigo234us.lol
 bigo234us.pics
 *.bigo234us.pics
 bigo4ddealer.online
@@ -400573,8 +400433,6 @@ bingobet-br.com
 *.bingobet-br.com
 bingobet.com
 *.bingobet.com
-bingobets.app
-*.bingobets.app
 bingobets.com
 *.bingobets.com
 bingobilly.com
@@ -404587,8 +404445,6 @@ biwei297.com
 *.biwei297.com
 biwei299.com
 *.biwei299.com
-biwei3.com
-*.biwei3.com
 biwei312.com
 *.biwei312.com
 biwei313.com
@@ -410503,8 +410359,6 @@ bkbet9000.com
 *.bkbet9000.com
 bkbets.net
 *.bkbets.net
-bkbetsite.com
-*.bkbetsite.com
 bkbetsorte.com
 *.bkbetsorte.com
 bkbnk.com
@@ -411351,8 +411205,6 @@ blackjackapi.xyz
 *.blackjackapi.xyz
 blackjackapply.xyz
 *.blackjackapply.xyz
-blackjackapps.net
-*.blackjackapps.net
 blackjackar.fun
 *.blackjackar.fun
 blackjackarcade.com
@@ -411873,18 +411725,10 @@ blackjackmain.xyz
 *.blackjackmain.xyz
 blackjackmap.xyz
 *.blackjackmap.xyz
-blackjackmarinellc.com
-*.blackjackmarinellc.com
 blackjackmarinellc.info
 *.blackjackmarinellc.info
-blackjackmarinellc.me
-*.blackjackmarinellc.me
 blackjackmarinellc.net
 *.blackjackmarinellc.net
-blackjackmarinellc.online
-*.blackjackmarinellc.online
-blackjackmarinellc.store
-*.blackjackmarinellc.store
 blackjackmasterypro.com
 *.blackjackmasterypro.com
 blackjackmev.xyz
@@ -412629,8 +412473,6 @@ blazebetcasino.mx
 *.blazebetcasino.mx
 blazebetcryptocasinogames.tech
 *.blazebetcryptocasinogames.tech
-blazebets.app
-*.blazebets.app
 blazebets.org
 *.blazebets.org
 blazebets.site
@@ -413703,8 +413545,6 @@ bloxybet.casino
 *.bloxybet.casino
 bloxybets.win
 *.bloxybets.win
-blpk-uu.ru
-*.blpk-uu.ru
 blpy-casino.buzz
 *.blpy-casino.buzz
 blr777.com
@@ -414059,6 +413899,8 @@ bmbet.co.com
 *.bmbet.co.com
 bmbet93.com
 *.bmbet93.com
+bmbm888.com
+*.bmbm888.com
 bmcasino.bet
 *.bmcasino.bet
 bmecasino.xyz
@@ -414693,8 +414535,6 @@ boabet-883-eu.com
 *.boabet-883-eu.com
 boabet-89.com
 *.boabet-89.com
-boabet-892-eu.com
-*.boabet-892-eu.com
 boabet-894-eu.com
 *.boabet-894-eu.com
 boabet-895-eu.com
@@ -417051,8 +416891,6 @@ bombeirosbet.com
 *.bombeirosbet.com
 bombertoto.com
 *.bombertoto.com
-bombets.net
-*.bombets.net
 bombpot.poker
 *.bombpot.poker
 bombslot42-app.com
@@ -424599,8 +424437,6 @@ br8casinoapp.com
 *.br8casinoapp.com
 br8pah4ba.com
 *.br8pah4ba.com
-br8slots.com
-*.br8slots.com
 br911slotsapp.com
 *.br911slotsapp.com
 br967.com
@@ -424683,8 +424519,6 @@ brabetpoker.com
 *.brabetpoker.com
 brabetslot.net
 *.brabetslot.net
-brabetslots.com
-*.brabetslots.com
 brabetsorte.com
 *.brabetsorte.com
 brabetwins.com
@@ -425275,8 +425109,6 @@ brasil777bet.com
 *.brasil777bet.com
 brasil777casino.net
 *.brasil777casino.net
-brasilbets.app
-*.brasilbets.app
 brasilbets365.net
 *.brasilbets365.net
 brasilbets777.sbs
@@ -425485,8 +425317,6 @@ bravobet77gan.xyz
 *.bravobet77gan.xyz
 bravobetcasino.com
 *.bravobetcasino.com
-bravobets.app
-*.bravobets.app
 bravobets.io
 *.bravobets.io
 bravocasino.online
@@ -427505,8 +427335,6 @@ brslotgames.com
 *.brslotgames.com
 brslotgames2.com
 *.brslotgames2.com
-brslots.app
-*.brslots.app
 brslots.casino
 *.brslots.casino
 brslots.net
@@ -428049,8 +427877,6 @@ bryanmorelpr.co.uk
 *.bryanmorelpr.co.uk
 bryantstreetfamilymed.com
 *.bryantstreetfamilymed.com
-brzuy.com
-*.brzuy.com
 brzwincasino.com
 *.brzwincasino.com
 bs-bet55.live
@@ -428605,8 +428431,6 @@ btbet.casino
 *.btbet.casino
 btbet.poker
 *.btbet.poker
-btbets.app
-*.btbets.app
 btbetsorte.com
 *.btbetsorte.com
 btbtbet.com
@@ -432591,8 +432415,6 @@ buzzingwin.casino
 *.buzzingwin.casino
 buzzluck.com
 *.buzzluck.com
-buzzluckcasino.net
-*.buzzluckcasino.net
 buzzpoker.com
 *.buzzpoker.com
 buzzpoker.site
@@ -434009,8 +433831,6 @@ by88club.win
 *.by88club.win
 by892.com
 *.by892.com
-by983.com
-*.by983.com
 by99.vip
 *.by99.vip
 byab45.com
@@ -434785,8 +434605,6 @@ c54game.casino
 *.c54game.casino
 c54games.casino
 *.c54games.casino
-c55.casino
-*.c55.casino
 c55cp.com
 *.c55cp.com
 c5603.net
@@ -437493,8 +437311,6 @@ caixa-win.life
 *.caixa-win.life
 caixa777.bet
 *.caixa777.bet
-caixabets.com
-*.caixabets.com
 caixapg.vip
 *.caixapg.vip
 cajle.info
@@ -438225,8 +438041,6 @@ campobetop-mx.com
 *.campobetop-mx.com
 campobets-se.com
 *.campobets-se.com
-campobets.app
-*.campobets.app
 campobetse1.se
 *.campobetse1.se
 campobetsport.com
@@ -438323,8 +438137,6 @@ canada-online-casinos.com
 *.canada-online-casinos.com
 canada-online-live-casino.com
 *.canada-online-live-casino.com
-canada-rainbet.com
-*.canada-rainbet.com
 canada-slot.online
 *.canada-slot.online
 canada-slot.top
@@ -438363,8 +438175,6 @@ canada-slots-app.sbs
 *.canada-slots-app.sbs
 canada-slots-app.shop
 *.canada-slots-app.shop
-canada-slots-app.site
-*.canada-slots-app.site
 canada-slots-app.skin
 *.canada-slots-app.skin
 canada-slots-game.website
@@ -440007,8 +439817,6 @@ capital-winecom.com
 *.capital-winecom.com
 capital.casino
 *.capital.casino
-capitalbets.app
-*.capitalbets.app
 capitalbets.net
 *.capitalbets.net
 capitalblackjack.xyz
@@ -456699,8 +456507,6 @@ casino-fast-pay.lol
 *.casino-fast-pay.lol
 casino-fast-pay.online
 *.casino-fast-pay.online
-casino-fast-pay.xyz
-*.casino-fast-pay.xyz
 casino-fast-slots2.com
 *.casino-fast-slots2.com
 casino-fast-win.click
@@ -458955,8 +458761,6 @@ casino-ice.pl
 *.casino-ice.pl
 casino-ice.uk
 *.casino-ice.uk
-casino-ice.website
-*.casino-ice.website
 casino-icebet.net
 *.casino-icebet.net
 casino-icecasino.nl
@@ -468693,8 +468497,6 @@ casino-rtp.co.uk
 *.casino-rtp.co.uk
 casino-rtw.casa
 *.casino-rtw.casa
-casino-ru.life
-*.casino-ru.life
 casino-ru.net
 *.casino-ru.net
 casino-ru.top
@@ -474883,8 +474685,6 @@ casino-x-jaf.fun
 *.casino-x-jaf.fun
 casino-x-jcc.buzz
 *.casino-x-jcc.buzz
-casino-x-jcp.top
-*.casino-x-jcp.top
 casino-x-joker.ru
 *.casino-x-joker.ru
 casino-x-jp.com
@@ -474929,8 +474729,6 @@ casino-x-megawin.ru
 *.casino-x-megawin.ru
 casino-x-mgo.top
 *.casino-x-mgo.top
-casino-x-mgq.top
-*.casino-x-mgq.top
 casino-x-mirror.me
 *.casino-x-mirror.me
 casino-x-mnme.top
@@ -510293,6 +510091,8 @@ casinoavantgarde.org
 *.casinoavantgarde.org
 casinoavantgarde.sk
 *.casinoavantgarde.sk
+casinoavatar.xyz
+*.casinoavatar.xyz
 casinoavatars.xyz
 *.casinoavatars.xyz
 casinoaveccrypto.com
@@ -510319,6 +510119,8 @@ casinoavocado.msk.su
 *.casinoavocado.msk.su
 casinoavr9.buzz
 *.casinoavr9.buzz
+casinoavs.xyz
+*.casinoavs.xyz
 casinoaward.net
 *.casinoaward.net
 casinoawards.online
@@ -515737,6 +515539,8 @@ casinocrawlers.com
 *.casinocrawlers.com
 casinocraze.xyz
 *.casinocraze.xyz
+casinocrazedaily.xyz
+*.casinocrazedaily.xyz
 casinocrazeplay.com
 *.casinocrazeplay.com
 casinocrazeplay.org
@@ -518419,8 +518223,6 @@ casinoeruderofus-online.dk
 *.casinoeruderofus-online.dk
 casinoerur.top
 *.casinoerur.top
-casinoes.co
-*.casinoes.co
 casinoesc.buzz
 *.casinoesc.buzz
 casinoesc.net
@@ -519313,6 +519115,8 @@ casinofast3229.cam
 *.casinofast3229.cam
 casinofast55.click
 *.casinofast55.click
+casinofastaktif.com
+*.casinofastaktif.com
 casinofastbet.com
 *.casinofastbet.com
 casinofastbilgi.xyz
@@ -523917,6 +523721,8 @@ casinoiso.com
 *.casinoiso.com
 casinoisrael.org
 *.casinoisrael.org
+casinoissue.xyz
+*.casinoissue.xyz
 casinoist-au.com
 *.casinoist-au.com
 casinoist-fi.com
@@ -525975,8 +525781,6 @@ casinokva.buzz
 *.casinokva.buzz
 casinokvf.buzz
 *.casinokvf.buzz
-casinokvik.sbs
-*.casinokvik.sbs
 casinokvr.buzz
 *.casinokvr.buzz
 casinokw999.com
@@ -526607,6 +526411,8 @@ casinoledger.live
 *.casinoledger.live
 casinoledger.site
 *.casinoledger.site
+casinoledger.xyz
+*.casinoledger.xyz
 casinoledgerpro.com
 *.casinoledgerpro.com
 casinoleebet-leebet.top
@@ -527579,6 +527385,8 @@ casinolo-be.com
 *.casinolo-be.com
 casinolo-ca.com
 *.casinolo-ca.com
+casinolo-casino.com
+*.casinolo-casino.com
 casinolo-casino.org
 *.casinolo-casino.org
 casinolo-fi.vip
@@ -528229,6 +528037,8 @@ casinoluna777.net
 *.casinoluna777.net
 casinolunadk.com
 *.casinolunadk.com
+casinolunch.xyz
+*.casinolunch.xyz
 casinolunubet-fr.com
 *.casinolunubet-fr.com
 casinolunubet.ch
@@ -531079,6 +530889,10 @@ casinomilyon307.com
 *.casinomilyon307.com
 casinomilyon309.com
 *.casinomilyon309.com
+casinomilyon311.com
+*.casinomilyon311.com
+casinomilyon312.com
+*.casinomilyon312.com
 casinomilyon313.com
 *.casinomilyon313.com
 casinomilyon314.com
@@ -539669,6 +539483,8 @@ casinorobocat-ca.com
 *.casinorobocat-ca.com
 casinorobocat.sk
 *.casinorobocat.sk
+casinorobot.xyz
+*.casinorobot.xyz
 casinorobotaxi.xyz
 *.casinorobotaxi.xyz
 casinorobotics.xyz
@@ -547145,6 +546961,8 @@ casinoslot716.com
 *.casinoslot716.com
 casinoslot718.com
 *.casinoslot718.com
+casinoslot72.com
+*.casinoslot72.com
 casinoslot722.com
 *.casinoslot722.com
 casinoslot729.com
@@ -550299,8 +550117,6 @@ casinostudio.blog
 *.casinostudio.blog
 casinostudio.xyz
 *.casinostudio.xyz
-casinostudy.org
-*.casinostudy.org
 casinostuen-denmark.com
 *.casinostuen-denmark.com
 casinostuen-online.com
@@ -557387,6 +557203,8 @@ casinowon685.com
 *.casinowon685.com
 casinowon686.com
 *.casinowon686.com
+casinowon692.com
+*.casinowon692.com
 casinowon696.com
 *.casinowon696.com
 casinowon697.com
@@ -557605,6 +557423,8 @@ casinowr-velora.buzz
 *.casinowr-velora.buzz
 casinowra.buzz
 *.casinowra.buzz
+casinowrite.xyz
+*.casinowrite.xyz
 casinowriter.xyz
 *.casinowriter.xyz
 casinowriting.xyz
@@ -573037,8 +572857,6 @@ cdc-ublida1.com
 *.cdc-ublida1.com
 cdc-werbetechnik.de
 *.cdc-werbetechnik.de
-cdcaid247.com
-*.cdcaid247.com
 cddworld.com
 *.cddworld.com
 cdesco.org
@@ -578593,6 +578411,8 @@ cici4d.top
 *.cici4d.top
 cicibets.biz
 *.cicibets.biz
+cicifair.xyz
+*.cicifair.xyz
 cicifi.xyz
 *.cicifi.xyz
 ciciinc.xyz
@@ -578601,6 +578421,8 @@ cicilady.xyz
 *.cicilady.xyz
 cicipoker.me
 *.cicipoker.me
+cicipop.xyz
+*.cicipop.xyz
 cicitkangenwin.xyz
 *.cicitkangenwin.xyz
 cicitzeus.site
@@ -579045,6 +578867,8 @@ circlebet.com
 *.circlebet.com
 circlecasino-tools.com
 *.circlecasino-tools.com
+circleli.xyz
+*.circleli.xyz
 circolo-oro-slots.click
 *.circolo-oro-slots.click
 circuit-twingz.com
@@ -588565,8 +588389,6 @@ coushattacasinoresort.com
 *.coushattacasinoresort.com
 coushattaresortcasino.com
 *.coushattaresortcasino.com
-couture-window.com
-*.couture-window.com
 couveur-villeneuve-loubet.fr
 *.couveur-villeneuve-loubet.fr
 couvibe-youbetterwork.click
@@ -594649,8 +594471,6 @@ cryptocasinopaymentbetoffice.icu
 *.cryptocasinopaymentbetoffice.icu
 cryptocasinopaymentbetoubet.club
 *.cryptocasinopaymentbetoubet.club
-cryptocasinopaymentjojobet.app
-*.cryptocasinopaymentjojobet.app
 cryptocasinopaymentlottobet.win
 *.cryptocasinopaymentlottobet.win
 cryptocasinopaymentmethods-5hbet.com
@@ -595907,6 +595727,8 @@ csgospeed.com
 *.csgospeed.com
 csgost.run
 *.csgost.run
+csgoufabetbonus.com
+*.csgoufabetbonus.com
 csgowealth.com
 *.csgowealth.com
 csgowheel.com
@@ -596253,8 +596075,6 @@ cuan98.xyz
 *.cuan98.xyz
 cuan99.website
 *.cuan99.website
-cuanabesar.xyz
-*.cuanabesar.xyz
 cuanasg55.com
 *.cuanasg55.com
 cuanasg55.net
@@ -598085,8 +597905,6 @@ czslots.shop
 *.czslots.shop
 czslotsgroup.com
 *.czslotsgroup.com
-czus100.com
-*.czus100.com
 czwin-lot.website
 *.czwin-lot.website
 czwinwin.com
@@ -603129,8 +602947,6 @@ dartwinner.casino
 *.dartwinner.casino
 dartwinner.poker
 *.dartwinner.poker
-dartwinnercasino-ar.com
-*.dartwinnercasino-ar.com
 dartwinnercasino-cz.net
 *.dartwinnercasino-cz.net
 dartwinnercasino1.com
@@ -612701,6 +612517,8 @@ dexplorerbets.xyz
 *.dexplorerbets.xyz
 dexsport-bet.com
 *.dexsport-bet.com
+dexsport-casino.com
+*.dexsport-casino.com
 dexsport-casino.net
 *.dexsport-casino.net
 dexsport.casino
@@ -612825,8 +612643,6 @@ df882.com
 *.df882.com
 df8828.com
 *.df8828.com
-df888.net
-*.df888.net
 df88club.com
 *.df88club.com
 df90.bet
@@ -617461,8 +617277,6 @@ diyaslots.com
 *.diyaslots.com
 diysncraft.com
 *.diysncraft.com
-dizicasino.com
-*.dizicasino.com
 dizimov.net
 *.dizimov.net
 dizzywin.com
@@ -617563,6 +617377,8 @@ djarum88v.com
 *.djarum88v.com
 djarum88v.xyz
 *.djarum88v.xyz
+djarum88x.com
+*.djarum88x.com
 djarum88xx.com
 *.djarum88xx.com
 djarumbet.biz
@@ -619445,8 +619261,6 @@ dollycasino1.net
 *.dollycasino1.net
 dollycasino100.com
 *.dollycasino100.com
-dollycasino102.com
-*.dollycasino102.com
 dollycasino1399.com
 *.dollycasino1399.com
 dollycasino2.com
@@ -628681,8 +628495,6 @@ dvn9.com
 *.dvn9.com
 dvslots.bet
 *.dvslots.bet
-dvslotsapk.com
-*.dvslotsapk.com
 dvslvkl55.com
 *.dvslvkl55.com
 dvtoto5.com
@@ -629295,8 +629107,6 @@ dz39w.casino
 *.dz39w.casino
 dz5000.com
 *.dz5000.com
-dz51234.com
-*.dz51234.com
 dz551.com
 *.dz551.com
 dz5666.com
@@ -630259,8 +630069,6 @@ eac0312.com
 *.eac0312.com
 eac0314.com
 *.eac0314.com
-eac0396.com
-*.eac0396.com
 eac0512.com
 *.eac0512.com
 eac0514.com
@@ -631561,6 +631369,8 @@ edgecard.poker
 *.edgecard.poker
 edgeen.xyz
 *.edgeen.xyz
+edgeivy.xyz
+*.edgeivy.xyz
 edgeless.io
 *.edgeless.io
 edgenie.co.uk
@@ -632149,6 +631959,8 @@ eeoo-bet.com
 *.eeoo-bet.com
 eeppnavi.com
 *.eeppnavi.com
+eeslots777.com
+*.eeslots777.com
 eestec.org
 *.eestec.org
 eestiloto.ee
@@ -632167,10 +631979,6 @@ eeuroslots-online.click
 *.eeuroslots-online.click
 eev789bet-th.space
 *.eev789bet-th.space
-eew-heewreewinger.cfd
-*.eew-heewreewinger.cfd
-eew-winsome.cfd
-*.eew-winsome.cfd
 ef-bet-casino.com
 *.ef-bet-casino.com
 ef-bet.com
@@ -641361,6 +641169,8 @@ enjoybets.top
 *.enjoybets.top
 enjoycasino-chile.com
 *.enjoycasino-chile.com
+enjoycasino.xyz
+*.enjoycasino.xyz
 enjoyjerusalem.com
 *.enjoyjerusalem.com
 enjoypoker.co.uk
@@ -642059,8 +641869,6 @@ epoxysystemsinternational.com
 *.epoxysystemsinternational.com
 epq.casino
 *.epq.casino
-epraizer.com
-*.epraizer.com
 eps-casino-online.com
 *.eps-casino-online.com
 eps-casino.com
@@ -643091,8 +642899,6 @@ esport88.net
 *.esport88.net
 esport88.vip
 *.esport88.vip
-esportbets.app
-*.esportbets.app
 esportbetting.net
 *.esportbetting.net
 esportdopix.com
@@ -650581,6 +650387,8 @@ f8bet365.net
 *.f8bet365.net
 f8bet38.com
 *.f8bet38.com
+f8bet4.cc
+*.f8bet4.cc
 f8bet4.com
 *.f8bet4.com
 f8bet5.com
@@ -650991,8 +650799,6 @@ fa777gcashcasino.com
 *.fa777gcashcasino.com
 fa7f.xyz
 *.fa7f.xyz
-fa8.casino
-*.fa8.casino
 fa88-casino.com
 *.fa88-casino.com
 fa88.cfd
@@ -660675,6 +660481,8 @@ find1xbet.com
 *.find1xbet.com
 findaftar.com
 *.findaftar.com
+findcasino.xyz
+*.findcasino.xyz
 findcasinos.site
 *.findcasinos.site
 finderslotssco.co
@@ -661173,8 +660981,6 @@ firesevens.com
 *.firesevens.com
 fireslots-online.casino
 *.fireslots-online.casino
-fireslots.app
-*.fireslots.app
 fireslots.bet
 *.fireslots.bet
 fireslots.casino
@@ -661355,8 +661161,6 @@ firstwins-168.com
 *.firstwins-168.com
 firstwinz168-th.online
 *.firstwinz168-th.online
-firulabets.app
-*.firulabets.app
 firulabets.site
 *.firulabets.site
 fischer-beteiligungen.de
@@ -661829,8 +661633,6 @@ fixbet-guncel-giris.cam
 *.fixbet-guncel-giris.cam
 fixbet-guncel.pro
 *.fixbet-guncel.pro
-fixbet-gunceladres.icu
-*.fixbet-gunceladres.icu
 fixbet-gunceltrgiris.com
 *.fixbet-gunceltrgiris.com
 fixbet-hizligiris.vip
@@ -661919,6 +661721,8 @@ fixislote.xyz
 *.fixislote.xyz
 fixislots.org
 *.fixislots.org
+fixkeep.xyz
+*.fixkeep.xyz
 fixmypokerleaks.com
 *.fixmypokerleaks.com
 fixpunt.nl
@@ -662783,10 +662587,6 @@ flagmancasino-sas3.top
 *.flagmancasino-sas3.top
 flagmancasino-sev3.top
 *.flagmancasino-sev3.top
-flagmancasino-shapka1.top
-*.flagmancasino-shapka1.top
-flagmancasino-shapka2.top
-*.flagmancasino-shapka2.top
 flagmancasino-shapka3.top
 *.flagmancasino-shapka3.top
 flagmancasino-skk2.top
@@ -664933,8 +664733,6 @@ footballcasinosteppe2.top
 *.footballcasinosteppe2.top
 footballclub.bet
 *.footballclub.bet
-footballfixed.bet
-*.footballfixed.bet
 footballfreebets.co.uk
 *.footballfreebets.co.uk
 footballgroundguide.com
@@ -669633,6 +669431,8 @@ freewallpaperspot.com
 *.freewallpaperspot.com
 freewallsource.com
 *.freewallsource.com
+freewarebb.com
+*.freewarebb.com
 freewing-ride.com
 *.freewing-ride.com
 freewing-store.com
@@ -671289,8 +671089,6 @@ frozenrichslots.com
 *.frozenrichslots.com
 frozenyo.com
 *.frozenyo.com
-frq.game4stxo.com
-*.frq.game4stxo.com
 frshbet.com
 *.frshbet.com
 frspinangacasino.com
@@ -672315,6 +672113,8 @@ fuegocasinoboni.com
 *.fuegocasinoboni.com
 fuegocasinobonus.com
 *.fuegocasinobonus.com
+fuegocasinoonline.com
+*.fuegocasinoonline.com
 fuel-to-wing.com
 *.fuel-to-wing.com
 fueltaxsystem.com
@@ -676023,8 +675823,6 @@ fxfxbetslots.com
 *.fxfxbetslots.com
 fxfxbitcoincasinowithdrawal.lat
 *.fxfxbitcoincasinowithdrawal.lat
-fxfxslots.com
-*.fxfxslots.com
 fxglobaltransfer.mobi
 *.fxglobaltransfer.mobi
 fxgrxomr48.com
@@ -676819,8 +676617,6 @@ g62.com
 *.g62.com
 g62314.com
 *.g62314.com
-g63.casino
-*.g63.casino
 g637.casino
 *.g637.casino
 g63ayrve.com
@@ -678215,6 +678011,8 @@ galabet1o61.com
 *.galabet1o61.com
 galabet388y.site
 *.galabet388y.site
+galabet781.com
+*.galabet781.com
 galabet783.com
 *.galabet783.com
 galabet784.com
@@ -678711,8 +678509,6 @@ galerabetcasino-br.com
 *.galerabetcasino-br.com
 galerabetcryptocasinolist.vip
 *.galerabetcryptocasinolist.vip
-galerabets.app
-*.galerabets.app
 galerieolivierrobert.com
 *.galerieolivierrobert.com
 galinngrund.org
@@ -683363,8 +683159,6 @@ gamingbetai.xyz
 *.gamingbetai.xyz
 gamingbetapp.xyz
 *.gamingbetapp.xyz
-gamingbets.app
-*.gamingbets.app
 gamingbets.com
 *.gamingbets.com
 gamingbets.net
@@ -683977,8 +683771,6 @@ ganhos-viseu.casino
 *.ganhos-viseu.casino
 ganhos-win.life
 *.ganhos-win.life
-ganhosslots.com
-*.ganhosslots.com
 ganhou.bet
 *.ganhou.bet
 ganhoubet.casino
@@ -685783,8 +685575,6 @@ gbazi.casino
 *.gbazi.casino
 gbbet.casino
 *.gbbet.casino
-gbbets.net
-*.gbbets.net
 gbcasinohu.com
 *.gbcasinohu.com
 gbcasinoiq.com
@@ -685885,10 +685675,6 @@ gbetslogin.app
 *.gbetslogin.app
 gbetslogin.bet
 *.gbetslogin.bet
-gbetsports.com
-*.gbetsports.com
-gbetssports.com
-*.gbetssports.com
 gbetsvegas.com
 *.gbetsvegas.com
 gbett1.net
@@ -692455,8 +692241,6 @@ gg8i.casino
 *.gg8i.casino
 gg9.bet
 *.gg9.bet
-gg9.casino
-*.gg9.casino
 gg9762.com
 *.gg9762.com
 gg98.casino
@@ -694051,8 +693835,6 @@ gigabet247-br.com
 *.gigabet247-br.com
 gigabetcasinobr.com
 *.gigabetcasinobr.com
-gigabets.app
-*.gigabets.app
 gigabloxslots.com
 *.gigabloxslots.com
 gigacasino.xyz
@@ -697355,8 +697137,6 @@ gmc06.com
 *.gmc06.com
 gmcasino8.com
 *.gmcasino8.com
-gmcslots.com
-*.gmcslots.com
 gmeb-casino.buzz
 *.gmeb-casino.buzz
 gmegawin288-linkgame.cloud
@@ -698245,8 +698025,6 @@ go88ag.casino
 *.go88ag.casino
 go88apk.app
 *.go88apk.app
-go88b.casino
-*.go88b.casino
 go88b.com
 *.go88b.com
 go88bet.icu
@@ -701797,8 +701575,6 @@ goldbets.games
 *.goldbets.games
 goldbets.help
 *.goldbets.help
-goldbets.live
-*.goldbets.live
 goldbets.nl
 *.goldbets.nl
 goldbets.one
@@ -711437,8 +711213,6 @@ grandpashabet9941.com
 *.grandpashabet9941.com
 grandpashabet9951.com
 *.grandpashabet9951.com
-grandpashabet9958.com
-*.grandpashabet9958.com
 grandpashabet9960.com
 *.grandpashabet9960.com
 grandpashabet9961.com
@@ -718991,8 +718765,6 @@ h2betcasino.vip
 *.h2betcasino.vip
 h2bets-brasil.com
 *.h2bets-brasil.com
-h2betsaque.com
-*.h2betsaque.com
 h2betsbr.com
 *.h2betsbr.com
 h2bt.com
@@ -721037,6 +720809,8 @@ hantulink.top
 *.hantulink.top
 hantuslots.com
 *.hantuslots.com
+hantuslotwow.com
+*.hantuslotwow.com
 hantutogel.vip
 *.hantutogel.vip
 hanubonusslots.com
@@ -721047,6 +720821,8 @@ hanya-jco69.com
 *.hanya-jco69.com
 hanya-pisangbet.site
 *.hanya-pisangbet.site
+hanyakapal.net
+*.hanyakapal.net
 hanyamabosway.com
 *.hanyamabosway.com
 hanyamio.net
@@ -721735,6 +721511,8 @@ happyxbets.top
 *.happyxbets.top
 hapustahl.net
 *.hapustahl.net
+hapymagic.site
+*.hapymagic.site
 har1har1jp.xyz
 *.har1har1jp.xyz
 haraka-bet.com
@@ -725295,8 +725073,6 @@ helpbonzaspins.com
 *.helpbonzaspins.com
 helpercasino.com
 *.helpercasino.com
-helpfindmychild.net
-*.helpfindmychild.net
 helpgoldenpokies.com
 *.helpgoldenpokies.com
 helpgwcasino.com
@@ -726563,6 +726339,8 @@ hg0476.com
 *.hg0476.com
 hg0514.com
 *.hg0514.com
+hg0538.com
+*.hg0538.com
 hg05566.com
 *.hg05566.com
 hg059.shop
@@ -734253,8 +734031,6 @@ holiganbet-plus-guncel.icu
 *.holiganbet-plus-guncel.icu
 holiganbet-portugal.com
 *.holiganbet-portugal.com
-holiganbet-portugal.net
-*.holiganbet-portugal.net
 holiganbet-power.icu
 *.holiganbet-power.icu
 holiganbet-progiris.com
@@ -736543,6 +736319,8 @@ hoppg.com
 *.hoppg.com
 hoppg.me
 *.hoppg.me
+hopray.xyz
+*.hopray.xyz
 hopufoa6.site
 *.hopufoa6.site
 hoqbet-bos.com
@@ -739381,8 +739159,6 @@ hubetcasinolink.com
 *.hubetcasinolink.com
 hubetcon.casino
 *.hubetcon.casino
-hubetmatchcasino.com
-*.hubetmatchcasino.com
 hubets.com.br
 *.hubets.com.br
 hubets.tech
@@ -743525,8 +743301,6 @@ i2bet-vip.com
 *.i2bet-vip.com
 i2betcasino.net
 *.i2betcasino.net
-i2bets.app
-*.i2bets.app
 i2bets.org
 *.i2bets.org
 i2betsertao.com
@@ -747237,6 +747011,8 @@ iconic-wines.com
 *.iconic-wines.com
 iconic-wines.sk
 *.iconic-wines.sk
+iconicin.xyz
+*.iconicin.xyz
 iconslot88.org
 *.iconslot88.org
 iconufabet.com
@@ -750001,8 +749777,6 @@ igraslots793.garden
 *.igraslots793.garden
 igraslots794.garden
 *.igraslots794.garden
-igraslots796.lol
-*.igraslots796.lol
 igraslots799.buzz
 *.igraslots799.buzz
 igraslots803.garden
@@ -752481,6 +752255,8 @@ imajbet1560.com
 *.imajbet1560.com
 imajbet1562.com
 *.imajbet1562.com
+imajbet1563.com
+*.imajbet1563.com
 imajbet1564.com
 *.imajbet1564.com
 imajbet1569.com
@@ -760829,6 +760605,8 @@ interactivesi.com
 *.interactivesi.com
 interapostas.com
 *.interapostas.com
+interapppluz.com
+*.interapppluz.com
 interbahis-canlicasino.com
 *.interbahis-canlicasino.com
 interbahis-guncelcasino.com
@@ -762273,6 +762051,8 @@ ipstoto.id
 *.ipstoto.id
 ipstoto.vip
 *.ipstoto.vip
+ipstotologin.com
+*.ipstotologin.com
 iptogel.site
 *.iptogel.site
 iptogel4d.com
@@ -767875,8 +767655,6 @@ j68bo.com
 *.j68bo.com
 j68c1.com
 *.j68c1.com
-j68o8.com
-*.j68o8.com
 j6927.com
 *.j6927.com
 j692n.com
@@ -768421,8 +768199,6 @@ j9k5t6.com
 *.j9k5t6.com
 j9nbnb.com
 *.j9nbnb.com
-j9o78.com
-*.j9o78.com
 j9r8i.com
 *.j9r8i.com
 j9rsa.com
@@ -769095,8 +768871,6 @@ jackorocasinos.net
 *.jackorocasinos.net
 jackorocasinos.org
 *.jackorocasinos.org
-jackoroocasino.com
-*.jackoroocasino.com
 jackp0t-jill-casino-app.com
 *.jackp0t-jill-casino-app.com
 jackp0tj1ll-casino.com
@@ -785035,8 +784809,6 @@ jlphgreat.com
 *.jlphgreat.com
 jlphh.com
 *.jlphh.com
-jlphi999.com
-*.jlphi999.com
 jlphiggins.com
 *.jlphiggins.com
 jlphil.app
@@ -786409,8 +786181,6 @@ jogabet.io
 *.jogabet.io
 jogabet.net
 *.jogabet.net
-jogabets.app
-*.jogabets.app
 jogabets.co.mz
 *.jogabets.co.mz
 jogadacerta.bet
@@ -786439,8 +786209,6 @@ joganabet.io
 *.joganabet.io
 joganabete.com
 *.joganabete.com
-jogandobets.com
-*.jogandobets.com
 jogao-bets.com
 *.jogao-bets.com
 jogaobet-brasil.com
@@ -786605,8 +786373,6 @@ jogo99bets.com
 *.jogo99bets.com
 jogobestblackjack.com
 *.jogobestblackjack.com
-jogobetsul.com
-*.jogobetsul.com
 jogoboo.com
 *.jogoboo.com
 jogodasorte.net
@@ -786737,8 +786503,6 @@ jogossantacasa.pt
 *.jogossantacasa.pt
 jogossantacasacasino-pt.com
 *.jogossantacasacasino-pt.com
-jogosslots.net
-*.jogosslots.net
 jogosslots.win
 *.jogosslots.win
 jogovip.plus
@@ -789157,8 +788921,6 @@ jojobet-hoca.vip
 *.jojobet-hoca.vip
 jojobet-i.icu
 *.jojobet-i.icu
-jojobet-iletisimi.vip
-*.jojobet-iletisimi.vip
 jojobet-inceleme.vip
 *.jojobet-inceleme.vip
 jojobet-information.vip
@@ -790157,8 +789919,6 @@ jojobet-resmisite.icu
 *.jojobet-resmisite.icu
 jojobet-resmisite687.icu
 *.jojobet-resmisite687.icu
-jojobet-resmitek.com
-*.jojobet-resmitek.com
 jojobet-resmitekadres.live
 *.jojobet-resmitekadres.live
 jojobet-resmitekerisim2026.icu
@@ -790895,8 +790655,6 @@ jojobet01186.com
 *.jojobet01186.com
 jojobet01187.com
 *.jojobet01187.com
-jojobet01198.com
-*.jojobet01198.com
 jojobet01462.com
 *.jojobet01462.com
 jojobet01628.com
@@ -791507,8 +791265,6 @@ jojobet10228.com
 *.jojobet10228.com
 jojobet10229.com
 *.jojobet10229.com
-jojobet1023.click
-*.jojobet1023.click
 jojobet1023.info
 *.jojobet1023.info
 jojobet10230.com
@@ -797925,8 +797681,6 @@ jojobetd.guru
 *.jojobetd.guru
 jojobetd.store
 *.jojobetd.store
-jojobetde.online
-*.jojobetde.online
 jojobetdegisenresmigiris.site
 *.jojobetdegisenresmigiris.site
 jojobetdestekx.net
@@ -810147,6 +809901,8 @@ jsj1000.com
 *.jsj1000.com
 jsjsfa222777.com
 *.jsjsfa222777.com
+jsjunruijx.com
+*.jsjunruijx.com
 jsksoft.com
 *.jsksoft.com
 jslotsfvht.click
@@ -820079,6 +819835,8 @@ kampeerwinkel-xl.nl
 *.kampeerwinkel-xl.nl
 kampret168.com
 *.kampret168.com
+kampret168.lat
+*.kampret168.lat
 kampret168.top
 *.kampret168.top
 kampret168.website
@@ -823279,8 +823037,6 @@ kbet-sdtcasino.fun
 *.kbet-sdtcasino.fun
 kbet.com
 *.kbet.com
-kbetsapp.com
-*.kbetsapp.com
 kbetsb.com
 *.kbetsb.com
 kbk.bet
@@ -826913,6 +826669,8 @@ keycasino.xyz
 *.keycasino.xyz
 keylargooriginalmusicfest.com
 *.keylargooriginalmusicfest.com
+keypes.xyz
+*.keypes.xyz
 keypoman.life
 *.keypoman.life
 keypopulationsug.org
@@ -832231,6 +831989,8 @@ kissbet.io
 *.kissbet.io
 kissbet7.com
 *.kissbet7.com
+kisscasino.xyz
+*.kisscasino.xyz
 kissmebet.bet
 *.kissmebet.bet
 kissmebet.casino
@@ -832701,8 +832461,6 @@ kiwitreasurecasinosistersites.com
 *.kiwitreasurecasinosistersites.com
 kiwitreasures-casino.com
 *.kiwitreasures-casino.com
-kiwitreasures-casino1.com
-*.kiwitreasures-casino1.com
 kiwitreasures-casinonz.com
 *.kiwitreasures-casinonz.com
 kiwitreasurescasino-online.com
@@ -835281,8 +835039,6 @@ koinslotsrtpmaster.bond
 *.koinslotsrtpmaster.bond
 koinslott168.wiki
 *.koinslott168.wiki
-koinslotwin.net
-*.koinslotwin.net
 koinslotyuk.us
 *.koinslotyuk.us
 koinsultanrtp.xyz
@@ -837445,6 +837201,8 @@ kopertoto.blog
 *.kopertoto.blog
 kopertoto.org
 *.kopertoto.org
+kopertoto.wiki
+*.kopertoto.wiki
 kopi168.com
 *.kopi168.com
 kopi4dbest.com
@@ -839639,8 +839397,6 @@ ktobet-usdtgambling.com
 *.ktobet-usdtgambling.com
 ktobet-usdtgambling.lat
 *.ktobet-usdtgambling.lat
-ktobets.app
-*.ktobets.app
 ktobetsgame.org
 *.ktobetsgame.org
 ktocasino-br.com
@@ -840001,8 +839757,6 @@ ku666666.net
 *.ku666666.net
 ku6675.net
 *.ku6675.net
-ku68.casino
-*.ku68.casino
 ku68casino.com
 *.ku68casino.com
 ku7.poker
@@ -844255,6 +844009,8 @@ l7casino.net
 *.l7casino.net
 l7casino.org
 *.l7casino.org
+l7d5x8.com
+*.l7d5x8.com
 l7e.casino
 *.l7e.casino
 l7eqxj.com
@@ -852463,16 +852219,6 @@ legzocasino1054.com
 *.legzocasino1054.com
 legzocasino19.top
 *.legzocasino19.top
-legzocasino2021.com
-*.legzocasino2021.com
-legzocasino2022.com
-*.legzocasino2022.com
-legzocasino2023.com
-*.legzocasino2023.com
-legzocasino2024.com
-*.legzocasino2024.com
-legzocasino2025.com
-*.legzocasino2025.com
 legzocasino2i.top
 *.legzocasino2i.top
 legzocasino32.net
@@ -852499,16 +852245,6 @@ legzocasino8015.com
 *.legzocasino8015.com
 legzocasino9016.com
 *.legzocasino9016.com
-legzocasino9031.com
-*.legzocasino9031.com
-legzocasino9032.com
-*.legzocasino9032.com
-legzocasino9033.com
-*.legzocasino9033.com
-legzocasino9034.com
-*.legzocasino9034.com
-legzocasino9035.com
-*.legzocasino9035.com
 legzocasinoaustralia.com
 *.legzocasinoaustralia.com
 legzocasinodeu.com
@@ -856007,8 +855743,6 @@ leon340.bet
 *.leon340.bet
 leon341.bet
 *.leon341.bet
-leon353.casino
-*.leon353.casino
 leon382.casino
 *.leon382.casino
 leon383.casino
@@ -861171,8 +860905,6 @@ lexcasino-germany.com
 *.lexcasino-germany.com
 lexcasino-germany.net
 *.lexcasino-germany.net
-lexcasino-get1.top
-*.lexcasino-get1.top
 lexcasino-get3.top
 *.lexcasino-get3.top
 lexcasino-get4.top
@@ -861843,10 +861575,6 @@ lhcbz10.com
 *.lhcbz10.com
 lhcbz11.com
 *.lhcbz11.com
-lhcbz2.com
-*.lhcbz2.com
-lhcbz4.com
-*.lhcbz4.com
 lhd.casino
 *.lhd.casino
 lhgae.com
@@ -862445,6 +862173,8 @@ lifebetter-days.com
 *.lifebetter-days.com
 lifecasino.app
 *.lifecasino.app
+lifecasino.xyz
+*.lifecasino.xyz
 lifecellantiagingtreatment.com
 *.lifecellantiagingtreatment.com
 lifeinperpetualbeta.com
@@ -863761,14 +863491,10 @@ limanbet.casino
 *.limanbet.casino
 limanbet.com
 *.limanbet.com
-limanbetcasino.com
-*.limanbetcasino.com
 limanbetin-adres.icu
 *.limanbetin-adres.icu
 limanbetin-giris.icu
 *.limanbetin-giris.icu
-limanbetslot.com
-*.limanbetslot.com
 limanbett-orjinal.icu
 *.limanbett-orjinal.icu
 limaopg-bet.com
@@ -872437,6 +872163,8 @@ lordcasino269.com
 *.lordcasino269.com
 lordcasino279.com
 *.lordcasino279.com
+lordcasino282.com
+*.lordcasino282.com
 lordcasino288.com
 *.lordcasino288.com
 lordcasino293.com
@@ -875459,8 +875187,6 @@ luck8.forum
 *.luck8.forum
 luck8.net
 *.luck8.net
-luck8.tax
-*.luck8.tax
 luck801.com
 *.luck801.com
 luck802.com
@@ -877925,6 +877651,8 @@ lucky99-win.net
 *.lucky99-win.net
 lucky99.eu
 *.lucky99.eu
+luckyaccesscasinoa.store
+*.luckyaccesscasinoa.store
 luckyace-slot-ph.com
 *.luckyace-slot-ph.com
 luckyace.casino
@@ -877989,8 +877717,6 @@ luckybarry.best
 *.luckybarry.best
 luckybarry.online
 *.luckybarry.online
-luckybarry1.com
-*.luckybarry1.com
 luckybarry11.club
 *.luckybarry11.club
 luckybarry12.club
@@ -881107,8 +880833,6 @@ luckymobilecasinos.com
 *.luckymobilecasinos.com
 luckympo.site
 *.luckympo.site
-luckymulecasino.com
-*.luckymulecasino.com
 luckymulecasino.org
 *.luckymulecasino.org
 luckymulecasinos.com
@@ -881877,8 +881601,6 @@ luckyslots.center
 *.luckyslots.center
 luckyslots.cv
 *.luckyslots.cv
-luckyslots.express
-*.luckyslots.express
 luckyslots.icu
 *.luckyslots.icu
 luckyslots.mobi
@@ -883987,8 +883709,6 @@ lunabet-aktif-site.icu
 *.lunabet-aktif-site.icu
 lunabet-aktifbahis.icu
 *.lunabet-aktifbahis.icu
-lunabet-amp-girisi.cam
-*.lunabet-amp-girisi.cam
 lunabet-anasayfa1.icu
 *.lunabet-anasayfa1.icu
 lunabet-anlik-adres.icu
@@ -887801,8 +887521,6 @@ m-matbet-mobil.com
 *.m-matbet-mobil.com
 m-matbet1000.com
 *.m-matbet1000.com
-m-matbet2131.cfd
-*.m-matbet2131.cfd
 m-matbet342.icu
 *.m-matbet342.icu
 m-matbet980.com
@@ -888539,8 +888257,6 @@ m5-78win.com
 *.m5-78win.com
 m500.club
 *.m500.club
-m500.xyz
-*.m500.xyz
 m51.bet
 *.m51.bet
 m52.casino
@@ -889565,8 +889281,6 @@ maanwinsthof-bot.com
 *.maanwinsthof-bot.com
 maanwinsthof-nl.com
 *.maanwinsthof-nl.com
-maanwinsthof-nl.online
-*.maanwinsthof-nl.online
 maargitbeachresortgoa.com
 *.maargitbeachresortgoa.com
 maartincasino.com
@@ -896127,8 +895841,6 @@ madridbetbonus.com
 *.madridbetbonus.com
 madridbetboorek.sbs
 *.madridbetboorek.sbs
-madridbetboss-seomax.com
-*.madridbetboss-seomax.com
 madridbetboss2ldy.com
 *.madridbetboss2ldy.com
 madridbetbossakbeygiris.com
@@ -910201,10 +909913,6 @@ matbet88.art
 *.matbet88.art
 matbet88.asia
 *.matbet88.asia
-matbet88.bar
-*.matbet88.bar
-matbet88.best
-*.matbet88.best
 matbet88.bet
 *.matbet88.bet
 matbet88.bio
@@ -910969,8 +910677,6 @@ matbetco.top
 *.matbetco.top
 matbetcom.top
 *.matbetcom.top
-matbetde.online
-*.matbetde.online
 matbetdirektadres.one
 *.matbetdirektadres.one
 matbetdirektgiris.one
@@ -911723,8 +911429,6 @@ matbetyenigirsim.icu
 *.matbetyenigirsim.icu
 matbetyenilink.one
 *.matbetyenilink.one
-matbetyget.com
-*.matbetyget.com
 matbetzalo.com
 *.matbetzalo.com
 match-basaribet-king.com
@@ -915295,8 +914999,6 @@ maxwin88cuaks.skin
 *.maxwin88cuaks.skin
 maxwin88good.icu
 *.maxwin88good.icu
-maxwin88s.com
-*.maxwin88s.com
 maxwin88x.info
 *.maxwin88x.info
 maxwin88zip.skin
@@ -930605,8 +930307,6 @@ melbet-ma.pro
 *.melbet-ma.pro
 melbet-ma.shop
 *.melbet-ma.shop
-melbet-ma.top
-*.melbet-ma.top
 melbet-mag37.sbs
 *.melbet-mag37.sbs
 melbet-maho.top
@@ -933337,8 +933037,6 @@ melbet-t3z.top
 *.melbet-t3z.top
 melbet-t46.top
 *.melbet-t46.top
-melbet-t4p7.top
-*.melbet-t4p7.top
 melbet-t4z.top
 *.melbet-t4z.top
 melbet-t5z.top
@@ -943883,8 +943581,6 @@ meritbetgiris2025.com
 *.meritbetgiris2025.com
 meritbetgirisim.icu
 *.meritbetgirisim.icu
-meritbetgirisler.com
-*.meritbetgirisler.com
 meritbetgirisler.top
 *.meritbetgirisler.top
 meritbetgirislerinizyeni.cam
@@ -944993,8 +944689,6 @@ mestredodesporto.com
 *.mestredodesporto.com
 mestresdopoker.com
 *.mestresdopoker.com
-mestreslots.com
-*.mestreslots.com
 met88.casino
 *.met88.casino
 meta-beta.com
@@ -946979,8 +946673,6 @@ mgmcasino.com
 *.mgmcasino.com
 mgmcasino.info
 *.mgmcasino.info
-mgmcasino.vu
-*.mgmcasino.vu
 mgmcasinoclub.com
 *.mgmcasinoclub.com
 mgmcasinologin.com
@@ -951971,6 +951663,8 @@ minicas-casino285.cyou
 *.minicas-casino285.cyou
 minicas-casino671.cfd
 *.minicas-casino671.cfd
+minicasino.xyz
+*.minicasino.xyz
 minigacor21.com
 *.minigacor21.com
 minimalbets.xyz
@@ -954437,8 +954131,6 @@ mmabetcasino.net
 *.mmabetcasino.net
 mmabetcassino.com
 *.mmabetcassino.com
-mmabets.app
-*.mmabets.app
 mmabets.win
 *.mmabets.win
 mmabetsharp.com
@@ -958065,8 +957757,6 @@ monro-casino.store
 *.monro-casino.store
 monro-casino.today
 *.monro-casino.today
-monro-casino.top
-*.monro-casino.top
 monro-casino.website
 *.monro-casino.website
 monro-casino.win
@@ -966911,8 +966601,6 @@ mostbet-uz-skachat.club
 *.mostbet-uz-skachat.club
 mostbet-uz-skachat.com
 *.mostbet-uz-skachat.com
-mostbet-uz.casino
-*.mostbet-uz.casino
 mostbet-uz.center
 *.mostbet-uz.center
 mostbet-uz.click
@@ -972499,6 +972187,8 @@ mrs-winona-cqnrbrh.work
 *.mrs-winona-cqnrbrh.work
 mrscommesse.it
 *.mrscommesse.it
+mrsergul.com
+*.mrsergul.com
 mrsking.site
 *.mrsking.site
 mrslontejitu.com
@@ -976575,8 +976265,6 @@ mybetoncasino.com
 *.mybetoncasino.com
 mybetory.com
 *.mybetory.com
-mybets.bar
-*.mybets.bar
 mybets.biz
 *.mybets.biz
 mybets.cc
@@ -977083,6 +976771,8 @@ mygaruda4d.online
 *.mygaruda4d.online
 mygatsbycasino.com
 *.mygatsbycasino.com
+mygllc.xyz
+*.mygllc.xyz
 myglxbetslot.com
 *.myglxbetslot.com
 mygobet88.net
@@ -978923,8 +978613,6 @@ n2223.com
 *.n2223.com
 n22a.vip
 *.n22a.vip
-n22casino.com
-*.n22casino.com
 n234.vip
 *.n234.vip
 n2378.com
@@ -979093,6 +978781,8 @@ n567.vip
 *.n567.vip
 n5676.com
 *.n5676.com
+n5679.com
+*.n5679.com
 n5681.com
 *.n5681.com
 n5697.com
@@ -985805,8 +985495,6 @@ neonstakes-casino.com
 *.neonstakes-casino.com
 neonstakes-casino.net
 *.neonstakes-casino.net
-neonstakes-casino.org
-*.neonstakes-casino.org
 neonstakescasino.bet
 *.neonstakescasino.bet
 neonstakescasino.cc
@@ -987241,8 +986929,6 @@ nesinecasino369.com
 *.nesinecasino369.com
 nesinecasino370.com
 *.nesinecasino370.com
-nesinecasino372.com
-*.nesinecasino372.com
 nesinecasino373.com
 *.nesinecasino373.com
 nesinecasino374.com
@@ -989591,6 +989277,8 @@ new885.tv
 *.new885.tv
 new8864.com
 *.new8864.com
+new8868.vip
+*.new8868.vip
 new8869.vip
 *.new8869.vip
 new886s.com
@@ -989605,6 +989293,8 @@ new8871.vip
 *.new8871.vip
 new8872.vip
 *.new8872.vip
+new8873.vip
+*.new8873.vip
 new8874.casino
 *.new8874.casino
 new8874.vip
@@ -992555,8 +992245,6 @@ nightwins-casino-uk.com
 *.nightwins-casino-uk.com
 nightwins-play.com
 *.nightwins-play.com
-nigoal911.club
-*.nigoal911.club
 nihaoya.world
 *.nihaoya.world
 nihilism-wintermute.com
@@ -994349,8 +994037,6 @@ nisbetsaustralia.com
 *.nisbetsaustralia.com
 nishan1xbet.com
 *.nishan1xbet.com
-nispsekuritas.com
-*.nispsekuritas.com
 nissecasino.com
 *.nissecasino.com
 nissicasino.com
@@ -1003081,8 +1002767,6 @@ novo-betan.lat
 *.novo-betan.lat
 novo-beton.com
 *.novo-beton.com
-novobets.app
-*.novobets.app
 novobets.vip
 *.novobets.vip
 novocasinohub.com
@@ -1006771,6 +1006455,8 @@ nvcasinoofficial.radio.fm
 *.nvcasinoofficial.radio.fm
 nvcasinoofficial.sk
 *.nvcasinoofficial.sk
+nvcasinoofficial.world
+*.nvcasinoofficial.world
 nvcasinooficial-ro.net
 *.nvcasinooficial-ro.net
 nvcasinoon-linelogin.de
@@ -1036029,8 +1035715,6 @@ orka-bet.com
 *.orka-bet.com
 orl.casino
 *.orl.casino
-orlacasino.com
-*.orlacasino.com
 orlandocasino.com
 *.orlandocasino.com
 orlandodog.mom
@@ -1039095,8 +1038779,6 @@ p-elizabeth-bradley.com
 *.p-elizabeth-bradley.com
 p-h-0-l.com
 *.p-h-0-l.com
-p-hsy9keto.ru.com
-*.p-hsy9keto.ru.com
 p-i-n-c-o.casino
 *.p-i-n-c-o.casino
 p-k-4-w.com
@@ -1041907,8 +1041589,6 @@ paldoplus1.com
 *.paldoplus1.com
 paldoplus2918.com
 *.paldoplus2918.com
-paldoplus365.com
-*.paldoplus365.com
 paldoplus3927.com
 *.paldoplus3927.com
 paldoplus3927com.com
@@ -1050071,10 +1049751,6 @@ paypalcasino-fi.top
 *.paypalcasino-fi.top
 paypalcasino-nl.com
 *.paypalcasino-nl.com
-paypalcasino-se.com
-*.paypalcasino-se.com
-paypalcasino.cl
-*.paypalcasino.cl
 paypalcasino.co.nl
 *.paypalcasino.co.nl
 paypalcasino.co.nz
@@ -1050849,8 +1050525,6 @@ pc79.casino
 *.pc79.casino
 pc88.biz
 *.pc88.biz
-pc88.poker
-*.pc88.poker
 pc88.pro
 *.pc88.pro
 pc888.casino
@@ -1053673,8 +1053347,6 @@ periwinkle-delta.com
 *.periwinkle-delta.com
 periwinkle-delta.pro
 *.periwinkle-delta.pro
-periwinkle-digital.com
-*.periwinkle-digital.com
 periwinkle-dune.com
 *.periwinkle-dune.com
 periwinkle-dusk.com
@@ -1056349,8 +1056021,6 @@ pgslotspin77.com
 *.pgslotspin77.com
 pgslotsplus.com
 *.pgslotsplus.com
-pgslotsrtp.com
-*.pgslotsrtp.com
 pgslotstry.com
 *.pgslotstry.com
 pgslotsun-auto.com
@@ -1056431,8 +1056101,6 @@ pgslotsunx.com
 *.pgslotsunx.com
 pgslotsvn.com
 *.pgslotsvn.com
-pgslotswallet.com
-*.pgslotswallet.com
 pgslotth.net
 *.pgslotth.net
 pgslotthai.wtf
@@ -1057237,6 +1056905,8 @@ ph777m.com
 *.ph777m.com
 ph777n.com
 *.ph777n.com
+ph777p.com
+*.ph777p.com
 ph777s.com
 *.ph777s.com
 ph777t.com
@@ -1057271,6 +1056941,8 @@ ph799casinoph.com
 *.ph799casinoph.com
 ph799gcashcasino.com
 *.ph799gcashcasino.com
+ph8.bet
+*.ph8.bet
 ph8.casino
 *.ph8.casino
 ph80jilicasino.com
@@ -1057315,6 +1056987,8 @@ ph888gcashcasino.com
 *.ph888gcashcasino.com
 ph888mk.com
 *.ph888mk.com
+ph88999.com
+*.ph88999.com
 ph889b.com
 *.ph889b.com
 ph8ag.vip
@@ -1058527,10 +1058201,6 @@ phlagofun.com
 *.phlagofun.com
 phlagogames.com
 *.phlagogames.com
-phlagogift.com
-*.phlagogift.com
-phlagojili.com
-*.phlagojili.com
 phlagoking.com
 *.phlagoking.com
 phlagolegit.com
@@ -1086235,8 +1085905,6 @@ pitaco.casino
 *.pitaco.casino
 pitaco.vip
 *.pitaco.vip
-pitacobets.com
-*.pitacobets.com
 pitacobets.net
 *.pitacobets.net
 pitapecah.xyz
@@ -1086545,8 +1086213,6 @@ pixbets-brasil.com
 *.pixbets-brasil.com
 pixbets-brazil.com
 *.pixbets-brazil.com
-pixbets.app
-*.pixbets.app
 pixbets.co
 *.pixbets.co
 pixbets.org
@@ -1086981,6 +1086647,8 @@ pjxforyou.com
 *.pjxforyou.com
 pk-1xbet.site
 *.pk-1xbet.site
+pk-8jjbet.com
+*.pk-8jjbet.com
 pk-999.net
 *.pk-999.net
 pk-bet.bet
@@ -1088187,8 +1087855,6 @@ plabts89.lol
 *.plabts89.lol
 placaraovivocryptocasinobonus.fun
 *.placaraovivocryptocasinobonus.fun
-placarbets.app
-*.placarbets.app
 placarbets.com
 *.placarbets.com
 placarbets99.com
@@ -1088749,8 +1088415,6 @@ planetabet.com.br
 *.planetabet.com.br
 planetabetcasino.com
 *.planetabetcasino.com
-planetabets.app
-*.planetabets.app
 planetbet24.it
 *.planetbet24.it
 planetbet36.com
@@ -1091075,12 +1090739,8 @@ play-win-now.shop
 *.play-win-now.shop
 play-win-olymp.click
 *.play-win-olymp.click
-play-win-on-wood.online
-*.play-win-on-wood.online
 play-win-on-woodii.site
 *.play-win-on-woodii.site
-play-win-on.online
-*.play-win-on.online
 play-win-on.site
 *.play-win-on.site
 play-win-pecs.com
@@ -1092807,6 +1092467,8 @@ playfinascasino.com
 *.playfinascasino.com
 playfinaslot-au.com
 *.playfinaslot-au.com
+playfinaslots.net
+*.playfinaslots.net
 playfinawin-au.com
 *.playfinawin-au.com
 playfk.com
@@ -1093267,8 +1092929,6 @@ playinmatch.com
 *.playinmatch.com
 playinmatch77.com
 *.playinmatch77.com
-playinmatch88.com
-*.playinmatch88.com
 playinmusangwin.today
 *.playinmusangwin.today
 playinsemutwin.live
@@ -1094681,8 +1094341,6 @@ playsunspincasino.com
 *.playsunspincasino.com
 playsunwin-vn.store
 *.playsunwin-vn.store
-playsuper-slots.com
-*.playsuper-slots.com
 playsurgecasino.com
 *.playsurgecasino.com
 playsuzu.com
@@ -1096583,8 +1096241,6 @@ poker-bounty-jackpot.xyz
 *.poker-bounty-jackpot.xyz
 poker-boutique.com
 *.poker-boutique.com
-poker-brasil.com
-*.poker-brasil.com
 poker-broker.com
 *.poker-broker.com
 poker-c8j2v-dom.com
@@ -1097339,8 +1096995,6 @@ poker8.cc
 *.poker8.cc
 poker8.xyz
 *.poker8.xyz
-poker808.net
-*.poker808.net
 poker855.xyz
 *.poker855.xyz
 poker855aman.casa
@@ -1098263,8 +1097917,6 @@ pokerbet88.co
 *.pokerbet88.co
 pokerbet88.me
 *.pokerbet88.me
-pokerbeta.app
-*.pokerbeta.app
 pokerbeta.one
 *.pokerbeta.one
 pokerbeta.xyz
@@ -1098713,6 +1098365,8 @@ pokerbonus.dk
 *.pokerbonus.dk
 pokerbonuscodeonline.nl
 *.pokerbonuscodeonline.nl
+pokerbonushelp.com
+*.pokerbonushelp.com
 pokerbonusking.com
 *.pokerbonusking.com
 pokerbonusoffers.xyz
@@ -1099097,8 +1098751,6 @@ pokerclubkorea.com
 *.pokerclubkorea.com
 pokerclubomsk.ru
 *.pokerclubomsk.ru
-pokerclubrf.com
-*.pokerclubrf.com
 pokerclubroyal.com
 *.pokerclubroyal.com
 pokerclubs.io
@@ -1104617,8 +1104269,6 @@ pokergames.express
 *.pokergames.express
 pokergames.games
 *.pokergames.games
-pokergames.vin
-*.pokergames.vin
 pokergames.vu
 *.pokergames.vu
 pokergames365.com
@@ -1105097,8 +1104747,6 @@ pokerjobsearch.com
 *.pokerjobsearch.com
 pokerjogo.com
 *.pokerjogo.com
-pokerjogo.net
-*.pokerjogo.net
 pokerjoker.club
 *.pokerjoker.club
 pokerjoker1.com
@@ -1107593,8 +1107241,6 @@ pokersport.xyz
 *.pokersport.xyz
 pokersport24.ru
 *.pokersport24.ru
-pokersports.app
-*.pokersports.app
 pokersports.xyz
 *.pokersports.xyz
 pokerspot.app
@@ -1110153,8 +1109799,6 @@ popi99slotjaya.com
 *.popi99slotjaya.com
 popiah77.com
 *.popiah77.com
-popitslots.com
-*.popitslots.com
 popkkk.com
 *.popkkk.com
 poplkjhgf.com
@@ -1110543,8 +1110187,6 @@ portalcasinoschinos.com
 *.portalcasinoschinos.com
 portaldosslots.com
 *.portaldosslots.com
-portalgading.site
-*.portalgading.site
 portalgaming.cfd
 *.portalgaming.cfd
 portalgopek.com
@@ -1111787,8 +1111429,6 @@ powerkode4d.com
 *.powerkode4d.com
 powerlol.net
 *.powerlol.net
-powermaxbet888.com
-*.powermaxbet888.com
 powerofthormegaways.org
 *.powerofthormegaways.org
 powerofwinwin.com
@@ -1112369,6 +1112009,8 @@ ppp8.casino
 *.ppp8.casino
 pppalfablackjack.com
 *.pppalfablackjack.com
+pppanalo.com
+*.pppanalo.com
 pppboi.bet
 *.pppboi.bet
 pppboi5.xyz
@@ -1115047,8 +1114689,6 @@ primeplay77.work
 *.primeplay77.work
 primepoker.site
 *.primepoker.site
-primepoker.xyz
-*.primepoker.xyz
 primepokerbase.uk
 *.primepokerbase.uk
 primepokercorner.uk
@@ -1121747,8 +1121387,6 @@ qc777.net
 *.qc777.net
 qc8.casino
 *.qc8.casino
-qc86.vip
-*.qc86.vip
 qc88.club
 *.qc88.club
 qc888.casino
@@ -1122631,8 +1122269,6 @@ qq2-casino.bet
 *.qq2-casino.bet
 qq2.casino
 *.qq2.casino
-qq22.poker
-*.qq22.poker
 qq288.com
 *.qq288.com
 qq288.lat
@@ -1127651,8 +1127287,6 @@ r7-casino-lvwt.top
 *.r7-casino-lvwt.top
 r7-casino-lvwy.top
 *.r7-casino-lvwy.top
-r7-casino-mirrors.top
-*.r7-casino-mirrors.top
 r7-casino-nil.fun
 *.r7-casino-nil.fun
 r7-casino-nnk.top
@@ -1136337,8 +1135971,6 @@ randx-casino953.cyou
 *.randx-casino953.cyou
 randynashpoker.com
 *.randynashpoker.com
-rang-win.com
-*.rang-win.com
 rangefinderpoker.com
 *.rangefinderpoker.com
 rangeiq.poker
@@ -1137391,8 +1137023,6 @@ ratuzeusyes.xyz
 *.ratuzeusyes.xyz
 raur.us
 *.raur.us
-ravelacasino.com
-*.ravelacasino.com
 raven-gewinode.cfd
 *.raven-gewinode.cfd
 raven-gewinode.net
@@ -1139263,6 +1138893,8 @@ rdtoto2.com
 *.rdtoto2.com
 rdtoto3.com
 *.rdtoto3.com
+rdtoto4.com
+*.rdtoto4.com
 rdtoto4d.asia
 *.rdtoto4d.asia
 rdtoto5.com
@@ -1139595,12 +1139227,8 @@ realbetmode.com
 *.realbetmode.com
 realbets.ai
 *.realbets.ai
-realbets.games
-*.realbets.games
 realbets.net
 *.realbets.net
-realbets365.vip
-*.realbets365.vip
 realbetsalto.com
 *.realbetsalto.com
 realbetslot.com
@@ -1143995,8 +1143623,6 @@ resident-baldwincompany.com
 *.resident-baldwincompany.com
 resident-slotplay.com
 *.resident-slotplay.com
-resident-slots.com
-*.resident-slots.com
 residentslots.click
 *.residentslots.click
 residentslots.sbs
@@ -1152073,8 +1151699,6 @@ ricobet.win
 *.ricobet.win
 ricobetcasino.com
 *.ricobetcasino.com
-ricobets.app
-*.ricobets.app
 ricos-bet.com
 *.ricos-bet.com
 ricosino-casino-app.com
@@ -1152093,8 +1151717,6 @@ ricosinocasinoonlinemexico.com.mx
 *.ricosinocasinoonlinemexico.com.mx
 ricosinocasinoonlinemexico.mx
 *.ricosinocasinoonlinemexico.mx
-ricoslots.com
-*.ricoslots.com
 ricoy.casino
 *.ricoy.casino
 ricwin.fo
@@ -1156813,8 +1156435,6 @@ riobetcasino-etr.top
 *.riobetcasino-etr.top
 riobetcasino-eug.top
 *.riobetcasino-eug.top
-riobetcasino-eui.top
-*.riobetcasino-eui.top
 riobetcasino-eusy.top
 *.riobetcasino-eusy.top
 riobetcasino-evq.top
@@ -1157011,8 +1156631,6 @@ riobetcasino-gq.top
 *.riobetcasino-gq.top
 riobetcasino-gqn.top
 *.riobetcasino-gqn.top
-riobetcasino-gra.top
-*.riobetcasino-gra.top
 riobetcasino-grj.top
 *.riobetcasino-grj.top
 riobetcasino-gsg.top
@@ -1157207,8 +1156825,6 @@ riobetcasino-iuq.top
 *.riobetcasino-iuq.top
 riobetcasino-ive.top
 *.riobetcasino-ive.top
-riobetcasino-ivf.top
-*.riobetcasino-ivf.top
 riobetcasino-ivi.top
 *.riobetcasino-ivi.top
 riobetcasino-ivt.top
@@ -1157603,8 +1157219,6 @@ riobetcasino-mlt.top
 *.riobetcasino-mlt.top
 riobetcasino-mlx.top
 *.riobetcasino-mlx.top
-riobetcasino-mmw.top
-*.riobetcasino-mmw.top
 riobetcasino-mmzs.top
 *.riobetcasino-mmzs.top
 riobetcasino-mnn.top
@@ -1157809,8 +1157423,6 @@ riobetcasino-odi.top
 *.riobetcasino-odi.top
 riobetcasino-odr.top
 *.riobetcasino-odr.top
-riobetcasino-ody.top
-*.riobetcasino-ody.top
 riobetcasino-odys.top
 *.riobetcasino-odys.top
 riobetcasino-off.buzz
@@ -1158967,8 +1158579,6 @@ riobetcasino-zwk.top
 *.riobetcasino-zwk.top
 riobetcasino-zxdl.top
 *.riobetcasino-zxdl.top
-riobetcasino-zxe.top
-*.riobetcasino-zxe.top
 riobetcasino-zy.xyz
 *.riobetcasino-zy.xyz
 riobetcasino-zzp.top
@@ -1162685,6 +1162295,8 @@ rockbetcasino-it.com
 *.rockbetcasino-it.com
 rockbetcasinos.co
 *.rockbetcasinos.co
+rockbetcasinos.com
+*.rockbetcasinos.com
 rockbetcasinos.de
 *.rockbetcasinos.de
 rockbetcasinospain.com
@@ -1170465,6 +1170077,8 @@ royalcasinoth.bet
 *.royalcasinoth.bet
 royalcasinowins.com
 *.royalcasinowins.com
+royalcasinoworld.com
+*.royalcasinoworld.com
 royalcasinox.org
 *.royalcasinox.org
 royalcc.win
@@ -1171807,8 +1171421,6 @@ royalslots.pics
 *.royalslots.pics
 royalslots.rest
 *.royalslots.rest
-royalslots.vin
-*.royalslots.vin
 royalslots.vip
 *.royalslots.vip
 royalslots.win
@@ -1172515,8 +1172127,6 @@ rr777casino.com
 *.rr777casino.com
 rr777casino.net
 *.rr777casino.net
-rr777casino.vu
-*.rr777casino.vu
 rr77md.com
 *.rr77md.com
 rr78.casino
@@ -1175283,8 +1174893,6 @@ rtppermata55.xyz
 *.rtppermata55.xyz
 rtppesgslot.com
 *.rtppesgslot.com
-rtppgslots.com
-*.rtppgslots.com
 rtppintutogel.xyz
 *.rtppintutogel.xyz
 rtppiringtoto.com
@@ -1190383,8 +1189991,6 @@ sellufabet.com
 *.sellufabet.com
 sellufabet1.homes
 *.sellufabet1.homes
-sellwing-b2b.com
-*.sellwing-b2b.com
 selly-slots.com
 *.selly-slots.com
 selly-slots.org
@@ -1195155,28 +1194761,18 @@ shbet36.com
 *.shbet36.com
 shbet37.com
 *.shbet37.com
-shbet39.com
-*.shbet39.com
 shbet3casino.com
 *.shbet3casino.com
 shbet4.com
 *.shbet4.com
 shbet4.vip
 *.shbet4.vip
-shbet40.com
-*.shbet40.com
-shbet41.com
-*.shbet41.com
-shbet42.com
-*.shbet42.com
 shbet42.mobi
 *.shbet42.mobi
 shbet43.com
 *.shbet43.com
 shbet43.mobi
 *.shbet43.mobi
-shbet47.com
-*.shbet47.com
 shbet5.cc
 *.shbet5.cc
 shbet5.com
@@ -1195359,6 +1194955,8 @@ shbetcasinologin.com
 *.shbetcasinologin.com
 shbetcc.com
 *.shbetcc.com
+shbetd.com
+*.shbetd.com
 shbetd.vip
 *.shbetd.vip
 shbete.life
@@ -1195407,8 +1195005,12 @@ shbetp.vip
 *.shbetp.vip
 shbetpr-jak.xyz
 *.shbetpr-jak.xyz
+shbetq.com
+*.shbetq.com
 shbetq.ink
 *.shbetq.ink
+shbetq.ltd
+*.shbetq.ltd
 shbets.bet
 *.shbets.bet
 shbets.bid
@@ -1195547,8 +1195149,6 @@ sheffield-casino.com
 *.sheffield-casino.com
 sheifp.com
 *.sheifp.com
-sheikbets.app
-*.sheikbets.app
 sheikbets.net
 *.sheikbets.net
 sheinbet.com
@@ -1195871,6 +1195471,8 @@ shenli-casino.bet
 *.shenli-casino.bet
 shenphoto.com
 *.shenphoto.com
+shenpro.xyz
+*.shenpro.xyz
 shenzhen-lottery.com
 *.shenzhen-lottery.com
 sher-bet.com
@@ -1196925,8 +1196527,6 @@ showbet168-th.vip
 *.showbet168-th.vip
 showbet168-thai.com
 *.showbet168-thai.com
-showbets.app
-*.showbets.app
 showbets.asia
 *.showbets.asia
 showbets.casino
@@ -1210003,6 +1209603,8 @@ slotgame6666.pro
 *.slotgame6666.pro
 slotgameonlinecasino.com
 *.slotgameonlinecasino.com
+slotgameplay.online
+*.slotgameplay.online
 slotgames-0ts5u.fun
 *.slotgames-0ts5u.fun
 slotgames-2dt84.fun
@@ -1216313,8 +1215915,6 @@ slotsbaji.net
 *.slotsbaji.net
 slotsbaji.org
 *.slotsbaji.org
-slotsbalala.com
-*.slotsbalala.com
 slotsballba.guru
 *.slotsballba.guru
 slotsbank.org
@@ -1216343,8 +1215943,6 @@ slotsbest.org
 *.slotsbest.org
 slotsbet-login.digital
 *.slotsbet-login.digital
-slotsbet.bar
-*.slotsbet.bar
 slotsbet.best
 *.slotsbet.best
 slotsbet.bid
@@ -1216415,8 +1216013,6 @@ slotsbr499.com
 *.slotsbr499.com
 slotsbrasil-online.com
 *.slotsbrasil-online.com
-slotsbrasil.net
-*.slotsbrasil.net
 slotsbrasil.online
 *.slotsbrasil.online
 slotsbrasilcentral.com
@@ -1216781,8 +1216377,6 @@ slotsclube.net
 *.slotsclube.net
 slotscoins.xyz
 *.slotscoins.xyz
-slotscom.app
-*.slotscom.app
 slotscom.net
 *.slotscom.net
 slotscom.org
@@ -1217265,8 +1216859,6 @@ slotsexpresscasinouk.com
 *.slotsexpresscasinouk.com
 slotsf12.com
 *.slotsf12.com
-slotsfake.com
-*.slotsfake.com
 slotsfallsboi.com
 *.slotsfallsboi.com
 slotsfbk.casino
@@ -1217351,8 +1216943,6 @@ slotsfree.ng
 *.slotsfree.ng
 slotsfree.onl
 *.slotsfree.onl
-slotsfree.pro
-*.slotsfree.pro
 slotsfree12.lol
 *.slotsfree12.lol
 slotsfreegame.lol
@@ -1219211,8 +1218801,6 @@ slotsmen.art
 *.slotsmen.art
 slotsmestre.com
 *.slotsmestre.com
-slotsmeta.app
-*.slotsmeta.app
 slotsmeta.in
 *.slotsmeta.in
 slotsmeta.net
@@ -1219447,8 +1219035,6 @@ slotsoda.net
 *.slotsoda.net
 slotsoddsmm.com
 *.slotsoddsmm.com
-slotsoffun.app
-*.slotsoffun.app
 slotsoffun.games
 *.slotsoffun.games
 slotsoffun.net
@@ -1219747,8 +1219333,6 @@ slotspackingpg.com
 *.slotspackingpg.com
 slotspadegaming.asia
 *.slotspadegaming.asia
-slotspaga.com
-*.slotspaga.com
 slotspaiace.com
 *.slotspaiace.com
 slotspain.xyz
@@ -1219947,8 +1219531,6 @@ slotspect.fun
 *.slotspect.fun
 slotspectre.bid
 *.slotspectre.bid
-slotspg.app
-*.slotspg.app
 slotspggame.com
 *.slotspggame.com
 slotspggames.com
@@ -1220379,8 +1219961,6 @@ slotsrave-casino-es.com
 *.slotsrave-casino-es.com
 slotsrave-casino.com
 *.slotsrave-casino.com
-slotsreal.net
-*.slotsreal.net
 slotsrealmoney12.lol
 *.slotsrealmoney12.lol
 slotsrealmoneyapk.lol
@@ -1220525,8 +1220105,6 @@ slotsrouter.com
 *.slotsrouter.com
 slotsroyale-casino.uk.com
 *.slotsroyale-casino.uk.com
-slotsrtp.app
-*.slotsrtp.app
 slotsrupiah.com
 *.slotsrupiah.com
 slotsrush-games.com
@@ -1220599,8 +1220177,6 @@ slotsslot-games.com
 *.slotsslot-games.com
 slotsslotmachines.lol
 *.slotsslotmachines.lol
-slotsslots.app
-*.slotsslots.app
 slotsslots.bond
 *.slotsslots.bond
 slotsslotsgames.lol
@@ -1220755,8 +1220331,6 @@ slotstemple-fi.com
 *.slotstemple-fi.com
 slotstemple-login.com
 *.slotstemple-login.com
-slotstemple.app
-*.slotstemple.app
 slotstemple.com
 *.slotstemple.com
 slotstemple.org
@@ -1221239,8 +1220813,6 @@ slotsvadervip.com
 *.slotsvadervip.com
 slotsvaderwin.dk
 *.slotsvaderwin.dk
-slotsvamos.app
-*.slotsvamos.app
 slotsvamos.casino
 *.slotsvamos.casino
 slotsvariations.com
@@ -1221251,8 +1220823,6 @@ slotsvegas.us
 *.slotsvegas.us
 slotsvegas.vu
 *.slotsvegas.vu
-slotsvegas.win
-*.slotsvegas.win
 slotsvegascampaign.com
 *.slotsvegascampaign.com
 slotsvendor.xyz
@@ -1222631,6 +1222201,8 @@ slotunacasino.ca
 *.slotunacasino.ca
 slotunacasino.ch
 *.slotunacasino.ch
+slotunacasino.nl
+*.slotunacasino.nl
 slotunacasino.online
 *.slotunacasino.online
 slotunacasinofi.com
@@ -1223335,8 +1222907,6 @@ slt-lotusbet88gg.com
 *.slt-lotusbet88gg.com
 sltkg-myslot.quest
 *.sltkg-myslot.quest
-sltn100.com
-*.sltn100.com
 sltn88.xyz
 *.sltn88.xyz
 sltoro-casino-de.org
@@ -1228111,8 +1227681,6 @@ sortebet.com
 *.sortebet.com
 sortebetcasino.vip
 *.sortebetcasino.vip
-sortebets.app
-*.sortebets.app
 sortebets.com
 *.sortebets.com
 sortebets.net
@@ -1239119,8 +1238687,6 @@ spinslots-pl.website
 *.spinslots-pl.website
 spinslots-vip.com
 *.spinslots-vip.com
-spinslots.app
-*.spinslots.app
 spinslots.guru
 *.spinslots.guru
 spinslots.live
@@ -1242797,6 +1242363,8 @@ sprintpokerplanning.com
 *.sprintpokerplanning.com
 spritcasino.com
 *.spritcasino.com
+sproper.xyz
+*.sproper.xyz
 sprpk88.org
 *.sprpk88.org
 sprucepgblackjack.com
@@ -1244693,8 +1244261,6 @@ stake068.casino
 *.stake068.casino
 stake07.com
 *.stake07.com
-stake08.casino
-*.stake08.casino
 stake1-casino-arg.com
 *.stake1-casino-arg.com
 stake1-casino.com
@@ -1245599,8 +1245165,6 @@ stakebet-india.com
 *.stakebet-india.com
 stakebet-nigeria.com
 *.stakebet-nigeria.com
-stakebets.app
-*.stakebets.app
 stakebetslot.com
 *.stakebetslot.com
 stakebetting-canada.org
@@ -1245859,8 +1245423,6 @@ stakecasino657.com
 *.stakecasino657.com
 stakecasino699.com
 *.stakecasino699.com
-stakecasino719.lol
-*.stakecasino719.lol
 stakecasino735.com
 *.stakecasino735.com
 stakecasino738.com
@@ -1248025,8 +1247587,6 @@ starsportscasino.si
 *.starsportscasino.si
 starsportswin-de.com
 *.starsportswin-de.com
-starsslots.app
-*.starsslots.app
 starsspinclub.com
 *.starsspinclub.com
 starsstore.com
@@ -1249015,8 +1248575,6 @@ stay-casino-au.io
 *.stay-casino-au.io
 stay-casino-au.link
 *.stay-casino-au.link
-stay-casino-au.net
-*.stay-casino-au.net
 stay-casino-au.one
 *.stay-casino-au.one
 stay-casino-au.online
@@ -1250693,6 +1250251,8 @@ study-better.app
 *.study-better.app
 studybetapp.xyz
 *.studybetapp.xyz
+studycasino.xyz
+*.studycasino.xyz
 studyhardtravelsmart.com
 *.studyhardtravelsmart.com
 stugan.co
@@ -1253745,8 +1253305,6 @@ sunwinwin.club
 *.sunwinwin.club
 sunwinwin.lol
 *.sunwinwin.lol
-sunwinwin.onl
-*.sunwinwin.onl
 sunwinwin.top
 *.sunwinwin.top
 sunwinwin.vip
@@ -1264939,8 +1264497,6 @@ taraf-bet4.com
 *.taraf-bet4.com
 taraf-bet5.com
 *.taraf-bet5.com
-tarafbet-2.com
-*.tarafbet-2.com
 tarafbet-2026girisi.icu
 *.tarafbet-2026girisi.icu
 tarafbet-2026girisler.icu
@@ -1266285,8 +1265841,6 @@ tbaje.casino
 *.tbaje.casino
 tbaje.poker
 *.tbaje.poker
-tbajee.poker
-*.tbajee.poker
 tbajeecasino.online
 *.tbajeecasino.online
 tbajeecasino.site
@@ -1269245,6 +1268799,8 @@ texasholdempoker-vip.com
 *.texasholdempoker-vip.com
 texasholdempoker.cc
 *.texasholdempoker.cc
+texasholdpoker.info
+*.texasholdpoker.info
 texasidnpoker.com
 *.texasidnpoker.com
 texasmovingcrew.com
@@ -1270771,8 +1270327,6 @@ the-bets-match-hu.com
 *.the-bets-match-hu.com
 the-bets-match-hungary.com
 *.the-bets-match-hungary.com
-the-bets-match.com
-*.the-bets-match.com
 the-bets-matches-hu.com
 *.the-bets-matches-hu.com
 the-bets-matches-hungary.com
@@ -1278165,8 +1277719,6 @@ tiptopcasinorewards.com
 *.tiptopcasinorewards.com
 tiptopcasinorussia.com
 *.tiptopcasinorussia.com
-tiptopcasinos-netherlands.nl
-*.tiptopcasinos-netherlands.nl
 tiptopwow.xyz
 *.tiptopwow.xyz
 tiptorro-casino.org
@@ -1279473,8 +1279025,6 @@ tlcasino200.com
 *.tlcasino200.com
 tlcasino202.com
 *.tlcasino202.com
-tlcasino203.com
-*.tlcasino203.com
 tlcasino204.com
 *.tlcasino204.com
 tlcasino205.com
@@ -1279535,8 +1279085,6 @@ tlcasino231.com
 *.tlcasino231.com
 tlcasino232.com
 *.tlcasino232.com
-tlcasino233.com
-*.tlcasino233.com
 tlcasino234.com
 *.tlcasino234.com
 tlcasino235.com
@@ -1291739,6 +1291287,8 @@ tpwin-blues.com
 *.tpwin-blues.com
 tpwin-sky.com
 *.tpwin-sky.com
+tpxpxe.xyz
+*.tpxpxe.xyz
 tq-bet.bet
 *.tq-bet.bet
 tq-bet.cam
@@ -1293675,8 +1293225,6 @@ tri-bit.com
 *.tri-bit.com
 tri-countywindowcleaning.com
 *.tri-countywindowcleaning.com
-tri-sport.ru
-*.tri-sport.ru
 tri-wines.com
 *.tri-wines.com
 tri.poker
@@ -1299285,8 +1298833,6 @@ tvbet.com
 *.tvbet.com
 tvbetbtccasino.fun
 *.tvbetbtccasino.fun
-tvbetcasino.com
-*.tvbetcasino.com
 tvbingo.dk
 *.tvbingo.dk
 tvblip.com
@@ -1300805,8 +1300351,6 @@ twin178.com
 *.twin178.com
 twin181.com
 *.twin181.com
-twin19.casino
-*.twin19.casino
 twin190.com
 *.twin190.com
 twin194.com
@@ -1301057,6 +1300601,8 @@ twincasino276.buzz
 *.twincasino276.buzz
 twincasino3.com
 *.twincasino3.com
+twincasino365.com
+*.twincasino365.com
 twincasino6.top
 *.twincasino6.top
 twincasino7.top
@@ -1301141,8 +1300687,6 @@ twincities-carpet.com
 *.twincities-carpet.com
 twincities-fsbo.com
 *.twincities-fsbo.com
-twincities-isa.org
-*.twincities-isa.org
 twincities-outdoorsolutions.services
 *.twincities-outdoorsolutions.services
 twincities-rental.com
@@ -1304599,6 +1304143,8 @@ uc88.casino
 *.uc88.casino
 uc88.net
 *.uc88.net
+uc886.com
+*.uc886.com
 uc888.casino
 *.uc888.casino
 uc8ty.com
@@ -1307671,8 +1307217,6 @@ ufabet888.ink
 *.ufabet888.ink
 ufabet888.it.com
 *.ufabet888.it.com
-ufabet888.lol
-*.ufabet888.lol
 ufabet888.ltd
 *.ufabet888.ltd
 ufabet888.mom
@@ -1309319,6 +1308863,8 @@ ufabetpro1.store
 *.ufabetpro1.store
 ufabetpro91.com
 *.ufabetpro91.com
+ufabetprofile.com
+*.ufabetprofile.com
 ufabetprofit.xyz
 *.ufabetprofit.xyz
 ufabetpromax.com
@@ -1313257,6 +1312803,8 @@ ultrawin-casino.com
 *.ultrawin-casino.com
 ultrawin.app
 *.ultrawin.app
+ultrawin.co
+*.ultrawin.co
 ultrawin.co.in
 *.ultrawin.co.in
 ultrawin69.click
@@ -1316501,8 +1316049,6 @@ upxcasino041.com
 *.upxcasino041.com
 upxcasino046.com
 *.upxcasino046.com
-upxcasino068.lol
-*.upxcasino068.lol
 upxcasino072.com
 *.upxcasino072.com
 upxcasino077.com
@@ -1320847,8 +1320393,6 @@ v888298.com
 *.v888298.com
 v8888.casino
 *.v8888.casino
-v8888.poker
-*.v8888.poker
 v888winslots.com
 *.v888winslots.com
 v88a1.com
@@ -1325987,8 +1325531,6 @@ vaycasino-resmi-orjinal.com
 *.vaycasino-resmi-orjinal.com
 vaycasino-resmi-websitesi.com
 *.vaycasino-resmi-websitesi.com
-vaycasino-resmi1.com
-*.vaycasino-resmi1.com
 vaycasino-resmigir2026.com
 *.vaycasino-resmigir2026.com
 vaycasino-resmigiris1.com
@@ -1327583,8 +1327125,6 @@ vdcasino.uno
 *.vdcasino.uno
 vdcasino.us
 *.vdcasino.us
-vdcasino0466.com
-*.vdcasino0466.com
 vdcasino0491.com
 *.vdcasino0491.com
 vdcasino1.xyz
@@ -1327599,8 +1327139,6 @@ vdcasino1021.com
 *.vdcasino1021.com
 vdcasino1023.com
 *.vdcasino1023.com
-vdcasino1024.com
-*.vdcasino1024.com
 vdcasino1026.com
 *.vdcasino1026.com
 vdcasino103.com
@@ -1329623,6 +1329161,8 @@ vegasinocasino.biz
 *.vegasinocasino.biz
 vegasinocasino.co.nl
 *.vegasinocasino.co.nl
+vegasinocasino.online
+*.vegasinocasino.online
 vegasinocasino.pro
 *.vegasinocasino.pro
 vegasinocasino.sk
@@ -1330343,8 +1329883,6 @@ vegasslots-online.online
 *.vegasslots-online.online
 vegasslots-tr.com
 *.vegasslots-tr.com
-vegasslots.bar
-*.vegasslots.bar
 vegasslots.best
 *.vegasslots.best
 vegasslots.blog
@@ -1334755,16 +1334293,12 @@ verabeto.com
 *.verabeto.com
 verabets-br.com
 *.verabets-br.com
-verabets.app
-*.verabets.app
 verabetsbr.com
 *.verabetsbr.com
 veracyber.fr
 *.veracyber.fr
 verajocasinobet.xyz
 *.verajocasinobet.xyz
-verajohn-casino-de.com
-*.verajohn-casino-de.com
 verajohn-casino.com
 *.verajohn-casino.com
 verajohn-casino.com.pl
@@ -1335791,6 +1335325,8 @@ verifonline-win.site
 *.verifonline-win.site
 verifybetting.xyz
 *.verifybetting.xyz
+verifycasino.xyz
+*.verifycasino.xyz
 verifycasinolicence.com
 *.verifycasinolicence.com
 verkkobingo.net
@@ -1335981,8 +1335517,6 @@ versuscasino.top
 *.versuscasino.top
 versuscasinoteam.com
 *.versuscasinoteam.com
-versusslots.com
-*.versusslots.com
 versutuspoker.com
 *.versutuspoker.com
 vert-bet.top
@@ -1336485,8 +1336019,6 @@ vf79.casino
 *.vf79.casino
 vf8.casino
 *.vf8.casino
-vf88.casino
-*.vf88.casino
 vf888.casino
 *.vf888.casino
 vf99.casino
@@ -1336567,8 +1336099,6 @@ vg898.com
 *.vg898.com
 vg9.casino
 *.vg9.casino
-vg99.casino
-*.vg99.casino
 vg99.com
 *.vg99.com
 vg99.poker
@@ -1343391,8 +1342921,6 @@ vivabet999-scarf.com
 *.vivabet999-scarf.com
 vivabets-casino.com
 *.vivabets-casino.com
-vivabets.net
-*.vivabets.net
 vivacasino239.com
 *.vivacasino239.com
 vivacasino725.com
@@ -1343499,8 +1343027,6 @@ vivaslots.app
 *.vivaslots.app
 vivaslots.pro
 *.vivaslots.pro
-vivaslots.vin
-*.vivaslots.vin
 vivaslotsvegas.click
 *.vivaslotsvegas.click
 vivaslotsvegas.com
@@ -1343705,6 +1343231,8 @@ vizebet-net.online
 *.vizebet-net.online
 vizebet.com
 *.vizebet.com
+vizebet125.com
+*.vizebet125.com
 vizebet126.com
 *.vizebet126.com
 vizebet127.com
@@ -1344385,8 +1343913,6 @@ vn678wincasino.com
 *.vn678wincasino.com
 vn678winwin.com
 *.vn678winwin.com
-vn68.casino
-*.vn68.casino
 vn682.com
 *.vn682.com
 vn68casino.xyz
@@ -1346511,8 +1346037,6 @@ vodka-casino92.com
 *.vodka-casino92.com
 vodka-casino920.fun
 *.vodka-casino920.fun
-vodka-casino94.com
-*.vodka-casino94.com
 vodka-casino976.top
 *.vodka-casino976.top
 vodka-casino977.buzz
@@ -1371085,8 +1370609,6 @@ win-gram.club
 *.win-gram.club
 win-gram.free
 *.win-gram.free
-win-gram.fun
-*.win-gram.fun
 win-gram.now
 *.win-gram.now
 win-gram.pics
@@ -1384307,8 +1383829,6 @@ winning4.io
 *.winning4.io
 winning8.plus
 *.winning8.plus
-winningbets.app
-*.winningbets.app
 winningbets.xyz
 *.winningbets.xyz
 winningbig-themovie.com
@@ -1386059,8 +1385579,6 @@ winplace-nlcass.website
 *.winplace-nlcass.website
 winplace-official.com
 *.winplace-official.com
-winplace-official.net
-*.winplace-official.net
 winplace-play.org
 *.winplace-play.org
 winplace-schweiz.com
@@ -1396603,8 +1396121,6 @@ wnbets.shop
 *.wnbets.shop
 wnc.casino
 *.wnc.casino
-wnc100.com
-*.wnc100.com
 wne88.casino
 *.wne88.casino
 wng.casino
@@ -1396673,8 +1396189,6 @@ wns666g.com
 *.wns666g.com
 wns666i.com
 *.wns666i.com
-wns666j.com
-*.wns666j.com
 wns8001.com
 *.wns8001.com
 wns8812.com
@@ -1398157,8 +1397671,6 @@ woocasino-new-zealand.com
 *.woocasino-new-zealand.com
 woocasino-official.com
 *.woocasino-official.com
-woocasino-online-au.com
-*.woocasino-online-au.com
 woocasino-online-ca.com
 *.woocasino-online-ca.com
 woocasino-online.website
@@ -1399217,8 +1398729,6 @@ wowbet-01983.pro
 *.wowbet-01983.pro
 wowbet-03189.top
 *.wowbet-03189.top
-wowbet-09961.top
-*.wowbet-09961.top
 wowbet-11.com
 *.wowbet-11.com
 wowbet-11.org
@@ -1404409,8 +1403919,6 @@ xbets.bid
 *.xbets.bid
 xbets.com.br
 *.xbets.com.br
-xbets.onl
-*.xbets.onl
 xbets.org
 *.xbets.org
 xbets.pro
@@ -1407081,8 +1406589,6 @@ xpay168.biz
 *.xpay168.biz
 xpbet.casino
 *.xpbet.casino
-xpbets.app
-*.xpbets.app
 xpbets.xyz
 *.xpbets.xyz
 xpbetss.com
@@ -1407811,10 +1407317,6 @@ xty119.com
 *.xty119.com
 xty16.com
 *.xty16.com
-xty23.com
-*.xty23.com
-xty24.com
-*.xty24.com
 xty29.com
 *.xty29.com
 xty661.com
@@ -1413035,8 +1412537,6 @@ yepcasino-ro.org
 *.yepcasino-ro.org
 yepcasino-rom.com
 *.yepcasino-rom.com
-yepcasino-romania.ro
-*.yepcasino-romania.ro
 yepcasino-se.net
 *.yepcasino-se.net
 yepcasino-se.online
@@ -1420905,6 +1420405,8 @@ yv80xuw2.com
 *.yv80xuw2.com
 yv88.casino
 *.yv88.casino
+yvcasino.com
+*.yvcasino.com
 yvcssc.xyz
 *.yvcssc.xyz
 yvibet-casino.com
@@ -1422435,8 +1421937,6 @@ zanaflex.live
 *.zanaflex.live
 zanbets.xyz
 *.zanbets.xyz
-zanderbets.com
-*.zanderbets.com
 zandsculpturen-winterswijk.com
 *.zandsculpturen-winterswijk.com
 zanga-bet.com
@@ -1423313,8 +1422813,6 @@ zebra555.bet
 *.zebra555.bet
 zebra88-casino.com
 *.zebra88-casino.com
-zebrabets.app
-*.zebrabets.app
 zebrabingo-casino.com
 *.zebrabingo-casino.com
 zebrabingo.casino
@@ -1427377,6 +1426875,8 @@ zolo-bet.com
 *.zolo-bet.com
 zolobet.pro
 *.zolobet.pro
+zolobetcasino.nl
+*.zolobetcasino.nl
 zoloftp.com
 *.zoloftp.com
 zoloto-casino-3s8.top
@@ -1430743,8 +1430243,6 @@ zynox24-win.com
 *.zynox24-win.com
 zyntaracasino.com
 *.zyntaracasino.com
-zynx-casino.com.ro
-*.zynx-casino.com.ro
 zypwin-club.com
 *.zypwin-club.com
 zypwin-game.com
@@ -1431009,6 +1430507,8 @@ zzr.casino
 *.zzr.casino
 zzr168.com
 *.zzr168.com
+zzrzzs.xyz
+*.zzrzzs.xyz
 zzs.casino
 *.zzs.casino
 zzsjyg.com
