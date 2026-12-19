@@ -1,10 +1,8 @@
 # Title: EazyLife Brand - Windows & Office Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.12.1115
-# Count: 400
+# Version: 2026.12.19.0041
+# Count: 401
 # Sources: HaGeZi Native Windows & Office
 
-75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
-*.75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 a-ring-fallback.msedge.net
 *.a-ring-fallback.msedge.net
 a-ring.msedge.net
@@ -399,6 +397,8 @@ js.cdn.applicationinsights.io
 *.js.cdn.applicationinsights.io
 js.monitor.azure.com
 *.js.monitor.azure.com
+js.monitor.azure.com.homeonair.net
+*.js.monitor.azure.com.homeonair.net
 js0.cdn.applicationinsights.io
 *.js0.cdn.applicationinsights.io
 js0.tst.applicationinsights.io
@@ -439,6 +439,8 @@ measure.office.com
 *.measure.office.com
 measure.office.com.akamaized.net
 *.measure.office.com.akamaized.net
+measure.office.com.homeonair.net
+*.measure.office.com.homeonair.net
 measure.office.net
 *.measure.office.net
 measure.office.net.edgesuite.net
@@ -447,6 +449,8 @@ measure.office.net.homeonair.net
 *.measure.office.net.homeonair.net
 measure.office.net.intern.schreinereistumpf.de
 *.measure.office.net.intern.schreinereistumpf.de
+measure.office.net.wifi.microdoc.com
+*.measure.office.net.wifi.microdoc.com
 metric.appex-rf.msn.com
 *.metric.appex-rf.msn.com
 mobileads.msn.com
@@ -691,8 +695,6 @@ stjjp.msn.com
 *.stjjp.msn.com
 swiftanalyticsprod.servicebus.windows.net
 *.swiftanalyticsprod.servicebus.windows.net
-t-ring-fallback-s2.msedge.net
-*.t-ring-fallback-s2.msedge.net
 t-ring-fallback.msedge.net
 *.t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net

@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - Oppo & Realme Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.07.2123
+! Version: 2026.12.19.0041
 ! Expires: 1 day
-! Total Unique Domains: 514
+! Total Unique Domains: 512
 ! Sources: HaGeZi Native Oppo & Realme
 ! --------------------------------------------------
 
@@ -56,8 +56,6 @@
 ||appconf-ocs-us.heytapdl.com^
 ||appconf-sgp.heytapdl.com^
 ||appconf.heytapdownload.com^
-||bdapi-ads-in.heytapmobile.com^
-||bdapi-ads-sg.heytapmobile.com^
 ||br.ekatox.com^
 ||browser-api-au.heytapmobile.com^
 ||browser-api-br.heytapmobile.com^

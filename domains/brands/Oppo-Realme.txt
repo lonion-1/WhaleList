@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Oppo & Realme Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.07.2123
-# Count: 514
+# Version: 2026.12.19.0041
+# Count: 512
 # Sources: HaGeZi Native Oppo & Realme
 
 ad-growth-in.heytapmobile.com
@@ -101,10 +101,6 @@ appconf-sgp.heytapdl.com
 *.appconf-sgp.heytapdl.com
 appconf.heytapdownload.com
 *.appconf.heytapdownload.com
-bdapi-ads-in.heytapmobile.com
-*.bdapi-ads-in.heytapmobile.com
-bdapi-ads-sg.heytapmobile.com
-*.bdapi-ads-sg.heytapmobile.com
 br.ekatox.com
 *.br.ekatox.com
 browser-api-au.heytapmobile.com

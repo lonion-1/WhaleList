@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Apple Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.10.0947
-# Count: 98
+# Version: 2026.12.19.0041
+# Count: 97
 # Sources: HaGeZi Native Apple
 
 acfeedbackws.icloud.com
@@ -79,8 +79,6 @@ iadsdk.apple.com
 *.iadsdk.apple.com
 iadsdk.apple.com.akadns.net
 *.iadsdk.apple.com.akadns.net
-iadsdk.apple.com.edgekey.net
-*.iadsdk.apple.com.edgekey.net
 iadworkbench.apple.com
 *.iadworkbench.apple.com
 idiagnostics-mdn1.apple.com
