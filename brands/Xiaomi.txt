@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - Xiaomi Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.12.1115
+! Version: 2026.12.19.2355
 ! Expires: 1 day
-! Total Unique Domains: 364
+! Total Unique Domains: 365
 ! Sources: HaGeZi Native Xiaomi
 ! --------------------------------------------------
 
@@ -247,6 +247,7 @@
 ||nl.rcd.ptqy.gitv.tv^
 ||nl.tv.global.mi.com^
 ||notice.game.xiaomi.com^
+||nr.mi.com^
 ||o2o.api.xiaomi.com^
 ||openapi.vip.ptqy.gitv.tv^
 ||ota.cdn.pandora.xiaomi.com^

@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Xiaomi Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.12.1115
-# Count: 364
+# Version: 2026.12.19.2355
+# Count: 365
 # Sources: HaGeZi Native Xiaomi
 
 11-c3.bigdata.ctc.neo.xiaomi.com
@@ -483,6 +483,8 @@ nl.tv.global.mi.com
 *.nl.tv.global.mi.com
 notice.game.xiaomi.com
 *.notice.game.xiaomi.com
+nr.mi.com
+*.nr.mi.com
 o2o.api.xiaomi.com
 *.o2o.api.xiaomi.com
 openapi.vip.ptqy.gitv.tv
