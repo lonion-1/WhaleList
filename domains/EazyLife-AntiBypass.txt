@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.21.0031
-# Count: 15430
+# Version: 2026.12.21.2123
+# Count: 15437
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -1373,6 +1373,8 @@
 *.55qs293t.com
 5656io.easterndns.com
 *.5656io.easterndns.com
+56634.ir.meli-n13.info
+*.56634.ir.meli-n13.info
 56rah0pl8g.execute-api.us-east-1.amazonaws.com
 *.56rah0pl8g.execute-api.us-east-1.amazonaws.com
 57-188-496.57.bujanoci.net
@@ -2253,6 +2255,8 @@ adblock.krctech.dev
 *.adblock.krctech.dev
 adblock.leenit.kr
 *.adblock.leenit.kr
+adblock.mask.ad
+*.adblock.mask.ad
 adblock.mydns.network
 *.adblock.mydns.network
 adblock.renedis.nl
@@ -2311,6 +2315,8 @@ adg-home.duckdns.org
 *.adg-home.duckdns.org
 adg-nl.h4nt3r.com
 *.adg-nl.h4nt3r.com
+adg-s1.delton.site
+*.adg-s1.delton.site
 adg-s2.delton.site
 *.adg-s2.delton.site
 adg-s3.delton.site
@@ -2359,6 +2365,8 @@ adg.twilightparadox.com
 *.adg.twilightparadox.com
 adg.yybyy.wiki
 *.adg.yybyy.wiki
+adg1.minhtuan.name.vn
+*.adg1.minhtuan.name.vn
 adg5yvi.ngatngay.net
 *.adg5yvi.ngatngay.net
 adgaurd.kazhdom.ir
@@ -2407,6 +2415,8 @@ adguard-vpn.com
 *.adguard-vpn.com
 adguard-vpn.online
 *.adguard-vpn.online
+adguard.0325.ru
+*.adguard.0325.ru
 adguard.134514.xyz
 *.adguard.134514.xyz
 adguard.19151120.xyz
@@ -2517,6 +2527,8 @@ adguard.eyadmojahed.ddnsgeek.com
 *.adguard.eyadmojahed.ddnsgeek.com
 adguard.fam-rodenburg.nl
 *.adguard.fam-rodenburg.nl
+adguard.fraiss-kollmanitsch.at
+*.adguard.fraiss-kollmanitsch.at
 adguard.frece.de
 *.adguard.frece.de
 adguard.gambini.org
@@ -2589,6 +2601,8 @@ adguard.llf520.dpdns.org
 *.adguard.llf520.dpdns.org
 adguard.londonwebnerd.cloud
 *.adguard.londonwebnerd.cloud
+adguard.lubchenkoys.ru
+*.adguard.lubchenkoys.ru
 adguard.lucarius.nl
 *.adguard.lucarius.nl
 adguard.maison.gifino.fr
@@ -3189,6 +3203,8 @@ alarmstat.click
 *.alarmstat.click
 aldai.link
 *.aldai.link
+alderridge.brenktech.com
+*.alderridge.brenktech.com
 alex-dns-87.duckdns.org
 *.alex-dns-87.duckdns.org
 alex-vpn.com
@@ -3379,6 +3395,8 @@ ananas-ns2.duckdns.org
 *.ananas-ns2.duckdns.org
 anatanishadow.easterndns.com
 *.anatanishadow.easterndns.com
+anchorcoral.heronglade.space
+*.anchorcoral.heronglade.space
 anchorfree.net
 *.anchorfree.net
 anchorjade.silkgalaxy.click
@@ -3701,8 +3719,6 @@ appsdl.org
 *.appsdl.org
 appshost.us
 *.appshost.us
-apptopay.xyz
-*.apptopay.xyz
 aproxy.com
 *.aproxy.com
 aptvpn.org
@@ -3835,6 +3851,8 @@ ash.yt
 *.ash.yt
 ash6.com
 *.ash6.com
+ashbrook.paperteapot.com
+*.ashbrook.paperteapot.com
 ashixu.ggff.net
 *.ashixu.ggff.net
 ashnet.cc
@@ -4217,8 +4235,6 @@ baxtri.ru
 *.baxtri.ru
 bay15s.com
 *.bay15s.com
-baypath.valencaroast.com
-*.baypath.valencaroast.com
 bazooki-infra.dev
 *.bazooki-infra.dev
 bb42.ir.meli-n13.info
@@ -4973,6 +4989,8 @@ bigquerycdn.com
 *.bigquerycdn.com
 bikeshopthe.org
 *.bikeshopthe.org
+bimeh.my-moon.co.uk
+*.bimeh.my-moon.co.uk
 bingojiasu.com
 *.bingojiasu.com
 binhexsolutions.co.uk
@@ -6033,8 +6051,6 @@ cheddar-chute.com
 *.cheddar-chute.com
 cheesestorecedarhurst.com
 *.cheesestorecedarhurst.com
-cherrylark.heronglade.space
-*.cherrylark.heronglade.space
 cherrystone.valencaroast.com
 *.cherrystone.valencaroast.com
 chester.run
@@ -6129,6 +6145,8 @@ citizenvpn.com
 *.citizenvpn.com
 citrik.design
 *.citrik.design
+citrus.brenktech.com
+*.citrus.brenktech.com
 civiclearncenter.com
 *.civiclearncenter.com
 cj1k.net
@@ -6205,8 +6223,6 @@ classroom-a.wan64.de
 *.classroom-a.wan64.de
 classroom-b.wan64.de
 *.classroom-b.wan64.de
-classroom.broomleigh.org
-*.classroom.broomleigh.org
 classroom.haoqiw.com
 *.classroom.haoqiw.com
 classroom.ipv64.de
@@ -6487,6 +6503,8 @@ consistencyvpn.xyz
 *.consistencyvpn.xyz
 consumervpn.trendmicro.com
 *.consumervpn.trendmicro.com
+contact.40spb.uk
+*.contact.40spb.uk
 contassh.com
 *.contassh.com
 contentabc.com
@@ -8315,8 +8333,6 @@ dlhkand.cn
 *.dlhkand.cn
 dlmc5bmayr4mg.cloudfront.net
 *.dlmc5bmayr4mg.cloudfront.net
-dlrurvql.work
-*.dlrurvql.work
 dlzbtksc33i7k.cloudfront.net
 *.dlzbtksc33i7k.cloudfront.net
 dm46l3i5mnhr0.cloudfront.net
@@ -8377,6 +8393,10 @@ dns-family.adguard.com
 *.dns-family.adguard.com
 dns-family.esegece.com
 *.dns-family.esegece.com
+dns-filter.fmt-2.serverforge.org
+*.dns-filter.fmt-2.serverforge.org
+dns-filter.serverforge.org
+*.dns-filter.serverforge.org
 dns-fra.imo.im
 *.dns-fra.imo.im
 dns-free.link
@@ -8555,6 +8575,8 @@ dns.albony.xyz
 *.dns.albony.xyz
 dns.aliyun.com
 *.dns.aliyun.com
+dns.alkhateb.de
+*.dns.alkhateb.de
 dns.alloxr.info
 *.dns.alloxr.info
 dns.almir1904.eu
@@ -8869,6 +8891,8 @@ dns.deltain.ru
 *.dns.deltain.ru
 dns.demon-inc.tw
 *.dns.demon-inc.tw
+dns.deuzenne.net
+*.dns.deuzenne.net
 dns.dev-umbrellagov.com
 *.dns.dev-umbrellagov.com
 dns.dewei.dev
@@ -9883,6 +9907,8 @@ dns.rgnv.dev
 *.dns.rgnv.dev
 dns.rhscz.eu
 *.dns.rhscz.eu
+dns.rhz.bid
+*.dns.rhz.bid
 dns.rin.sh
 *.dns.rin.sh
 dns.rinux.win
@@ -11403,6 +11429,8 @@ dowhitewhale.com
 *.dowhitewhale.com
 dowindows.net
 *.dowindows.net
+download.antenna-mzt.live
+*.download.antenna-mzt.live
 download.flight.abrdns.com
 *.download.flight.abrdns.com
 downloadhiro.app
@@ -11685,8 +11713,6 @@ e23a.mooo.com
 *.e23a.mooo.com
 e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com
 *.e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com
-e3fand.fesgheli.co.uk
-*.e3fand.fesgheli.co.uk
 e5e8c12377d6919126cc1ba7be0c410e.top
 *.e5e8c12377d6919126cc1ba7be0c410e.top
 e5v4.duckdns.org
@@ -12597,6 +12623,8 @@ fakeip.org
 *.fakeip.org
 falais.com
 *.falais.com
+falcon.brenktech.com
+*.falcon.brenktech.com
 fallbreaksover.info.north-kazakhstan.su.cdn.cloudflare.net
 *.fallbreaksover.info.north-kazakhstan.su.cdn.cloudflare.net
 fallin.app
@@ -13517,14 +13545,10 @@ fontsgoogleapis.net
 *.fontsgoogleapis.net
 fooksun.xyz
 *.fooksun.xyz
-for-iran.goooalir.co.uk
-*.for-iran.goooalir.co.uk
 for-privacy.net
 *.for-privacy.net
 for.my.subscribers.gg.schools.l5.ca
 *.for.my.subscribers.gg.schools.l5.ca
-for.you.goooalir.co.uk
-*.for.you.goooalir.co.uk
 force.delystigemusikanter.com
 *.force.delystigemusikanter.com
 foreground.work
@@ -13979,8 +14003,6 @@ g55.online
 *.g55.online
 g7y.ooguy.com
 *.g7y.ooguy.com
-gaallery.garden
-*.gaallery.garden
 gabrielantuneso.lat
 *.gabrielantuneso.lat
 gabstorm.com
@@ -17141,8 +17163,6 @@ jobixtetoyuri.ames.website
 *.jobixtetoyuri.ames.website
 jobjapan.com
 *.jobjapan.com
-jobs.bostoncareercounselor.com
-*.jobs.bostoncareercounselor.com
 joebidenisgay.giize.com
 *.joebidenisgay.giize.com
 johnbingofelden.org
@@ -18397,6 +18417,8 @@ largero.com
 *.largero.com
 largestudyguide.com
 *.largestudyguide.com
+lark.sorrelbay.xyz
+*.lark.sorrelbay.xyz
 larkin.wang
 *.larkin.wang
 larp.foundation
@@ -18911,8 +18933,6 @@ lonmq6.xyz
 *.lonmq6.xyz
 look.xshentx.org
 *.look.xshentx.org
-lookingfora-job.com.bostoncareercounselor.com
-*.lookingfora-job.com.bostoncareercounselor.com
 loomjolt.com
 *.loomjolt.com
 looseforbid.com
@@ -19069,6 +19089,8 @@ m7x2hdre.com
 *.m7x2hdre.com
 m9ynqi6d.com
 *.m9ynqi6d.com
+ma.thislife.bostoncareercounselor.com
+*.ma.thislife.bostoncareercounselor.com
 mabuktogel.builders
 *.mabuktogel.builders
 mabuktogel.business
@@ -19267,6 +19289,8 @@ mathhelp123.pages.dev
 *.mathhelp123.pages.dev
 mathisawesome.lol
 *.mathisawesome.lol
+mathisli.fe.bostoncareercounselor.com
+*.mathisli.fe.bostoncareercounselor.com
 mathisveryfun.theworkpc.com
 *.mathisveryfun.theworkpc.com
 mathlearning.tech
@@ -19285,8 +19309,8 @@ matorian.pro
 *.matorian.pro
 matrixvpn.net
 *.matrixvpn.net
-matrixxx.vip
-*.matrixxx.vip
+matrixxx.wtf
+*.matrixxx.wtf
 mavalleenumerique.hopto.org
 *.mavalleenumerique.hopto.org
 mavotek.xyz
@@ -19365,8 +19389,6 @@ media.davay.click
 *.media.davay.click
 media.kimt.click
 *.media.kimt.click
-media.mkim.click
-*.media.mkim.click
 media.network
 *.media.network
 media.rabotaet.online
@@ -19573,6 +19595,8 @@ missionjesus.net
 *.missionjesus.net
 mist.brenktech.com
 *.mist.brenktech.com
+mist.tarvenlogic.com
+*.mist.tarvenlogic.com
 misty-pine-inn.com
 *.misty-pine-inn.com
 mixing.run
@@ -19595,8 +19619,6 @@ mlst-static.b-cdn.net
 *.mlst-static.b-cdn.net
 mm.unstop.cloudns.ch
 *.mm.unstop.cloudns.ch
-mmd.mci.abrdns.com
-*.mmd.mci.abrdns.com
 mnqwscym.com
 *.mnqwscym.com
 mnsvless.ikwb.com
@@ -19839,8 +19861,6 @@ morgenegg.duckdns.org
 *.morgenegg.duckdns.org
 morivpn.online
 *.morivpn.online
-mosssky.dornavolt.com
-*.mosssky.dornavolt.com
 moto.adg.siudzinski.net
 *.moto.adg.siudzinski.net
 motor-cycle-part.org
@@ -19891,10 +19911,14 @@ msudom.com
 *.msudom.com
 mt13.telehelp.one
 *.mt13.telehelp.one
+mt3.vormx.xyz
+*.mt3.vormx.xyz
 mtagprox.com
 *.mtagprox.com
 mtpro.xyz
 *.mtpro.xyz
+mtproto.online
+*.mtproto.online
 mtproxy.mom
 *.mtproxy.mom
 mtyrqg.com
@@ -20199,8 +20223,6 @@ n7vh8i2u.com
 *.n7vh8i2u.com
 n8z7zwivjg.execute-api.us-east-1.amazonaws.com
 *.n8z7zwivjg.execute-api.us-east-1.amazonaws.com
-nab.goooalir.co.uk
-*.nab.goooalir.co.uk
 nahidontneed.help
 *.nahidontneed.help
 naichacloud.net
@@ -20323,6 +20345,8 @@ ncheckout.com
 *.ncheckout.com
 ncwcbfi.cn
 *.ncwcbfi.cn
+nd.knnomsk.ru
+*.nd.knnomsk.ru
 nd.lgprk.com
 *.nd.lgprk.com
 nda-vpn.com
@@ -21085,8 +21109,6 @@ o1cjxjqe.com
 *.o1cjxjqe.com
 o2comm-prd.norton.com
 *.o2comm-prd.norton.com
-oak.heronglade.space
-*.oak.heronglade.space
 oakdenet.com
 *.oakdenet.com
 oapahs.ipv64.net
@@ -21527,8 +21549,6 @@ own-kuailian.com.cn
 *.own-kuailian.com.cn
 owo.rawr.africa.com
 *.owo.rawr.africa.com
-owrqqrpeit5w.online
-*.owrqqrpeit5w.online
 oxylabs.io
 *.oxylabs.io
 oystervpn.com
@@ -21949,8 +21969,6 @@ pihole4.hoerli.net
 *.pihole4.hoerli.net
 pilor.net
 *.pilor.net
-pine.kestrobyte.com
-*.pine.kestrobyte.com
 pineappled.org
 *.pineappled.org
 pinelake.paperteapot.com
@@ -22239,6 +22257,8 @@ portal.app.dontdrinkthekoolaid.duckdns.org
 *.portal.app.dontdrinkthekoolaid.duckdns.org
 portal.dont-let-securly-block-this.duckdns.org
 *.portal.dont-let-securly-block-this.duckdns.org
+portal.flashspder.info
+*.portal.flashspder.info
 portbj.xyz
 *.portbj.xyz
 portbuddy.dev
@@ -22367,8 +22387,6 @@ printtools.us
 *.printtools.us
 prism.global.ssl.fastly.net
 *.prism.global.ssl.fastly.net
-prismiris.brenktech.com
-*.prismiris.brenktech.com
 privacy.io
 *.privacy.io
 privacy.network
@@ -22633,8 +22651,6 @@ proxy.gd
 *.proxy.gd
 proxy.hiddence.network
 *.proxy.hiddence.network
-proxy.irmnets.com
-*.proxy.irmnets.com
 proxy.kakeru.f5.si
 *.proxy.kakeru.f5.si
 proxy.nu
@@ -23975,8 +23991,6 @@ rubyarcade.pages.dev
 *.rubyarcade.pages.dev
 rubyfish.cn
 *.rubyfish.cn
-rubysage.heronglade.space
-*.rubysage.heronglade.space
 rudmoain.co.uk
 *.rudmoain.co.uk
 rudolphdesigns.com
@@ -24033,8 +24047,6 @@ rztlku.com
 *.rztlku.com
 s-haihu-bynyanko.easterndns.com
 *.s-haihu-bynyanko.easterndns.com
-s.cienceislife.bostoncareercounselor.com
-*.s.cienceislife.bostoncareercounselor.com
 s.hd440.de
 *.s.hd440.de
 s.idsam.com
@@ -24311,6 +24323,10 @@ schulhelfer-mathe-deutsch.de
 *.schulhelfer-mathe-deutsch.de
 scien.ceislife.bostoncareercounselor.com
 *.scien.ceislife.bostoncareercounselor.com
+scienc.eislife.bostoncareercounselor.com
+*.scienc.eislife.bostoncareercounselor.com
+science.islife.bostoncareercounselor.com
+*.science.islife.bostoncareercounselor.com
 science.mathforkids.buzz.cdn.cloudflare.net
 *.science.mathforkids.buzz.cdn.cloudflare.net
 science.sillygoose12.org
@@ -24329,8 +24345,6 @@ scienceisl.ife.bostoncareercounselor.com
 *.scienceisl.ife.bostoncareercounselor.com
 scienceislif.e.bostoncareercounselor.com
 *.scienceislif.e.bostoncareercounselor.com
-scienceislife.bostoncareercounselor.com
-*.scienceislife.bostoncareercounselor.com
 sciencenews.cc
 *.sciencenews.cc
 sciences.run
@@ -24397,6 +24411,8 @@ sec-tunnel.com
 *.sec-tunnel.com
 sec.iamninja.ru
 *.sec.iamninja.ru
+secdnsencr.duckdns.org
+*.secdnsencr.duckdns.org
 secretbrowser.net
 *.secretbrowser.net
 secrethifixie.com
@@ -24877,8 +24893,6 @@ sinkdns.nihatkalfazade.com
 *.sinkdns.nihatkalfazade.com
 sinovpn.com
 *.sinovpn.com
-sio3yd.cactostel.site
-*.sio3yd.cactostel.site
 sipidwnt.com
 *.sipidwnt.com
 sir90hl.com
@@ -25095,8 +25109,6 @@ softpirws.space
 *.softpirws.space
 softvpn.help
 *.softvpn.help
-soheil.goooalir.co.uk
-*.soheil.goooalir.co.uk
 sohex.xyz
 *.sohex.xyz
 soho-vpn.org
@@ -25177,6 +25189,8 @@ spbyjzu.cn
 *.spbyjzu.cn
 spearhead.bury.abrdns.com
 *.spearhead.bury.abrdns.com
+speed.runserver.co.uk
+*.speed.runserver.co.uk
 speedcat.info
 *.speedcat.info
 speedcatjc.com
@@ -25977,8 +25991,6 @@ tartanbahn.eu.org
 *.tartanbahn.eu.org
 tasknivol.com
 *.tasknivol.com
-tassian.goooalir.co.uk
-*.tassian.goooalir.co.uk
 taxif.us
 *.taxif.us
 tb2hgc4485.execute-api.us-east-1.amazonaws.com
@@ -26059,8 +26071,6 @@ terbiumon.top
 *.terbiumon.top
 terial.nofex-co.info
 *.terial.nofex-co.info
-termsnal.co.uk
-*.termsnal.co.uk
 test-4nr.pages.dev
 *.test-4nr.pages.dev
 test.143.sh
@@ -26139,6 +26149,8 @@ thanos.pleumkungz.com
 *.thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
 *.thanostheoldgrapeguy.lbry.ru
+thatswhattheywantyoutothink.bostoncareercounselor.com
+*.thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
 *.the-cloak.com
 the.simplecharity.com
@@ -27713,6 +27725,8 @@ vashvpn.help
 *.vashvpn.help
 vasiliysoldatkin.ru
 *.vasiliysoldatkin.ru
+vasya-dns.duckdns.org
+*.vasya-dns.duckdns.org
 vasya-sad.px.i81.ru
 *.vasya-sad.px.i81.ru
 vaultmint.cfd
@@ -27895,6 +27909,8 @@ villi.shurakenas.ru
 *.villi.shurakenas.ru
 vinny-stinks-like-dudu.com
 *.vinny-stinks-like-dudu.com
+violetaspen24.kozow.com
+*.violetaspen24.kozow.com
 vipdownloadmena.xyz
 *.vipdownloadmena.xyz
 vipfive.xyz
@@ -28907,8 +28923,6 @@ vundekra.com
 *.vundekra.com
 vusetc.com
 *.vusetc.com
-vv44.ir.ir.ir.meli-n12.info
-*.vv44.ir.ir.ir.meli-n12.info
 vvaaal.cn
 *.vvaaal.cn
 vvnpb.com
@@ -30455,6 +30469,8 @@ yy.in6.to
 *.yy.in6.to
 yyd2nijb.com
 *.yyd2nijb.com
+yyfdchiyf.co.uk
+*.yyfdchiyf.co.uk
 yyg.ink
 *.yyg.ink
 yyrfn.com
@@ -30747,8 +30763,6 @@ znselxsz.com
 *.znselxsz.com
 zoihvj9m.com
 *.zoihvj9m.com
-zone51.online
-*.zone51.online
 zone51.website
 *.zone51.website
 zonevpn.com
