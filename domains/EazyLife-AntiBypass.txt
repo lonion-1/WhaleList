@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.26.0119
-# Count: 15413
+# Version: 2026.12.26.2123
+# Count: 15397
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -3581,24 +3581,16 @@ aoxlite.s3.ap-east-1.amazonaws.com
 *.aoxlite.s3.ap-east-1.amazonaws.com
 aoxnetwork.com
 *.aoxnetwork.com
-aoxnetwork.net
-*.aoxnetwork.net
 aoxnetwork.org
 *.aoxnetwork.org
 aoxquest.com
 *.aoxquest.com
 aoxsave.cc
 *.aoxsave.cc
-aoxshare.net
-*.aoxshare.net
 aoxspeed.cc
 *.aoxspeed.cc
 aoxspeed.net
 *.aoxspeed.net
-aoxtech.cc
-*.aoxtech.cc
-aoxvnet.com
-*.aoxvnet.com
 aoxvpn.co
 *.aoxvpn.co
 aoxvpn.com
@@ -8065,8 +8057,6 @@ deli-canzone.com
 *.deli-canzone.com
 demon.azurewebsites.net
 *.demon.azurewebsites.net
-demonzero.space
-*.demonzero.space
 demy.name
 *.demy.name
 den9ve73l4rwc.cloudfront.net
@@ -11141,8 +11131,6 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
-doh.yspv.ru
-*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -13857,10 +13845,6 @@ frigginpacketyo.global.ssl.fastly.net
 *.frigginpacketyo.global.ssl.fastly.net
 frigginpaketyo.global.ssl.fastly.net
 *.frigginpaketyo.global.ssl.fastly.net
-frittledb.bostoncareercounselor.com
-*.frittledb.bostoncareercounselor.com
-frittledsocool.bostoncareercounselor.com
-*.frittledsocool.bostoncareercounselor.com
 frkn.frkn.cloud
 *.frkn.frkn.cloud
 frog.dns.qwer.pw
@@ -13873,8 +13857,6 @@ frogiee1stoolbox.eu.org
 *.frogiee1stoolbox.eu.org
 frogieeisback-edu.zone.id
 *.frogieeisback-edu.zone.id
-frogierecatontop.shop
-*.frogierecatontop.shop
 frogies.global.ssl.fastly.net
 *.frogies.global.ssl.fastly.net
 frogiesarcade.com
@@ -16381,8 +16363,6 @@ ignify.co.uk
 *.ignify.co.uk
 iguoniejichang.com
 *.iguoniejichang.com
-ihaveadream.bostoncareercounselor.com
-*.ihaveadream.bostoncareercounselor.com
 ihcloud.cc
 *.ihcloud.cc
 ihctw.synology.me
@@ -17443,8 +17423,6 @@ kaiwu.xyz
 *.kaiwu.xyz
 kaixincloud.top
 *.kaixincloud.top
-kaka3yd.cactostel.site
-*.kaka3yd.cactostel.site
 kakaduvpn.blog
 *.kakaduvpn.blog
 kakawka05.duckdns.org
@@ -18667,8 +18645,6 @@ libertyvpn.net
 *.libertyvpn.net
 libertyvpn.org
 *.libertyvpn.org
-library.bostoncareercounselor.com
-*.library.bostoncareercounselor.com
 libredns.gr
 *.libredns.gr
 librevpn.org
@@ -20369,8 +20345,6 @@ neibu.911s5.net
 *.neibu.911s5.net
 nekobox.tools
 *.nekobox.tools
-nekoray.help
-*.nekoray.help
 nekoray.org
 *.nekoray.org
 nelsonleung.org
@@ -22239,8 +22213,6 @@ pork.icu
 *.pork.icu
 pork.immo
 *.pork.immo
-porkssr.com
-*.porkssr.com
 portal.app.dontdrinkthekoolaid.duckdns.org
 *.portal.app.dontdrinkthekoolaid.duckdns.org
 portal.dont-let-securly-block-this.duckdns.org
@@ -22395,8 +22367,6 @@ privado.wtf
 *.privado.wtf
 privadovpn.com
 *.privadovpn.com
-privadovpn.lol
-*.privadovpn.lol
 privana.ru
 *.privana.ru
 private-personal.duckdns.org
@@ -24043,8 +24013,6 @@ s18sef67.com
 *.s18sef67.com
 s2.d3mik.ru
 *.s2.d3mik.ru
-s2.eniqx.online
-*.s2.eniqx.online
 s2wd5kbq.com
 *.s2wd5kbq.com
 s3-oregon-1.s3-us-west-2.amazonaws.com
@@ -25203,6 +25171,8 @@ speedycdn.space
 *.speedycdn.space
 speedycdn.xyz
 *.speedycdn.xyz
+speedyth.com
+*.speedyth.com
 spells.myaddr.dev
 *.spells.myaddr.dev
 spicevpn.com
@@ -25549,8 +25519,6 @@ study.englishpapers.online
 *.study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
 *.study.wiki-edu.xyz.cdn.cloudflare.net
-studystuff.bostoncareercounselor.com
-*.studystuff.bostoncareercounselor.com
 studysurf.com
 *.studysurf.com
 stufy.englishpapers.online
@@ -28783,6 +28751,8 @@ vpnzo-application.com
 *.vpnzo-application.com
 vpork.com
 *.vpork.com
+vpr.lol
+*.vpr.lol
 vprskun.com
 *.vprskun.com
 vps-11cf82ff.vps.ovh.ca
@@ -30335,8 +30305,6 @@ yowus.html-5.me
 *.yowus.html-5.me
 yoyovpn.org
 *.yoyovpn.org
-yozoragames.mills-family.us
-*.yozoragames.mills-family.us
 ypork.com
 *.ypork.com
 yrikse.com
