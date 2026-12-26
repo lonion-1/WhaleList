@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Windows & Office Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.19.0041
-# Count: 401
+# Version: 2026.12.26.0119
+# Count: 399
 # Sources: HaGeZi Native Windows & Office
 
 a-ring-fallback.msedge.net
@@ -447,8 +447,6 @@ measure.office.net.edgesuite.net
 *.measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
 *.measure.office.net.homeonair.net
-measure.office.net.intern.schreinereistumpf.de
-*.measure.office.net.intern.schreinereistumpf.de
 measure.office.net.wifi.microdoc.com
 *.measure.office.net.wifi.microdoc.com
 metric.appex-rf.msn.com
@@ -475,8 +473,6 @@ noc-visio-telemetry.officeapps.live.com
 *.noc-visio-telemetry.officeapps.live.com
 o.xbox.com
 *.o.xbox.com
-o365diagtelemetry.trafficmanager.net
-*.o365diagtelemetry.trafficmanager.net
 oca.microsoft.com
 *.oca.microsoft.com
 office-events-data.trafficmanager.net

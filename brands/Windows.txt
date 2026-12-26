@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - Windows & Office Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.19.0041
+! Version: 2026.12.26.0119
 ! Expires: 1 day
-! Total Unique Domains: 401
+! Total Unique Domains: 399
 ! Sources: HaGeZi Native Windows & Office
 ! --------------------------------------------------
 
@@ -229,7 +229,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
@@ -243,7 +242,6 @@
 ||nexxtv-events.servicebus.windows.net^
 ||noc-visio-telemetry.officeapps.live.com^
 ||o.xbox.com^
-||o365diagtelemetry.trafficmanager.net^
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^

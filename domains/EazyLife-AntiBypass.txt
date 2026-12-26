@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.25.2123
-# Count: 15422
+# Version: 2026.12.26.0119
+# Count: 15413
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -3395,8 +3395,6 @@ ams1.startpage.com
 *.ams1.startpage.com
 ams2.startpage.com
 *.ams2.startpage.com
-amvpn.help
-*.amvpn.help
 amysecure.com
 *.amysecure.com
 amytele.co
@@ -3577,8 +3575,6 @@ aoxlink.com
 *.aoxlink.com
 aoxlink.info
 *.aoxlink.info
-aoxlink.io
-*.aoxlink.io
 aoxlink.net
 *.aoxlink.net
 aoxlite.s3.ap-east-1.amazonaws.com
@@ -3689,8 +3685,6 @@ aportvpn.com
 *.aportvpn.com
 app-kuailian.cn
 *.app-kuailian.cn
-app-letsvpn.com
-*.app-letsvpn.com
 app.vincenzodimaro.it
 *.app.vincenzodimaro.it
 app.vincenzodimaro.it.cdn.cloudflare.net
@@ -6557,8 +6551,6 @@ cool-proxy.net
 *.cool-proxy.net
 coolblackboard.pages.dev
 *.coolblackboard.pages.dev
-coolervpn.help
-*.coolervpn.help
 coolpro.bloguinsports.com
 *.coolpro.bloguinsports.com
 cooluniverse-galaxy.zone.id
@@ -14259,6 +14251,8 @@ getcloak.com
 *.getcloak.com
 getdatafrom.top
 *.getdatafrom.top
+getdealsteal.com
+*.getdealsteal.com
 getdnsapi.net
 *.getdnsapi.net
 getexpress-vpn.company
@@ -18505,8 +18499,6 @@ learnbridge.institute
 *.learnbridge.institute
 learning.about.college.paulkelly.org
 *.learning.about.college.paulkelly.org
-learningaboutjob.bostoncareercounselor.com
-*.learningaboutjob.bostoncareercounselor.com
 learningmath.pages.dev
 *.learningmath.pages.dev
 learnjapanfilms.cc
@@ -22065,10 +22057,6 @@ planet-vpn-free.net
 *.planet-vpn-free.net
 planet-vpn-free.ru
 *.planet-vpn-free.ru
-planet-vpn-rus.com
-*.planet-vpn-rus.com
-planet-vpn-rus.net
-*.planet-vpn-rus.net
 planet-vpn.net
 *.planet-vpn.net
 planet-vpnfree.net
@@ -26501,8 +26489,6 @@ tor.r0cket.net
 *.tor.r0cket.net
 tor.vasi.li
 *.tor.vasi.li
-tor2web.fi
-*.tor2web.fi
 tor2web.io
 *.tor2web.io
 tor2web.it
@@ -29035,8 +29021,6 @@ we-make.org
 *.we-make.org
 weaang.co
 *.weaang.co
-wealthify.fr
-*.wealthify.fr
 weariron.com
 *.weariron.com
 wearproxy.com
@@ -29167,8 +29151,6 @@ weontoplmsbauchi.online
 *.weontoplmsbauchi.online
 weproxy.me
 *.weproxy.me
-werevpn.help
-*.werevpn.help
 westmgreen.com
 *.westmgreen.com
 wevpn.com

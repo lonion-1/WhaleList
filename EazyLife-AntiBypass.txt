@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.25.2123
+! Version: 2026.12.26.0119
 ! Expires: 1 day
-! Total Unique Domains: 15422
+! Total Unique Domains: 15413
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -1703,7 +1703,6 @@
 ||ams01-n.surf-p.com^
 ||ams1.startpage.com^
 ||ams2.startpage.com^
-||amvpn.help^
 ||amysecure.com^
 ||amytele.co^
 ||amytelecom.info^
@@ -1794,7 +1793,6 @@
 ||aoxjsq666.com^
 ||aoxlink.com^
 ||aoxlink.info^
-||aoxlink.io^
 ||aoxlink.net^
 ||aoxlite.s3.ap-east-1.amazonaws.com^
 ||aoxnetwork.com^
@@ -1850,7 +1848,6 @@
 ||apolloskeep.com^
 ||aportvpn.com^
 ||app-kuailian.cn^
-||app-letsvpn.com^
 ||app.vincenzodimaro.it^
 ||app.vincenzodimaro.it.cdn.cloudflare.net^
 ||app.wwwwwwgitlab.zaydstillhasbraindamage.duckdns.org^
@@ -3284,7 +3281,6 @@
 ||cookshowroom.org^
 ||cool-proxy.net^
 ||coolblackboard.pages.dev^
-||coolervpn.help^
 ||coolpro.bloguinsports.com^
 ||cooluniverse-galaxy.zone.id^
 ||coproxy.io^
@@ -7135,6 +7131,7 @@
 ||getclashn.org^
 ||getcloak.com^
 ||getdatafrom.top^
+||getdealsteal.com^
 ||getdnsapi.net^
 ||getexpress-vpn.company^
 ||getflclash.org^
@@ -9258,7 +9255,6 @@
 ||learnbla.org^
 ||learnbridge.institute^
 ||learning.about.college.paulkelly.org^
-||learningaboutjob.bostoncareercounselor.com^
 ||learningmath.pages.dev^
 ||learnjapanfilms.cc^
 ||learnrisepro.com^
@@ -11038,8 +11034,6 @@
 ||planet-free-vpn.net^
 ||planet-vpn-free.net^
 ||planet-vpn-free.ru^
-||planet-vpn-rus.com^
-||planet-vpn-rus.net^
 ||planet-vpn.net^
 ||planet-vpnfree.net^
 ||planetconfig.com^
@@ -13256,7 +13250,6 @@
 ||tor.eff.org^
 ||tor.r0cket.net^
 ||tor.vasi.li^
-||tor2web.fi^
 ||tor2web.io^
 ||tor2web.it^
 ||tor2web.ru^
@@ -14523,7 +14516,6 @@
 ||wdyserver.com^
 ||we-make.org^
 ||weaang.co^
-||wealthify.fr^
 ||weariron.com^
 ||wearproxy.com^
 ||weather-doc.com^
@@ -14589,7 +14581,6 @@
 ||welovescience123.duckdns.org^
 ||weontoplmsbauchi.online^
 ||weproxy.me^
-||werevpn.help^
 ||westmgreen.com^
 ||wevpn.com^
 ||wevz3b.xyz^

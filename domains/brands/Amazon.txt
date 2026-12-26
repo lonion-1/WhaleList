@@ -1,6 +1,6 @@
 # Title: EazyLife Brand - Amazon & Fire TV Native Telemetry Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.12.1115
-# Count: 375
+# Version: 2026.12.26.0119
+# Count: 374
 # Sources: HaGeZi Native Amazon & Fire TV
 
 3px.axp.amazon-adsystem.com
@@ -279,8 +279,6 @@ assoc-msdk-eu.amazon-adsystem.com
 *.assoc-msdk-eu.amazon-adsystem.com
 assoc-msdk-us.amazon-adsystem.com
 *.assoc-msdk-us.amazon-adsystem.com
-at-beta.amazon-adsystem.com
-*.at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 *.at-gamma-us-east.amazon-adsystem.com
 at-us-east.amazon-adsystem.com

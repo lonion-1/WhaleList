@@ -1,9 +1,9 @@
 ! Title: EazyLife Brand - Amazon & Fire TV Native Telemetry Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.12.1115
+! Version: 2026.12.26.0119
 ! Expires: 1 day
-! Total Unique Domains: 375
+! Total Unique Domains: 374
 ! Sources: HaGeZi Native Amazon & Fire TV
 ! --------------------------------------------------
 
@@ -145,7 +145,6 @@
 ||assoc-msdk-cn.amazon-adsystem.com^
 ||assoc-msdk-eu.amazon-adsystem.com^
 ||assoc-msdk-us.amazon-adsystem.com^
-||at-beta.amazon-adsystem.com^
 ||at-gamma-us-east.amazon-adsystem.com^
 ||at-us-east.amazon-adsystem.com^
 ||atfe.amazon-adsystem.com^
