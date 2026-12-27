@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.27.0056
-# Count: 15399
+# Version: 2026.12.27.2123
+# Count: 15392
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -1617,8 +1617,6 @@
 *.800vpns.com
 81.brudnowski.eu
 *.81.brudnowski.eu
-815moniquelane.cfd
-*.815moniquelane.cfd
 81i5s2ct.com
 *.81i5s2ct.com
 81xyz.brudnowski.eu
@@ -3607,8 +3605,6 @@ apache-iv.com
 *.apache-iv.com
 apamerican.govt.hu
 *.apamerican.govt.hu
-apexofficial.accesscam.org
-*.apexofficial.accesscam.org
 api-e413248b-endpoint.com
 *.api-e413248b-endpoint.com
 api-flowercloud.com
@@ -4405,8 +4401,6 @@ bebrochka.loan
 *.bebrochka.loan
 beechrowinteriordesign.com
 *.beechrowinteriordesign.com
-beenvpn.help
-*.beenvpn.help
 beepassvpn.com
 *.beepassvpn.com
 beepessupn.com
@@ -5351,8 +5345,6 @@ brightdata-app-production-app-bucket.s3.us-east-1.amazonaws.com
 *.brightdata-app-production-app-bucket.s3.us-east-1.amazonaws.com
 brightdata.com
 *.brightdata.com
-brightfuture.bostoncareercounselor.com
-*.brightfuture.bostoncareercounselor.com
 brightvpn.com
 *.brightvpn.com
 brightvpn.pro
@@ -6709,6 +6701,8 @@ cube.neubsi.at
 *.cube.neubsi.at
 cubixpvp.net
 *.cubixpvp.net
+cuckepiso.de
+*.cuckepiso.de
 cudahysdschoolwork.pages.dev
 *.cudahysdschoolwork.pages.dev
 cudfhbej.com
@@ -7959,8 +7953,6 @@ dd34.ru
 *.dd34.ru
 dd44ru5ogao8vagvww.ru
 *.dd44ru5ogao8vagvww.ru
-ddahmed.hi.bostoncareercounselor.com
-*.ddahmed.hi.bostoncareercounselor.com
 ddd.999369.xyz
 *.ddd.999369.xyz
 ddd.loukky.com
@@ -10199,8 +10191,6 @@ dns.vaguthu.mv
 *.dns.vaguthu.mv
 dns.vaioswolke.xyz
 *.dns.vaioswolke.xyz
-dns.valbatos.pro.vn
-*.dns.valbatos.pro.vn
 dns.valconnect.ru
 *.dns.valconnect.ru
 dns.vancrafter.click
@@ -10483,8 +10473,6 @@ dns2.bortus.io
 *.dns2.bortus.io
 dns2.cbio.top
 *.dns2.cbio.top
-dns2.cybrespace.net
-*.dns2.cybrespace.net
 dns2.digitale-gesellschaft.ch
 *.dns2.digitale-gesellschaft.ch
 dns2.fawz.de
@@ -11033,6 +11021,8 @@ doh.niyawe.de
 *.doh.niyawe.de
 doh.ntu.ssooss.win
 *.doh.ntu.ssooss.win
+doh.nudns.com
+*.doh.nudns.com
 doh.nukys.ca
 *.doh.nukys.ca
 doh.oco-lae.my.id
@@ -11129,6 +11119,8 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
+doh.yspv.ru
+*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -11723,8 +11715,6 @@ e0f.cx
 *.e0f.cx
 e105l6mnx3.execute-api.eu-west-3.amazonaws.com
 *.e105l6mnx3.execute-api.eu-west-3.amazonaws.com
-e23a.mooo.com
-*.e23a.mooo.com
 e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com
 *.e3ac1a31c1e0af5dfb466a96185dcb6857ae9751.com
 e5e8c12377d6919126cc1ba7be0c410e.top
@@ -12343,8 +12333,6 @@ endis.org
 *.endis.org
 endis.org.cdn.cloudflare.net
 *.endis.org.cdn.cloudflare.net
-endis.rest
-*.endis.rest
 endis.ydns.eu
 *.endis.ydns.eu
 endiscracker.loseyourip.com
@@ -14163,18 +14151,10 @@ genscorp.es
 *.genscorp.es
 geo.keepsolidcdn.com
 *.geo.keepsolidcdn.com
-geo.metryislife.bostoncareercounselor.com
-*.geo.metryislife.bostoncareercounselor.com
 geoguessr.lol
 *.geoguessr.lol
-geom.etryislife.bostoncareercounselor.com
-*.geom.etryislife.bostoncareercounselor.com
-geometry.islife.bostoncareercounselor.com
-*.geometry.islife.bostoncareercounselor.com
 geometrycalculatorhelprvhs.college
 *.geometrycalculatorhelprvhs.college
-geometryis.life.bostoncareercounselor.com
-*.geometryis.life.bostoncareercounselor.com
 geometryislife.bostoncareercounselor.com
 *.geometryislife.bostoncareercounselor.com
 geonix.com
@@ -14213,8 +14193,6 @@ get-xmore-link3s.com
 *.get-xmore-link3s.com
 get-xmore-links8.com
 *.get-xmore-links8.com
-get.bostoncareercounselor.com
-*.get.bostoncareercounselor.com
 getaccess.world
 *.getaccess.world
 getapp.today
@@ -16051,6 +16029,8 @@ hsselite.com
 *.hsselite.com
 hsu.plus
 *.hsu.plus
+hsy.t767.cn
+*.hsy.t767.cn
 hsyun.cloud
 *.hsyun.cloud
 hsyun.io
@@ -16129,6 +16109,8 @@ httpdns.pro
 *.httpdns.pro
 httpdns.push.oppomobile.com
 *.httpdns.push.oppomobile.com
+httpdns.seabank.co.id
+*.httpdns.seabank.co.id
 httpdns.volcengineapi.com
 *.httpdns.volcengineapi.com
 httpdns.yunxindns.com
@@ -16589,6 +16571,8 @@ interdoge.cfd
 *.interdoge.cfd
 interdoge.cfd.cdn.cloudflare.net
 *.interdoge.cfd.cdn.cloudflare.net
+interncloud.info
+*.interncloud.info
 internetcloak.com
 *.internetcloak.com
 internetfilterpayson.duckdns.org
@@ -18493,8 +18477,6 @@ leecurrylawfirm.com
 *.leecurrylawfirm.com
 leekemx.com
 *.leekemx.com
-leevpn.help
-*.leevpn.help
 leeway.uz
 *.leeway.uz
 lefkologicvpn.com
@@ -18693,6 +18675,8 @@ limitlessproxy.com
 *.limitlessproxy.com
 limpvpn.com
 *.limpvpn.com
+linar.monster
+*.linar.monster
 linbei.net
 *.linbei.net
 lindsay.run
@@ -19139,6 +19123,8 @@ manager.iaubpanel.info
 *.manager.iaubpanel.info
 manchaland.clubskunk.com
 *.manchaland.clubskunk.com
+mangavpn.com
+*.mangavpn.com
 mangojiasu.com
 *.mangojiasu.com
 mangom-kangom.info
@@ -19613,6 +19599,8 @@ mockblock.com
 *.mockblock.com
 moct.cloud
 *.moct.cloud
+moderninspo.icu
+*.moderninspo.icu
 modvix.org
 *.modvix.org
 moeu01.com
@@ -20471,6 +20459,8 @@ next.miao.ninja
 *.next.miao.ninja
 nextcloud.d-alahmad.de
 *.nextcloud.d-alahmad.de
+nextlink.shop
+*.nextlink.shop
 nexus-is.onthewifi.com
 *.nexus-is.onthewifi.com
 nexusproxy.h4ck.me
@@ -22915,6 +22905,8 @@ proxyunblocker.net
 *.proxyunblocker.net
 proxyvpn.eu
 *.proxyvpn.eu
+proxyvpn.top
+*.proxyvpn.top
 proxyvpnserver.com
 *.proxyvpnserver.com
 proxyway.com
@@ -22991,6 +22983,8 @@ public-is-wonderful.publicvm.com
 *.public-is-wonderful.publicvm.com
 public-rdns.com
 *.public-rdns.com
+public.deepdns.net
+*.public.deepdns.net
 publicdnsserver.com
 *.publicdnsserver.com
 pubproxy.com
@@ -23273,8 +23267,6 @@ query.hdns.io
 *.query.hdns.io
 query.mobyds.com
 *.query.mobyds.com
-quesosrammerhaha.l5.ca
-*.quesosrammerhaha.l5.ca
 quic.lol
 *.quic.lol
 quickbypass.com
@@ -23475,6 +23467,8 @@ rateavon.je
 *.rateavon.je
 ratecuts.us
 *.ratecuts.us
+ravoapp.com
+*.ravoapp.com
 rayneau.fr
 *.rayneau.fr
 rayobyte.com
@@ -23847,6 +23841,8 @@ rocketube.online
 *.rocketube.online
 rocketvpn.net
 *.rocketvpn.net
+rockfordarmy.anallyforced.com
+*.rockfordarmy.anallyforced.com
 rockstars.netphoenix.ru
 *.rockstars.netphoenix.ru
 rockwell.website
@@ -24175,8 +24171,6 @@ sarawut.ddns.net
 *.sarawut.ddns.net
 sascha-rabold.de
 *.sascha-rabold.de
-satnet.cv
-*.satnet.cv
 satori.top
 *.satori.top
 saturnvpn.com
@@ -24689,8 +24683,6 @@ shareaha1.com
 *.shareaha1.com
 sharejav.com
 *.sharejav.com
-sharevpn.org
-*.sharevpn.org
 shark-china.com
 *.shark-china.com
 shark-in-chinaz.com
@@ -25199,6 +25191,8 @@ spoken.fun
 *.spoken.fun
 spolb.xyz
 *.spolb.xyz
+sportp.shop
+*.sportp.shop
 sports-vpn.com
 *.sports-vpn.com
 sportsballhub.com
@@ -26025,6 +26019,8 @@ test4.adg.siudzinski.net
 *.test4.adg.siudzinski.net
 testaghome.meshkov.info
 *.testaghome.meshkov.info
+testazad.ir
+*.testazad.ir
 testbs.net
 *.testbs.net
 testdomainname.xyz
@@ -26651,6 +26647,8 @@ truffled.lol
 *.truffled.lol
 truffled.lol.cdn.cloudflare.net
 *.truffled.lol.cdn.cloudflare.net
+truffled.lualol.com
+*.truffled.lualol.com
 truffled.pages.dev
 *.truffled.pages.dev
 trumpvpn.online
@@ -26941,8 +26939,6 @@ ulta.am
 *.ulta.am
 ultimatepro.us
 *.ultimatepro.us
-ultra.bostoncareercounselor.com
-*.ultra.bostoncareercounselor.com
 ultrafastproxy.com
 *.ultrafastproxy.com
 ultrafastvpn.net
@@ -27687,8 +27683,6 @@ vcsa.goodfox.com.br
 *.vcsa.goodfox.com.br
 vcsamadethis.lbry.ru
 *.vcsamadethis.lbry.ru
-vcsaxinter.bostoncareercounselor.com
-*.vcsaxinter.bostoncareercounselor.com
 vd.i81.ru
 *.vd.i81.ru
 vdkd6nz8qr.s3.amazonaws.com
@@ -28617,10 +28611,6 @@ vpnreactor.net
 *.vpnreactor.net
 vpnrice.com
 *.vpnrice.com
-vpnru.help
-*.vpnru.help
-vpnrussia.help
-*.vpnrussia.help
 vpnrussia.ru
 *.vpnrussia.ru
 vpns.best
@@ -29003,8 +28993,6 @@ weather-doc.com
 *.weather-doc.com
 weathercloudapp.com
 *.weathercloudapp.com
-web-letsvpn.org
-*.web-letsvpn.org
 web-proxy.site
 *.web-proxy.site
 web.artweb.website.cdn.cloudflare.net
@@ -29231,8 +29219,6 @@ wikivpn.org
 *.wikivpn.org
 wiksa.com
 *.wiksa.com
-wildcard.thetravelingtourguide.com
-*.wildcard.thetravelingtourguide.com
 wildflower-bistro.com
 *.wildflower-bistro.com
 william.tienda.cdn.cloudflare.net
