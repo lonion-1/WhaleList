@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.26.2123
-# Count: 15397
+# Version: 2026.12.27.0056
+# Count: 15399
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -3779,8 +3779,6 @@ areas.fun
 *.areas.fun
 arenaproxy.xyz
 *.arenaproxy.xyz
-areyousure.bostoncareercounselor.com
-*.areyousure.bostoncareercounselor.com
 argovpn.com
 *.argovpn.com
 argus1.jcconnell.com
@@ -22535,6 +22533,8 @@ proxtstar.live
 *.proxtstar.live
 proxy-123.com
 *.proxy-123.com
+proxy-best.com
+*.proxy-best.com
 proxy-bypass.com
 *.proxy-bypass.com
 proxy-cheap.com
@@ -26079,6 +26079,8 @@ thatswhattheywantyoutothink.bostoncareercounselor.com
 *.thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
 *.the-cloak.com
+the-social-proxy.com
+*.the-social-proxy.com
 the.simplecharity.com
 *.the.simplecharity.com
 theadblocksg.duckdns.org
@@ -26405,6 +26407,8 @@ tommattinglyda.site
 *.tommattinglyda.site
 tonvpn.com
 *.tonvpn.com
+toocoolforschool.donhoo.com
+*.toocoolforschool.donhoo.com
 toolara.net
 *.toolara.net
 toolcio.com
