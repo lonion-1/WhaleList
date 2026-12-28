@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.28.0121
-# Count: 15387
+# Version: 2026.12.28.2123
+# Count: 15380
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -301,8 +301,6 @@
 *.123adsas.store
 123anonymous.com
 *.123anonymous.com
-123app.info
-*.123app.info
 123book.info
 *.123book.info
 123book.org
@@ -1055,8 +1053,6 @@
 *.268222219.xyz
 27ssr.com
 *.27ssr.com
-2805hammandrive.shop
-*.2805hammandrive.shop
 281.info
 *.281.info
 283e2b0c6e2ee43a1c6db7121b08468fd9af6432.com
@@ -3663,6 +3659,8 @@ apiserv.org
 *.apiserv.org
 apivpn.io
 *.apivpn.io
+apk-kuailian.com
+*.apk-kuailian.com
 aplusvpn.com
 *.aplusvpn.com
 apne1.dns.terumi.club
@@ -5751,8 +5749,6 @@ car.registration.abrdns.com
 *.car.registration.abrdns.com
 carebuzz.io
 *.carebuzz.io
-careersandjobs.org
-*.careersandjobs.org
 careproxy.com
 *.careproxy.com
 carnegle.com
@@ -6571,6 +6567,8 @@ cosmo.info.north-kazakhstan.su.cdn.cloudflare.net
 *.cosmo.info.north-kazakhstan.su.cdn.cloudflare.net
 cosmohacker.space
 *.cosmohacker.space
+counttimes.online
+*.counttimes.online
 couplesow.com
 *.couplesow.com
 coverproxy.com
@@ -8021,8 +8019,6 @@ dedvpn.net
 *.dedvpn.net
 dedvpn.xyz
 *.dedvpn.xyz
-deep-henchman-excuse.cfd
-*.deep-henchman-excuse.cfd
 deeper.network
 *.deeper.network
 deepstateplatypus.com
@@ -11119,8 +11115,6 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
-doh.yspv.ru
-*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -13589,6 +13583,8 @@ fotiaoqiang.xyz
 *.fotiaoqiang.xyz
 fouwer.ru
 *.fouwer.ru
+foxyvpnshop.com
+*.foxyvpnshop.com
 fpn.firefox.com
 *.fpn.firefox.com
 fproxy.net
@@ -14977,8 +14973,6 @@ happy-bean-roastery.com
 *.happy-bean-roastery.com
 happy-vpn.com
 *.happy-vpn.com
-happydata.info
-*.happydata.info
 happykuailian.com
 *.happykuailian.com
 happykuailian.net
@@ -16097,6 +16091,10 @@ httpdns.n.netease.com
 *.httpdns.n.netease.com
 httpdns.n.shifen.com
 *.httpdns.n.shifen.com
+httpdns.nie.easebar.com
+*.httpdns.nie.easebar.com
+httpdns.nie.netease.com
+*.httpdns.nie.netease.com
 httpdns.ocloud.heytapmobi.com
 *.httpdns.ocloud.heytapmobi.com
 httpdns.ocloud.oppomobile.com
@@ -18683,6 +18681,8 @@ lindsay.run
 *.lindsay.run
 lindung.pp.ua
 *.lindung.pp.ua
+linewize.broomleigh.org
+*.linewize.broomleigh.org
 linewizenet.easterndns.com
 *.linewizenet.easterndns.com
 linewizesucks.myclarevision.com
@@ -19037,8 +19037,6 @@ m7x2hdre.com
 *.m7x2hdre.com
 m9ynqi6d.com
 *.m9ynqi6d.com
-ma.thislife.bostoncareercounselor.com
-*.ma.thislife.bostoncareercounselor.com
 mabuktogel.builders
 *.mabuktogel.builders
 mabuktogel.business
@@ -19241,8 +19239,6 @@ mathisawesome.lol
 *.mathisawesome.lol
 mathisl.ife.bostoncareercounselor.com
 *.mathisl.ife.bostoncareercounselor.com
-mathisli.fe.bostoncareercounselor.com
-*.mathisli.fe.bostoncareercounselor.com
 mathislif.e.bostoncareercounselor.com
 *.mathislif.e.bostoncareercounselor.com
 mathislife.bostoncareercounselor.com
@@ -22157,6 +22153,8 @@ pointed.cc
 *.pointed.cc
 pointtoserver.com
 *.pointtoserver.com
+pojkldfsdn.sdjkfnm.saahee.cn
+*.pojkldfsdn.sdjkfnm.saahee.cn
 pokc.top
 *.pokc.top
 polargrizzly.com
@@ -22889,6 +22887,8 @@ proxysupply.com
 *.proxysupply.com
 proxysurfing.org
 *.proxysurfing.org
+proxytea.com
+*.proxytea.com
 proxytime.net
 *.proxytime.net
 proxytitan.com
@@ -24093,8 +24093,6 @@ safetysurf.net
 *.safetysurf.net
 safeunblock.com
 *.safeunblock.com
-safevpn.help
-*.safevpn.help
 safevpnphone.xyz
 *.safevpnphone.xyz
 safeweb.name
@@ -24247,10 +24245,6 @@ schooxy.com
 *.schooxy.com
 schulhelfer-mathe-deutsch.de
 *.schulhelfer-mathe-deutsch.de
-scienc.eislife.bostoncareercounselor.com
-*.scienc.eislife.bostoncareercounselor.com
-science.islife.bostoncareercounselor.com
-*.science.islife.bostoncareercounselor.com
 science.mathforkids.buzz.cdn.cloudflare.net
 *.science.mathforkids.buzz.cdn.cloudflare.net
 science.sillygoose12.org
@@ -26065,8 +26059,6 @@ thanos.pleumkungz.com
 *.thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
 *.thanostheoldgrapeguy.lbry.ru
-thatswhattheywantyoutothink.bostoncareercounselor.com
-*.thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
 *.the-cloak.com
 the-social-proxy.com
@@ -26397,8 +26389,6 @@ tommattinglyda.site
 *.tommattinglyda.site
 tonvpn.com
 *.tonvpn.com
-toocoolforschool.donhoo.com
-*.toocoolforschool.donhoo.com
 toolara.net
 *.toolara.net
 toolcio.com
@@ -27389,8 +27379,6 @@ utopianpal.com
 *.utopianpal.com
 utopiaunblocker.crabdance.com
 *.utopiaunblocker.crabdance.com
-utube.cc
-*.utube.cc
 utyrqg.com
 *.utyrqg.com
 uubb.website
@@ -28551,8 +28539,6 @@ vpnooo.com
 *.vpnooo.com
 vpnoverview.com
 *.vpnoverview.com
-vpnpc.help
-*.vpnpc.help
 vpnpie.org
 *.vpnpie.org
 vpnplanet-free.ru
@@ -29221,6 +29207,8 @@ willow.sorrelbay.xyz
 *.willow.sorrelbay.xyz
 wilway.christmas
 *.wilway.christmas
+wilway.today
+*.wilway.today
 wilway.today.cdn.cloudflare.net
 *.wilway.today.cdn.cloudflare.net
 wimorala.ru
@@ -30653,8 +30641,6 @@ zjavr.cn
 *.zjavr.cn
 zjog12.site
 *.zjog12.site
-zkcfi3szz.online
-*.zkcfi3szz.online
 zkit.above.gay
 *.zkit.above.gay
 zlhp6jksk5.execute-api.eu-west-3.amazonaws.com
