@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.27.2123
-# Count: 15392
+# Version: 2026.12.28.0121
+# Count: 15387
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -22031,10 +22031,6 @@ planetvpn-cdn.xyz
 *.planetvpn-cdn.xyz
 planetvpn-free.net
 *.planetvpn-free.net
-planetvpn-rus.com
-*.planetvpn-rus.com
-planetvpn-rus.net
-*.planetvpn-rus.net
 planetvpn.app
 *.planetvpn.app
 planetvpn.cloud
@@ -22943,8 +22939,6 @@ prxtg.top
 *.prxtg.top
 ps1.modr.club
 *.ps1.modr.club
-psecurly-by-void.bostoncareercounselor.com
-*.psecurly-by-void.bostoncareercounselor.com
 psifa.com
 *.psifa.com
 psiphon.ca
@@ -24253,8 +24247,6 @@ schooxy.com
 *.schooxy.com
 schulhelfer-mathe-deutsch.de
 *.schulhelfer-mathe-deutsch.de
-scien.ceislife.bostoncareercounselor.com
-*.scien.ceislife.bostoncareercounselor.com
 scienc.eislife.bostoncareercounselor.com
 *.scienc.eislife.bostoncareercounselor.com
 science.islife.bostoncareercounselor.com
@@ -25513,6 +25505,8 @@ study.englishpapers.online
 *.study.englishpapers.online
 study.wiki-edu.xyz.cdn.cloudflare.net
 *.study.wiki-edu.xyz.cdn.cloudflare.net
+studystuff.bostoncareercounselor.com
+*.studystuff.bostoncareercounselor.com
 studysurf.com
 *.studysurf.com
 stufy.englishpapers.online
@@ -27871,6 +27865,8 @@ vivaspeer.org
 *.vivaspeer.org
 vivid-bison.com
 *.vivid-bison.com
+vividbloomco.com
+*.vividbloomco.com
 vkrysk.space
 *.vkrysk.space
 vladpro.ru
@@ -28757,8 +28753,6 @@ vps-1b.rokian.net
 *.vps-1b.rokian.net
 vps-1f675aa1.vps.ovh.us
 *.vps-1f675aa1.vps.ovh.us
-vps-3183c6bd.vps.ovh.ca
-*.vps-3183c6bd.vps.ovh.ca
 vps-33e5a7f3.vps.ovh.us
 *.vps-33e5a7f3.vps.ovh.us
 vps-d38e82a1.vps.ovh.us
@@ -29483,8 +29477,6 @@ wwwportal.dontdrinkthekoolaid.duckdns.org
 *.wwwportal.dontdrinkthekoolaid.duckdns.org
 wwww-mmmm-1424.easterndns.com
 *.wwww-mmmm-1424.easterndns.com
-wwww.o.bostoncareercounselor.com
-*.wwww.o.bostoncareercounselor.com
 wxxs290.com
 *.wxxs290.com
 wycloudjs.com
@@ -30547,8 +30539,6 @@ zenkk0cd.info
 *.zenkk0cd.info
 zenmate.com
 *.zenmate.com
-zenmatevpn.help
-*.zenmatevpn.help
 zenovus.space
 *.zenovus.space
 zenrows.com
