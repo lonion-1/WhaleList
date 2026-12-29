@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.28.2123
+! Version: 2026.12.29.0346
 ! Expires: 1 day
-! Total Unique Domains: 15380
+! Total Unique Domains: 15381
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -2497,8 +2497,6 @@
 ||big.tent.cloud-ip.cc^
 ||bigbang.pics^
 ||bigbang.pics.cdn.cloudflare.net^
-||bigdih.shop^
-||bigdihuptheahh.buzz^
 ||bigma.org^
 ||bigmoney.cc^
 ||bigquerycdn.com^
@@ -2616,7 +2614,6 @@
 ||boda12306.com^
 ||bodbox.easterndns.com^
 ||bodvpn.com^
-||bog-bot.cfd^
 ||bogatyr.kemerovo.online^
 ||boi9osyg1uwtyafn.com^
 ||boldridges.com^
@@ -7081,7 +7078,6 @@
 ||geo.keepsolidcdn.com^
 ||geoguessr.lol^
 ||geometrycalculatorhelprvhs.college^
-||geometryislife.bostoncareercounselor.com^
 ||geonix.com^
 ||geonode.com^
 ||geoplace.info^
@@ -7515,6 +7511,7 @@
 ||hbiew.ipv64.net^
 ||hbnjm.easterndns.com^
 ||hbvofffr.ipv64.net^
+||hcpss.keriss.co.id^
 ||hcstemm.org^
 ||hd999.xyz^
 ||hdapi.work^
@@ -8465,6 +8462,7 @@
 ||jarvis5.ddns.net^
 ||jashwin.is.wierd.spacejamhd.com^
 ||jazrif.com^
+||jazz-band-goated.malam.or.id^
 ||jcbb.cc^
 ||jcbm-mc.uk^
 ||jcbm-mc.uk.cdn.cloudflare.net^
@@ -12133,6 +12131,7 @@
 ||science.vincenzodimaro.it^
 ||science.vincenzodimaro.it.cdn.cloudflare.net^
 ||science.wikidelia.net^
+||scienceforkids.saahee.cn^
 ||sciencenews.cc^
 ||sciences.run^
 ||sciencevictory.com^
@@ -14684,6 +14683,7 @@
 ||wssss.shop^
 ||wsu.ams3.digitaloceanspaces.com^
 ||wtjfiij.com^
+||wtools.eu^
 ||wtysublink.com^
 ||wuat2.xyz^
 ||wuli009821.net^
@@ -14724,6 +14724,7 @@
 ||www-proxy.pyxelworld.com^
 ||www-proxy.sayed.page^
 ||www-proxy.spin.rip^
+||www-proxy.tykki.cyou^
 ||www-proxy.valentiin.com^
 ||www-q.nolife.uk^
 ||www-reflect4.buachi.work^
