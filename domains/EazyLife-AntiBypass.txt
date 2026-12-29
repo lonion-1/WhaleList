@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.29.0346
-# Count: 15381
+# Version: 2026.12.29.2123
+# Count: 15375
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -61,8 +61,6 @@
 *.1.dns.noridev.moe
 1.hotelne.com
 *.1.hotelne.com
-1.petros-m.ir
-*.1.petros-m.ir
 1.rdnls.ru
 *.1.rdnls.ru
 1.rock-review.ru
@@ -323,6 +321,8 @@
 *.123proxy.me
 123sumo.net
 *.123sumo.net
+123torr.com
+*.123torr.com
 123xhj.com
 *.123xhj.com
 1243523605.rsc.cdn77.org
@@ -5271,6 +5271,8 @@ borbgbfx.cc
 *.borbgbfx.cc
 borderlessvpn.io
 *.borderlessvpn.io
+bore.pub
+*.bore.pub
 boredomarcade.xyz
 *.boredomarcade.xyz
 boredomss.a.ssl.fastly.net
@@ -5813,8 +5815,6 @@ caxc.atamanco.eu
 *.caxc.atamanco.eu
 caytitf.com
 *.caytitf.com
-cb.gripe
-*.cb.gripe
 cc.075555.xyz
 *.cc.075555.xyz
 cc2.v8er.net
@@ -6745,6 +6745,8 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 *.cvt-ic-us-adns-001.clearviewtechnology.net
 cxjxtnjdziinxq.xyz
 *.cxjxtnjdziinxq.xyz
+cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
+*.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn
 cybear.website
 *.cybear.website
 cybearvpn.com
@@ -10557,6 +10559,8 @@ dns9999.duckdns.org
 *.dns9999.duckdns.org
 dnsadguard.destaafif.my.id
 *.dnsadguard.destaafif.my.id
+dnsbaru.id
+*.dnsbaru.id
 dnsbk.wns.watch
 *.dnsbk.wns.watch
 dnsblock.grisumedia.de
@@ -11109,6 +11113,8 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
+doh.yspv.ru
+*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -12219,6 +12225,8 @@ efanccyun.org
 *.efanccyun.org
 efcloudvpn.com
 *.efcloudvpn.com
+effuz.cn
+*.effuz.cn
 eglobaleducation.com
 *.eglobaleducation.com
 egorovna.su
@@ -13189,8 +13197,6 @@ feiba.cyou
 *.feiba.cyou
 feihouyun.com
 *.feihouyun.com
-feijicloud.info
-*.feijicloud.info
 feijijiasu.net
 *.feijijiasu.net
 feijiyunvpn.org
@@ -13967,8 +13973,6 @@ fzvip.cc
 *.fzvip.cc
 g-65j.pages.dev
 *.g-65j.pages.dev
-g.eometryislife.bostoncareercounselor.com
-*.g.eometryislife.bostoncareercounselor.com
 g01-cn.club
 *.g01-cn.club
 g01.info
@@ -15473,6 +15477,8 @@ hidethisip.net
 *.hidethisip.net
 hidevpn.help
 *.hidevpn.help
+hidevpn.info
+*.hidevpn.info
 hideway.eu
 *.hideway.eu
 hideweb.org
@@ -15967,8 +15973,6 @@ hotspotvpn.com
 *.hotspotvpn.com
 hotstarproxy.com
 *.hotstarproxy.com
-hotvpn.help
-*.hotvpn.help
 houwangjiasu.com
 *.houwangjiasu.com
 hoverfc.com
@@ -18129,8 +18133,6 @@ kuailian.cc
 *.kuailian.cc
 kuailian.dev
 *.kuailian.dev
-kuailian.im
-*.kuailian.im
 kuailian.info
 *.kuailian.info
 kuailian.io
@@ -18517,8 +18519,6 @@ lerbix.xyz
 *.lerbix.xyz
 les-vpn.com
 *.les-vpn.com
-lesuo.top
-*.lesuo.top
 letlab.online
 *.letlab.online
 lets-connect-kuailian.com
@@ -19233,12 +19233,6 @@ mathhomeworkplus.chickenkiller.com
 *.mathhomeworkplus.chickenkiller.com
 mathisawesome.lol
 *.mathisawesome.lol
-mathisl.ife.bostoncareercounselor.com
-*.mathisl.ife.bostoncareercounselor.com
-mathislif.e.bostoncareercounselor.com
-*.mathislif.e.bostoncareercounselor.com
-mathislife.bostoncareercounselor.com
-*.mathislife.bostoncareercounselor.com
 mathisveryfun.theworkpc.com
 *.mathisveryfun.theworkpc.com
 mathlearning.tech
@@ -19473,8 +19467,6 @@ mikewaddick.com
 *.mikewaddick.com
 mikrobill.dns-cloud.net
 *.mikrobill.dns-cloud.net
-mikrotikvpn.help
-*.mikrotikvpn.help
 miku.hair
 *.miku.hair
 miku.hair.cdn.cloudflare.net
@@ -20355,6 +20347,8 @@ netaltr.com
 *.netaltr.com
 netapult.net
 *.netapult.net
+netaver.my.id
+*.netaver.my.id
 netbird.io
 *.netbird.io
 netcup.mismat.ch
@@ -20855,8 +20849,6 @@ novproxy.com
 *.novproxy.com
 nowcache.com
 *.nowcache.com
-nowgg.cfd
-*.nowgg.cfd
 nowhiteflags.xyz
 *.nowhiteflags.xyz
 nowvpn.pro
@@ -24181,8 +24173,6 @@ sc-aff.cc
 *.sc-aff.cc
 sc-dessmann.com
 *.sc-dessmann.com
-sc.ienceislife.bostoncareercounselor.com
-*.sc.ienceislife.bostoncareercounselor.com
 sc2build.ru
 *.sc2build.ru
 scandiums.org
@@ -26089,8 +26079,6 @@ thejungla.com
 *.thejungla.com
 thelastempire.easterndns.com
 *.thelastempire.easterndns.com
-themathoffun.xyz
-*.themathoffun.xyz
 theme.basic.voomi.com
 *.theme.basic.voomi.com
 themebm.com
@@ -28697,6 +28685,8 @@ vpnuse.com
 *.vpnuse.com
 vpnv.cc
 *.vpnv.cc
+vpnv2ray.com
+*.vpnv2ray.com
 vpnv6.com
 *.vpnv6.com
 vpnventure.xyz
@@ -29583,8 +29573,6 @@ xhj777.com
 *.xhj777.com
 xhjpro.com
 *.xhjpro.com
-xholgm.top
-*.xholgm.top
 xianmfenglinktools.com
 *.xianmfenglinktools.com
 xianxinhn.xyz
