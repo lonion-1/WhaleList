@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.29.2123
+! Version: 2026.12.30.0156
 ! Expires: 1 day
-! Total Unique Domains: 15375
+! Total Unique Domains: 15377
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -6837,7 +6837,6 @@
 ||freeconnect.link^
 ||freeconnect.lol^
 ||freediddy.buzz.cdn.cloudflare.net^
-||freedih.bostoncareercounselor.com^
 ||freednet.org^
 ||freedns.controld.com^
 ||freedom.mydns.network^
@@ -9229,6 +9228,7 @@
 ||learn.vcsa.superportret.ru^
 ||learnaboutbillclinton.barellagirl.com^
 ||learnaboutbillclinton.scrapitsoftware.com^
+||learnatschool.study^
 ||learnbiologyquiz.win^
 ||learnbla.org^
 ||learnbridge.institute^
@@ -9428,7 +9428,6 @@
 ||login-lawviewfile-krudyslaws.net^
 ||login-shareafile-ofelegant-additions.net^
 ||login.911s5.net^
-||login.bostoncareercounselor.com^
 ||login.cmnjl.com^
 ||login.quiz-me.org^
 ||login.vincenzodimaro.it^
@@ -10885,6 +10884,7 @@
 ||peer2profit.global^
 ||peer2profit.in^
 ||peets.pro^
+||peiqiangw.com^
 ||peiqianjc.com^
 ||pendrawer.com^
 ||penetrator.shurakenas.ru^
@@ -11411,6 +11411,7 @@
 ||proxyrepublic.com^
 ||proxyrise.com^
 ||proxyrola.learntechnologyapp.com^
+||proxyrooms.com^
 ||proxyroxy.net^
 ||proxys.io^
 ||proxysan.info^
@@ -14196,6 +14197,7 @@
 ||vpnid.lol^
 ||vpnifyapp.com^
 ||vpnifyultra.xyz^
+||vpnimus.com^
 ||vpnincloud.com^
 ||vpnindex.net^
 ||vpnindia.help^

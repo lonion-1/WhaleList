@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.29.2123
-# Count: 15375
+# Version: 2026.12.30.0156
+# Count: 15377
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -13663,8 +13663,6 @@ freeconnect.lol
 *.freeconnect.lol
 freediddy.buzz.cdn.cloudflare.net
 *.freediddy.buzz.cdn.cloudflare.net
-freedih.bostoncareercounselor.com
-*.freedih.bostoncareercounselor.com
 freednet.org
 *.freednet.org
 freedns.controld.com
@@ -18447,6 +18445,8 @@ learnaboutbillclinton.barellagirl.com
 *.learnaboutbillclinton.barellagirl.com
 learnaboutbillclinton.scrapitsoftware.com
 *.learnaboutbillclinton.scrapitsoftware.com
+learnatschool.study
+*.learnatschool.study
 learnbiologyquiz.win
 *.learnbiologyquiz.win
 learnbla.org
@@ -18845,8 +18845,6 @@ login-shareafile-ofelegant-additions.net
 *.login-shareafile-ofelegant-additions.net
 login.911s5.net
 *.login.911s5.net
-login.bostoncareercounselor.com
-*.login.bostoncareercounselor.com
 login.cmnjl.com
 *.login.cmnjl.com
 login.quiz-me.org
@@ -21759,6 +21757,8 @@ peer2profit.in
 *.peer2profit.in
 peets.pro
 *.peets.pro
+peiqiangw.com
+*.peiqiangw.com
 peiqianjc.com
 *.peiqianjc.com
 pendrawer.com
@@ -22811,6 +22811,8 @@ proxyrise.com
 *.proxyrise.com
 proxyrola.learntechnologyapp.com
 *.proxyrola.learntechnologyapp.com
+proxyrooms.com
+*.proxyrooms.com
 proxyroxy.net
 *.proxyroxy.net
 proxys.io
@@ -28381,6 +28383,8 @@ vpnifyapp.com
 *.vpnifyapp.com
 vpnifyultra.xyz
 *.vpnifyultra.xyz
+vpnimus.com
+*.vpnimus.com
 vpnincloud.com
 *.vpnincloud.com
 vpnindex.net
