@@ -1,9 +1,9 @@
 ! Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker
 ! License: GNU General Public License v3.0 (GPL-3.0)
 ! Maintainer: EazyWhale
-! Version: 2026.12.30.2123
+! Version: 2026.12.31.0146
 ! Expires: 1 day
-! Total Unique Domains: 15421
+! Total Unique Domains: 15419
 ! Sources: HaGeZi DoH/VPN/Proxy Bypass
 ! --------------------------------------------------
 
@@ -811,7 +811,6 @@
 ||7vpn.com^
 ||8.89-bar.ir^
 ||80.theartieschaffer.com^
-||800vpns.com^
 ||81.brudnowski.eu^
 ||81i5s2ct.com^
 ||81xyz.brudnowski.eu^
@@ -7142,6 +7141,7 @@
 ||getoutunblock.com^
 ||getproton.me^
 ||getproxylist.com^
+||getriseupvpn.com^
 ||getssid.com^
 ||getstash.org^
 ||getsurfboard.org^
@@ -7973,7 +7973,6 @@
 ||homevpn.info^
 ||homevpn.org^
 ||homeworkhelp.cc^
-||homeworkhelp.click^
 ||homeworkhelper.uk^
 ||homeworkvpn.xyz^
 ||homita.id.vn^
@@ -10586,7 +10585,6 @@
 ||oh.zjhmz.cn^
 ||ohapil.eu^
 ||ohgodplease.help^
-||ohttp-relay-android-dev-verification.google.fastly-edge.com^
 ||ohttp.prod.via.google^
 ||oie1nrlo.com^
 ||ointernet.ru^

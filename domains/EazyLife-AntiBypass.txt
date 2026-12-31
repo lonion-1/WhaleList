@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.30.2123
-# Count: 15421
+# Version: 2026.12.31.0146
+# Count: 15419
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -1611,8 +1611,6 @@
 *.8.89-bar.ir
 80.theartieschaffer.com
 *.80.theartieschaffer.com
-800vpns.com
-*.800vpns.com
 81.brudnowski.eu
 *.81.brudnowski.eu
 81i5s2ct.com
@@ -14273,6 +14271,8 @@ getproton.me
 *.getproton.me
 getproxylist.com
 *.getproxylist.com
+getriseupvpn.com
+*.getriseupvpn.com
 getssid.com
 *.getssid.com
 getstash.org
@@ -15935,8 +15935,6 @@ homevpn.org
 *.homevpn.org
 homeworkhelp.cc
 *.homeworkhelp.cc
-homeworkhelp.click
-*.homeworkhelp.click
 homeworkhelper.uk
 *.homeworkhelper.uk
 homeworkvpn.xyz
@@ -21161,8 +21159,6 @@ ohapil.eu
 *.ohapil.eu
 ohgodplease.help
 *.ohgodplease.help
-ohttp-relay-android-dev-verification.google.fastly-edge.com
-*.ohttp-relay-android-dev-verification.google.fastly-edge.com
 ohttp.prod.via.google
 *.ohttp.prod.via.google
 oie1nrlo.com
