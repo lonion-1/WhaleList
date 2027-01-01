@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2027.01.01.0156
-# Count: 15421
+# Version: 2027.01.01.2123
+# Count: 15426
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -1291,8 +1291,6 @@
 *.5.188.124.13.sslip.io
 5.188.124.13.traefik.me
 *.5.188.124.13.traefik.me
-5.thetravelingtourguide.com
-*.5.thetravelingtourguide.com
 502cloud.top
 *.502cloud.top
 502jsq.cc
@@ -5195,6 +5193,8 @@ bmetrics.org
 *.bmetrics.org
 bmext1static.b-cdn.net
 *.bmext1static.b-cdn.net
+bmjwk.cn
+*.bmjwk.cn
 bmksmmb.cn
 *.bmksmmb.cn
 bmqan2static.b-cdn.net
@@ -11125,8 +11125,6 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
-doh.yspv.ru
-*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -12321,8 +12319,6 @@ emnzda.com
 *.emnzda.com
 emuby.com
 *.emuby.com
-en-proxy.com
-*.en-proxy.com
 enclosr.co
 *.enclosr.co
 enclypt.com
@@ -14331,6 +14327,8 @@ ghostpath.com
 *.ghostpath.com
 ghostproxies.net
 *.ghostproxies.net
+ghproxy.io
+*.ghproxy.io
 ghyust.baodacn.cn
 *.ghyust.baodacn.cn
 giantproxy.xyz
@@ -18757,6 +18755,8 @@ lisproxy.com
 *.lisproxy.com
 list.proxyloom.com
 *.list.proxyloom.com
+listening.chinapoem.org
+*.listening.chinapoem.org
 listvpn.net
 *.listvpn.net
 lite.xdp.es
@@ -20333,6 +20333,8 @@ nebulo.surge.sh
 *.nebulo.surge.sh
 nectar39.quest
 *.nectar39.quest
+neelproxy.com
+*.neelproxy.com
 neibu.911s5.net
 *.neibu.911s5.net
 neiroproxy.com
@@ -21005,8 +21007,6 @@ nstabiology.org
 *.nstabiology.org
 nsv4w.com
 *.nsv4w.com
-ntdll.xyz
-*.ntdll.xyz
 nthelead.com
 *.nthelead.com
 nthlink.com
@@ -22937,6 +22937,8 @@ proxyway.com
 *.proxyway.com
 proxyweb.com.es
 *.proxyweb.com.es
+proxywebsite.co.uk
+*.proxywebsite.co.uk
 proxywindow.com
 *.proxywindow.com
 proxywing.com
@@ -23861,6 +23863,8 @@ rock1314.com
 *.rock1314.com
 rocketjiasu.net
 *.rocketjiasu.net
+rocketprox.com
+*.rocketprox.com
 rocketube.online
 *.rocketube.online
 rocketvpn.net
@@ -26467,6 +26471,8 @@ topvpn-fr.com
 *.topvpn-fr.com
 topvpn.cc
 *.topvpn.cc
+topvpn.cn
+*.topvpn.cn
 topvpnapp.me.uk
 *.topvpnapp.me.uk
 topvpnguides.com
@@ -29333,6 +29339,8 @@ witopiavpn.com
 *.witopiavpn.com
 wivpn.help
 *.wivpn.help
+wizardgain.com
+*.wizardgain.com
 wjpiwixm.com
 *.wjpiwixm.com
 wkor3yiac4.com
@@ -29657,6 +29665,8 @@ xg8tw7gfox.site
 *.xg8tw7gfox.site
 xgndgeyn.com
 *.xgndgeyn.com
+xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
+*.xhcvjesjdfhdjs.iocijkwedsf.saahee.cn
 xhj123.xyz
 *.xhj123.xyz
 xhj1314.com
