@@ -1,6 +1,6 @@
 # Title: EazyLife Anti-Bypass - Encrypted DNS (DoH), VPN & Proxy Blocker (personalDNSfilter Wildcard)
-# Version: 2026.12.31.0146
-# Count: 15419
+# Version: 2027.01.01.0156
+# Count: 15421
 # Sources: HaGeZi DoH/VPN/Proxy Bypass
 
 000000555.xyz
@@ -3873,6 +3873,8 @@ askproxygpt.com
 *.askproxygpt.com
 aslamovnl.duckdns.org
 *.aslamovnl.duckdns.org
+asleep.zhangmuru.com
+*.asleep.zhangmuru.com
 aspheric-zombies.club
 *.aspheric-zombies.club
 aspiringvpn.xyz
@@ -4045,8 +4047,6 @@ avovpn.net
 *.avovpn.net
 avovpn.quest
 *.avovpn.quest
-avovpn.site
-*.avovpn.site
 avovpnbot.info
 *.avovpnbot.info
 avpn.online
@@ -6579,6 +6579,8 @@ covertproxy.com
 *.covertproxy.com
 covpn.mom
 *.covpn.mom
+cppcoding.site
+*.cppcoding.site
 cpru.dolbankoinc.lol
 *.cpru.dolbankoinc.lol
 cr777.goooalir.co.uk
@@ -9685,6 +9687,8 @@ dns.niccoli.cc
 *.dns.niccoli.cc
 dns.nick-slowinski.de
 *.dns.nick-slowinski.de
+dns.nicolas-dorriere.fr
+*.dns.nicolas-dorriere.fr
 dns.nicolas.vip
 *.dns.nicolas.vip
 dns.nieto.app
@@ -10559,8 +10563,6 @@ dns4me.net
 *.dns4me.net
 dns5.home-albrecht.com
 *.dns5.home-albrecht.com
-dns6.web.id
-*.dns6.web.id
 dns8.org
 *.dns8.org
 dns9.quad9.net
@@ -11123,6 +11125,8 @@ doh.xorlet.ru
 *.doh.xorlet.ru
 doh.xyz
 *.doh.xyz
+doh.yspv.ru
+*.doh.yspv.ru
 doh.ywhost.com
 *.doh.ywhost.com
 doh.zhongbr.uk
@@ -14283,8 +14287,6 @@ gettwifi.com
 *.gettwifi.com
 getuserapp.net
 *.getuserapp.net
-getusvpn.com
-*.getusvpn.com
 getvpn.name
 *.getvpn.name
 getvpngn.com
@@ -14945,6 +14947,8 @@ hai913.com
 *.hai913.com
 hai915.com
 *.hai915.com
+haidecihang.cn
+*.haidecihang.cn
 haihu-purokisi-2.easterndns.com
 *.haihu-purokisi-2.easterndns.com
 haioujiasu.com
@@ -15069,6 +15073,8 @@ headproxy.com
 *.headproxy.com
 headsdns.yurigamma.org
 *.headsdns.yurigamma.org
+heala.cn
+*.heala.cn
 heavenorhell.ru
 *.heavenorhell.ru
 hebe.freedynamicdns.org
@@ -16405,6 +16411,8 @@ ikuuu.pw
 *.ikuuu.pw
 ikuuu.top
 *.ikuuu.top
+ilikehomework.ftp.sh
+*.ilikehomework.ftp.sh
 ilink-a.com
 *.ilink-a.com
 ilove-asians.global.ssl.fastly.net
@@ -17365,8 +17373,6 @@ justmysorks.vip
 *.justmysorks.vip
 justvpn.net
 *.justvpn.net
-jutblnlp.com
-*.jutblnlp.com
 juzi66.com
 *.juzi66.com
 juzi69.com
@@ -17579,8 +17585,6 @@ kilo.ddns.net
 *.kilo.ddns.net
 kimjikononikinikikomonomini-76huki.easterndns.com
 *.kimjikononikinikikomonomini-76huki.easterndns.com
-kingdomhearts.me
-*.kingdomhearts.me
 kingyt6761.cc
 *.kingyt6761.cc
 kino.ipcon9886546.space
@@ -18221,8 +18225,6 @@ kuailianvv.com
 *.kuailianvv.com
 kuailianworld.org.cn
 *.kuailianworld.org.cn
-kuailianx.com
-*.kuailianx.com
 kuailiian.com
 *.kuailiian.com
 kuailkian.com
@@ -19255,8 +19257,6 @@ mathhomeworkplus.arpangautam.com.np
 *.mathhomeworkplus.arpangautam.com.np
 mathhomeworkplus.chickenkiller.com
 *.mathhomeworkplus.chickenkiller.com
-mathisawesome.lol
-*.mathisawesome.lol
 mathisveryfun.theworkpc.com
 *.mathisveryfun.theworkpc.com
 mathlearning.tech
@@ -21279,6 +21279,8 @@ onlineproxy.us
 *.onlineproxy.us
 onlinevpn.app
 *.onlinevpn.app
+onlinevpn.org
+*.onlinevpn.org
 only8.asia
 *.only8.asia
 onlyforschool123.smarter-homes.com
@@ -23969,6 +23971,8 @@ runnervamp.net
 *.runnervamp.net
 runnigga.run.cdn.cloudflare.net
 *.runnigga.run.cdn.cloudflare.net
+runvpn.org
+*.runvpn.org
 rusa.loan
 *.rusa.loan
 rushproxy.com
@@ -25095,6 +25099,8 @@ south.clean.abrdns.com
 *.south.clean.abrdns.com
 southpo.lo.aar.apolinarski.pl
 *.southpo.lo.aar.apolinarski.pl
+sova-vpn.info
+*.sova-vpn.info
 sova-vpn.lat
 *.sova-vpn.lat
 sovavpn.biz
@@ -28891,8 +28897,6 @@ vst-sh-se.mooo.com
 *.vst-sh-se.mooo.com
 vstkp.click
 *.vstkp.click
-vtbimdkh.com
-*.vtbimdkh.com
 vtcuong.site
 *.vtcuong.site
 vthiawvu.com
